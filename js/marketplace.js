@@ -1,6 +1,5 @@
 const ARS_APP_URL = "https://ars.assurich.com";   // ASSURICH Referrer Scheme app
 const ARS_DEFAULT_RATE = 5;                         // % used when a product has no "ars" value
-const ARS_ENABLED = false;                         // set to true once ARS_APP_URL is live
 
 /* Edit CATEGORIES and PROMOS here; add or update listings in data/products.json. */
 const CATEGORIES = {
@@ -198,7 +197,6 @@ function getVisibleProducts() {
 }
 
 function arsChip(product) {
-  if (!ARS_ENABLED) return "";
   const rate = escapeHTML(Number(product.ars) || ARS_DEFAULT_RATE);
   const name = escapeHTML(product.name);
   const link = escapeHTML(`${ARS_APP_URL}/?product=${encodeURIComponent(product.id)}&name=${encodeURIComponent(product.name)}&src=marketplace`);
