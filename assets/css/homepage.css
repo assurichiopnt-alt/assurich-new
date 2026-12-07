@@ -63,11 +63,21 @@
   object-fit: contain;
 }
 
+.showroom-store-link,
+.showroom-mobile-store > a {
+  filter: drop-shadow(0 0 18px rgba(255, 169, 66, .98))
+    drop-shadow(0 0 46px rgba(255, 107, 33, .86))
+    drop-shadow(0 0 82px rgba(255, 76, 15, .48));
+}
+
 .showroom-store-link:hover,
 .showroom-store-link:focus-visible,
 .showroom-mobile-store > a:hover,
 .showroom-mobile-store > a:focus-visible {
-  filter: brightness(1.08);
+  filter: brightness(1.08)
+    drop-shadow(0 0 22px rgba(255, 191, 96, 1))
+    drop-shadow(0 0 54px rgba(255, 111, 38, .92))
+    drop-shadow(0 0 96px rgba(255, 76, 15, .58));
 }
 
 .showroom-store-link:hover,
