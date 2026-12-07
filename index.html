@@ -3,9 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ASSURICH NEW</title>
+<title>ASSURICH Industries | Industrial Solutions in ASEAN</title>
+<meta name="description" content="ASSURICH supplies industrial automation, robotics, engine rebuilding, on-site machining, pumps and valves across ASEAN.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="assets/css/homepage.css">
 <style>
 :root{
   --bg:#030714; --bg2:#081127; --card:#0b1630; --line:#1b2a4a;
@@ -37,10 +42,10 @@ h1,h2,h3,.disp{font-family:Archivo,'Helvetica Neue',Arial,sans-serif;letter-spac
 @media (max-width:900px){.hero-certifications{left:14px;bottom:82px}.hero-certifications .iso-logo{width:58px}.hero-certifications .bizsafe-logo{width:92px}}
 .brand{font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-weight:900;font-size:clamp(22px,2.4vw,30px);letter-spacing:.12em}
 .brand span{color:var(--red)}
-.brand.logo-top{display:block;line-height:0;text-shadow:none!important;position:relative;z-index:3}
-.brand.logo-top img{display:block;width:min(78vw,480px);height:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4)) drop-shadow(0 0 8px rgba(0,184,255,.18));animation:logoSparkle 4.8s ease-in-out infinite;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.brand.logo-top{align-self:flex-start;display:block;line-height:0;text-shadow:none!important;position:relative;z-index:3;margin:0 0 0 clamp(20px,4vw,56px)}
+.brand.logo-top img{display:block;width:min(78vw,480px);height:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4)) drop-shadow(0 0 8px rgba(0,184,255,.18));transition:transform .4s cubic-bezier(.2,.8,.2,1)}
 .brand.logo-top:hover img{transform:translateY(-2px) scale(1.02)}
-@keyframes logoSparkle{0%,60%,100%{filter:drop-shadow(0 6px 16px rgba(0,0,0,.4)) drop-shadow(0 0 8px rgba(0,184,255,.18))}63%{filter:drop-shadow(0 8px 22px rgba(0,0,0,.34)) drop-shadow(0 0 28px rgba(0,194,255,.72)) drop-shadow(0 0 44px rgba(255,255,255,.36))}66%{filter:drop-shadow(0 6px 16px rgba(0,0,0,.4)) drop-shadow(0 0 8px rgba(0,184,255,.18))}69%{filter:drop-shadow(0 8px 22px rgba(0,0,0,.34)) drop-shadow(0 0 24px rgba(0,194,255,.64)) drop-shadow(0 0 38px rgba(255,255,255,.3))}72%{filter:drop-shadow(0 6px 16px rgba(0,0,0,.4)) drop-shadow(0 0 8px rgba(0,184,255,.18))}}
+@media (max-width:600px){.brand.logo-top{margin-left:14px}}
 .hero .status{margin-top:4px}
 .hero .brand.logo-top~.stage{margin-top:clamp(8px,1.4vh,18px);height:clamp(380px,52vh,560px)}
 .hero .brand.logo-top~.stage .slide{width:clamp(220px,min(21vw,30vh),330px)}
@@ -143,14 +148,33 @@ h1,h2,h3,.disp{font-family:Archivo,'Helvetica Neue',Arial,sans-serif;letter-spac
 .whatsapp-tab .ic{width:38px;height:38px;border-radius:50%;background:linear-gradient(145deg,#27dc79,#119755);display:grid;place-items:center;
   box-shadow:0 0 0 4px rgba(37,211,102,.1),inset 0 0 0 1px rgba(255,255,255,.2)}
 .whatsapp-tab .wa-label{writing-mode:horizontal-tb;transform:none;font-size:13px;font-weight:700;letter-spacing:.01em}
-.support-panel{position:fixed;right:66px;top:50%;transform:translate(20px,-50%);opacity:0;pointer-events:none;z-index:61;width:310px;
-  background:#0b1630;border:1px solid var(--line);border-radius:18px;padding:22px;transition:.3s;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.support-panel{position:fixed;right:66px;top:50%;transform:translate(20px,-50%);opacity:0;pointer-events:none;z-index:61;width:min(380px,calc(100vw - 88px));height:min(560px,calc(100vh - 40px));
+  display:flex;flex-direction:column;overflow:hidden;background:#0b1630;border:1px solid var(--line);border-radius:20px;padding:0;transition:opacity .3s,transform .3s;box-shadow:0 30px 60px rgba(0,0,0,.6)}
 .support-panel.open{opacity:1;pointer-events:auto;transform:translate(0,-50%)}
-.support-panel h4{font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-size:20px;margin-bottom:4px}
-.support-panel p{font-size:13px;color:var(--muted);margin-bottom:14px}
-.sp-row{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-top:1px solid var(--line);font-size:13px}
-.sp-row span:first-child{color:var(--muted)}
-.sp-close{position:absolute;right:14px;top:12px;color:var(--muted);font-size:20px}
+.sp-head{display:flex;align-items:center;gap:11px;padding:16px 52px 15px 16px;background:linear-gradient(135deg,#10264a,#0b1630);border-bottom:1px solid var(--line);flex:none}
+.sp-avatar{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:13px;background:linear-gradient(145deg,#2c88cf,#1855a0);box-shadow:0 0 18px rgba(48,145,230,.22)}
+.sp-head h4{font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-size:16px;margin:0 0 3px}
+.sp-status{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:11px}
+.sp-status i{width:7px;height:7px;border-radius:50%;background:#67b7ff;box-shadow:0 0 8px rgba(103,183,255,.45)}
+.sp-close{position:absolute;right:12px;top:12px;width:30px;height:30px;border-radius:50%;color:var(--muted);font-size:21px;line-height:1}
+.sp-close:hover{background:#1b2a4a;color:var(--text)}
+.sp-preview{padding:7px 12px;text-align:center;background:rgba(255,210,63,.07);border-bottom:1px solid rgba(255,210,63,.12);color:#e6cf87;font-size:10px;letter-spacing:.02em;flex:none}
+.sp-messages{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:15px}
+.sp-message{max-width:90%;padding:10px 12px;border:1px solid rgba(255,255,255,.06);border-radius:14px;background:#12213d;color:#e8edf7;font-size:12.5px;line-height:1.55;overflow-wrap:anywhere}
+.sp-message.user{align-self:flex-end;border-color:rgba(67,145,235,.25);border-bottom-right-radius:4px;background:linear-gradient(135deg,#1c5792,#174275)}
+.sp-message.assistant{border-bottom-left-radius:4px}
+.sp-suggestions{display:flex;flex-wrap:wrap;gap:7px;padding:0 15px 12px;flex:none}
+.sp-suggestions button{padding:7px 10px;border:1px solid #2a4268;border-radius:999px;color:#cbd8ef;font-size:11px;transition:background .2s,border-color .2s}
+.sp-suggestions button:hover{background:#172a4a;border-color:#4c74aa}
+.sp-form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);background:#09142a;flex:none}
+.sp-input{flex:1;min-width:0;height:42px;padding:0 12px;border:1px solid #293b5d;border-radius:12px;outline:none;background:#0d1b35;color:var(--text);font:inherit;font-size:13px}
+.sp-input::placeholder{color:#7d8aa4}
+.sp-input:focus{border-color:#438ddd;box-shadow:0 0 0 3px rgba(67,141,221,.12)}
+.sp-send{width:42px;height:42px;flex:none;display:grid;place-items:center;border-radius:12px;background:linear-gradient(145deg,#318fdb,#1b5eb4);box-shadow:0 5px 14px rgba(20,83,157,.28);transition:filter .2s,transform .2s}
+.sp-send:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.sp-send:disabled{opacity:.55;cursor:wait;transform:none}
+.sp-contact{padding:0 14px 12px;text-align:center;color:var(--muted);font-size:10.5px;flex:none}
+.sp-contact a{color:#9fcaff;text-decoration:underline;text-underline-offset:2px}
 
 /* ===== DETAIL ===== */
 /* หน้ารายละเอียด: เป็นหน้าเต็มจอเลื่อนขึ้นมาทับการ์ด (ไม่มีอะไรให้เลื่อนลงต่อ) */
@@ -385,37 +409,6 @@ footer b{color:var(--text);font-family:Archivo,'Helvetica Neue',Arial,sans-serif
   .support-panel{right:52px;width:min(300px,80vw)}
   .stats{grid-template-columns:repeat(3,1fr)}
 }
-/* ===== INTRO TITLE (เปิดเว็บ) ===== */
-#intro{position:fixed;inset:0;z-index:10000;cursor:pointer;overflow:hidden;background:#050404;transition:background-color .5s}
-#intro.out{background-color:transparent;pointer-events:none}
-#intro .vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:transparent;transform-origin:50% 45%;will-change:opacity,transform;
-  transition:opacity 1.3s cubic-bezier(.45,0,.25,1),transform 1.6s cubic-bezier(.3,0,.2,1)}
-#intro.out .vid{opacity:0;transform:scale(1.12)}
-@media (orientation:portrait){ /* มือถือแนวตั้ง: โชว์แถบกลางของคลิป (โลโก้อยู่กลางพอดี) ขอบบน-ล่างค่อยๆ จางเป็นดำ */
-  #intro .vid{inset:auto 0;top:calc(50% - min(31vh,68vw));height:min(62vh,136vw);object-fit:cover;
-    -webkit-mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent)}}
-#intro.still .vid{animation:introStill 2.6s ease-out both}
-@keyframes introStill{from{opacity:0;transform:scale(1.08)}25%{opacity:1}to{opacity:1;transform:scale(1)}}
-#intro .skip,#intro .snd{position:absolute;bottom:20px;z-index:4;font-size:12px;letter-spacing:.2em;color:var(--dim);border:1px solid var(--line);padding:8px 14px;border-radius:99px;background:rgba(0,0,0,.4);transition:color .2s,border-color .2s,opacity .4s}
-#intro .skip{right:20px}#intro .snd{left:20px}
-#intro .skip:hover,#intro .snd:hover{color:var(--text);border-color:var(--red)}
-#intro.out .skip,#intro.out .snd{opacity:0}
-/* ช่วงเล่นวิดีโอ: ซ่อนหน้าเว็บ + หยุดเอฟเฟกต์ทั้งหมด */
-body.intro-lock,body.intro-prep{overflow:hidden}
-body.intro-lock .hero,body.intro-lock .hero *,body.intro-prep .hero,body.intro-prep .hero *{animation-play-state:paused!important}
-body.intro-lock>*:not(#intro):not(script){visibility:hidden}
-/* ก่อนเปลี่ยนฉาก ~1.5 วิ: วาดหน้าเว็บรอไว้ใต้วิดีโอ (ตั้งท่าเริ่มต้น) */
-body.intro-prep .hero .brand,body.intro-prep .hero .status,body.intro-prep .hero .prog,body.intro-prep .hero .stage,body.intro-prep .hero .ctrl,body.intro-prep .hero .hint{opacity:0}
-/* เปลี่ยนฉาก: หน้าเว็บค่อยๆ ไล่ขึ้นมาทีละชั้น */
-body.intro-done .hero .brand{animation:hin .9s cubic-bezier(.2,.8,.2,1) .35s both}
-body.intro-done .hero .status{animation:hin .9s cubic-bezier(.2,.8,.2,1) .5s both}
-body.intro-done .hero .prog{animation:hin .9s cubic-bezier(.2,.8,.2,1) .6s both}
-body.intro-done .hero .stage{animation:hstage 1.2s cubic-bezier(.2,.8,.2,1) .45s both}
-body.intro-done .hero .ctrl{animation:hin .9s cubic-bezier(.2,.8,.2,1) .8s both}
-body.intro-done .hero .hint{animation:hin .9s cubic-bezier(.2,.8,.2,1) .7s both}
-@keyframes hin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-@keyframes hstage{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){#intro{display:none}.brand.logo-top img{animation:none}}
 /* ===== ฉากท้องฟ้ากลางคืนแบบคลิปเปิด ===== */
 .hero::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
   background-image:
@@ -595,59 +588,473 @@ body.of-open .detail,body.of-open .detail *{animation-play-state:paused!importan
 @media (max-width:900px){.wm{display:none}.detail-in{padding-bottom:90px}}
 body.of-open .whatsapp-tab{opacity:0;visibility:hidden;pointer-events:none}
 @media (max-width:900px){body.viewing .support-tab,body.of-open .support-tab,body.viewing .support-panel,body.of-open .support-panel{opacity:0;visibility:hidden;pointer-events:none}}
+@media (max-width:900px){.support-panel{right:52px;width:min(380px,calc(100vw - 72px));height:min(560px,calc(100vh - 40px))}}
+@media (max-width:560px){.support-panel{right:14px;width:calc(100vw - 28px);height:min(560px,calc(100vh - 160px))}}
+@media (min-width:1024px){
+  .sr-cap{
+    position:absolute;
+    z-index:15;
+    left:2%;
+    bottom:3%;
+    display:grid;
+    grid-template-columns:minmax(0,1.15fr) minmax(0,.95fr);
+    gap:0 18px;
+    width:min(52%,860px);
+    min-height:184px;
+    padding:16px 22px 14px 28px;
+    overflow:hidden;
+    isolation:isolate;
+    border:1px solid rgba(109,190,255,.34);
+    border-radius:18px;
+    background:linear-gradient(125deg,rgba(8,27,58,.96),rgba(4,13,32,.95));
+    box-shadow:0 18px 48px rgba(0,0,0,.42),0 0 30px color-mix(in srgb,var(--acc) 24%,transparent);
+  }
+  .sr-cap::before{
+    content:"";
+    position:absolute;
+    z-index:0;
+    inset:0 auto 0 0;
+    width:13px;
+    background:linear-gradient(180deg,var(--acc),color-mix(in srgb,var(--acc) 32%,transparent));
+    clip-path:polygon(0 0,100% 0,70% 100%,0 100%);
+    filter:drop-shadow(0 0 9px var(--acc));
+    pointer-events:none;
+  }
+  .sr-cap-main{
+    z-index:1;
+    display:flex;
+    min-width:0;
+    flex-direction:column;
+    justify-content:center;
+  }
+  .sr-cap-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .sr-cap-count{flex:0 0 auto;color:rgba(222,235,255,.62);font:600 11px Inter,system-ui,sans-serif;letter-spacing:.14em}
+  .sr-cap-title{
+    display:block;
+    margin-top:5px;
+    color:#fff;
+    font:800 clamp(26px,2.5vw,46px)/1 Archivo,"Helvetica Neue",Arial,sans-serif;
+    letter-spacing:-.025em;
+    text-shadow:0 4px 20px rgba(0,0,0,.34);
+  }
+  .sr-cap .showcase-title{display:none}
+  .sr-cap .showcase-description{
+    display:-webkit-box;
+    max-width:none;
+    min-height:0;
+    margin-top:6px;
+    overflow:hidden;
+    font-size:clamp(12px,1vw,15px);
+    line-height:1.28;
+    -webkit-box-orient:vertical;
+    -webkit-line-clamp:3;
+  }
+  .sr-cap-actions{display:flex;align-items:center;gap:12px;margin-top:10px}
+  .sr-cap .showcase-explore{
+    flex:0 0 auto;
+    margin:0;
+    padding:8px 15px;
+    border:1px solid color-mix(in srgb,var(--acc) 68%,white);
+    background:color-mix(in srgb,var(--acc) 76%,#071326);
+    color:#fff;
+    box-shadow:0 0 18px color-mix(in srgb,var(--acc) 28%,transparent);
+    font-size:12px;
+    white-space:nowrap;
+  }
+  .sr-explore-mobile{display:none}
+  .sr-cap .showcase-navigation{flex:1 1 auto;width:auto;min-width:0;margin:0;gap:4px}
+  .sr-cap .showcase-arrow{width:23px;height:24px;flex-basis:23px;font-size:19px}
+  .sr-cap .showcase-dots{justify-content:center;gap:3px}
+  .sr-cap .showcase-dot{width:23px;height:23px;flex:0 0 23px;font-size:10px}
+  .sr-features{
+    z-index:1;
+    display:grid;
+    min-width:0;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    align-items:center;
+  }
+  .sr-feature{
+    display:flex;
+    min-width:0;
+    height:76%;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:8px 9px;
+    text-align:center;
+  }
+  .sr-feature+.sr-feature{border-left:1px solid rgba(135,184,230,.24)}
+  .sr-feature-icon{
+    display:grid;
+    width:clamp(46px,4.2vw,62px);
+    height:clamp(46px,4.2vw,62px);
+    flex:0 0 auto;
+    place-items:center;
+    border:1px solid color-mix(in srgb,var(--acc) 72%,rgba(255,255,255,.3));
+    border-radius:50%;
+    background:color-mix(in srgb,var(--acc) 12%,rgba(5,15,34,.9));
+    box-shadow:0 0 22px color-mix(in srgb,var(--acc) 24%,transparent),inset 0 1px rgba(255,255,255,.08);
+  }
+  .sr-feature-icon svg{display:block;width:27px;height:27px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .sr-feature-label{max-width:112px;color:rgba(239,245,255,.88);font-size:clamp(10px,.78vw,12px);font-weight:600;line-height:1.25}
+  .sr-cap .prog{position:absolute;z-index:2;right:0;bottom:0;left:0;width:auto;height:2px;margin:0;background:rgba(104,158,208,.2)}
+  .sr-cap .prog i{background:var(--acc)}
+  .sr-cap.sr-changing .sr-cap-main,
+  .sr-cap.sr-changing .sr-features{animation:srCaptionIn .36s ease both}
+  .sr-mobile-store-icon{display:none}
+  .sr-trust{
+    position:absolute;
+    z-index:12;
+    right:12%;
+    bottom:3%;
+    left:auto;
+    display:flex;
+    gap:10px;
+    pointer-events:none;
+  }
+}
+@keyframes srCaptionIn{
+  from{opacity:0;transform:translateY(7px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@media (min-width:1024px) and (max-width:1279px){.sr-cap{width:60%}}
+@media (min-width:1024px) and (max-height:800px){.showroom-carousel-stage{top:11%}}
+@media (max-width:1279px){.sr-trust{display:none!important}}
+@media (max-width:1023.98px){
+  .sr-cap-main,.sr-cap-heading,.sr-cap-actions{display:contents}
+  .sr-cap-title,.sr-cap-count,.sr-features,.sr-explore-desktop,.sr-trust{display:none!important}
+  .sr-explore-mobile{display:inline}
+}
+@media (prefers-reduced-motion:reduce){.sr-cap.sr-changing .sr-cap-main,.sr-cap.sr-changing .sr-features{animation:none}}
+@media (max-width:1023.98px){
+  .ah-header{display:none!important}
+  #legacy-catalog{
+    position:relative;
+    z-index:1;
+    display:flex!important;
+    min-height:100svh;
+    overflow:hidden;
+  }
+  .showroom-hero{
+    position:absolute;
+    z-index:5;
+    inset:0 auto auto 0;
+    display:block;
+    width:100%;
+    height:100svh;
+    min-height:0;
+    padding:0;
+    overflow:visible;
+    background:transparent;
+    pointer-events:none;
+  }
+  .showroom-desktop,.showroom-intro,.showroom-mobile,.showroom-products,.showroom-controls{display:none!important}
+  .showroom-carousel{
+    position:absolute;
+    inset:0;
+    display:block;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    padding:0;
+    pointer-events:none;
+  }
+  .showroom-carousel-stage{
+    position:absolute;
+    top:18.7%;
+    left:50%;
+    width:100%;
+    height:clamp(380px,52vh,560px);
+    transform:translateX(-50%);
+  }
+  .showroom-carousel-stage .stage{height:100%;margin:0;transform:none}
+  .showroom-carousel-stage .slide{width:clamp(220px,min(21vw,30vh),330px)}
+  .showcase-info.sr-cap{
+    position:absolute;
+    inset:0;
+    display:block;
+    width:auto;
+    height:100%;
+    margin:0;
+    padding:0;
+    overflow:visible;
+    border:0;
+    border-radius:0;
+    background:transparent;
+    box-shadow:none;
+    backdrop-filter:none;
+    pointer-events:none;
+  }
+  .sr-cap-main,.sr-cap-heading,.sr-cap-actions{display:contents}
+  .sr-cap-heading,.sr-cap-title,.showcase-title,.showcase-tag,.showcase-description,.showcase-explore,.sr-features{display:none!important}
+  .showcase-navigation{
+    position:absolute;
+    right:0;
+    bottom:167px;
+    left:0;
+    display:flex;
+    justify-content:center;
+    width:100%;
+    gap:10px;
+    margin:0;
+    pointer-events:auto;
+  }
+  .sr-cap .showcase-arrow{
+    width:46px;
+    height:46px;
+    flex-basis:46px;
+    border:0;
+    background:transparent;
+    font-size:22px;
+  }
+  .sr-cap .showcase-dots{display:none}
+  .sr-cap .counter{
+    display:block!important;
+    min-width:64px;
+    color:var(--text);
+    font-size:15px;
+    font-weight:600;
+    line-height:46px;
+    text-align:center;
+  }
+  .sr-cap .prog{
+    position:absolute;
+    right:12%;
+    bottom:151px;
+    left:12%;
+    display:block;
+    width:auto;
+    height:2px;
+    margin:0;
+    background:rgba(255,255,255,.16);
+  }
+  .sr-cap .prog i{background:var(--acc)}
+  .sr-trust{
+    position:absolute;
+    right:auto;
+    bottom:102px;
+    left:14px;
+    display:flex!important;
+    gap:10px;
+    pointer-events:none;
+  }
+  .sr-mobile-store-icon{
+    position:absolute;
+    z-index:15;
+    top:24px;
+    right:12px;
+    display:grid;
+    width:42px;
+    height:42px;
+    place-items:center;
+    border:1px solid rgba(110,190,255,.5);
+    border-radius:50%;
+    background:rgba(7,22,47,.82);
+    color:#eaf5ff;
+    box-shadow:0 6px 20px rgba(0,0,0,.35),0 0 16px rgba(45,151,255,.2);
+    pointer-events:auto;
+  }
+  .sr-mobile-store-icon svg{width:21px;height:21px}
+  body.at-showroom .support-tab{right:14px;bottom:76px}
+  body.at-showroom .whatsapp-tab{right:14px;bottom:16px;width:auto;height:48px}
+  body.at-showroom .whatsapp-tab .wa-label{display:inline}
+}
 </style>
 </head>
 <body>
-<!-- ================= INTRO TITLE (วิดีโอ) ================= -->
-<div id="intro" aria-label="ASSURICH intro">
-  <video class="vid" src="assurich_intro_smooth.mp4" poster="images/intro-poster.jpg" muted autoplay playsinline webkit-playsinline preload="auto"></video>
-  <button class="snd" type="button" aria-label="เปิดเสียง">🔇 SOUND</button>
-  <button class="skip" type="button">SKIP ›</button>
-</div>
-<script>
-(function(){
-  var el=document.getElementById('intro'),b=document.body,v=el.querySelector('.vid'),snd=el.querySelector('.snd'),seen=false;
-  try{seen=sessionStorage.getItem('introSeen')==='1'}catch(e){}
-  if(seen||matchMedia('(prefers-reduced-motion: reduce)').matches){el.remove();return}
-  var PREP=1.5, OUT=0.75; /* วินาทีก่อนวิดีโอจบ: เริ่มเตรียมหน้าเว็บ / เริ่มเปลี่ยนฉาก */
-  b.classList.add('intro-lock');
-  var prepped=false,done=false,t;
-  function prep(){if(prepped)return;prepped=true;b.classList.add('intro-prep');b.classList.remove('intro-lock')}
-  function end(){if(done)return;done=true;clearTimeout(t);prep();
-    requestAnimationFrame(function(){requestAnimationFrame(function(){ /* ให้หน้าเว็บวาดเสร็จก่อน 1 เฟรม แล้วค่อยเริ่ม */
-      el.classList.add('out');b.classList.remove('intro-prep');b.classList.add('intro-done');
-      dispatchEvent(new Event('introdone'));
-    })});
-    try{sessionStorage.setItem('introSeen','1')}catch(e){}
-    setTimeout(function(){
-      var fade=setInterval(function(){v.volume=Math.max(0,v.volume-.1);if(v.volume<=0){clearInterval(fade);v.pause()}},60);
-    },200);
-    setTimeout(function(){v.pause();el.remove()},1800)}
-  (function watch(){ /* ตามเวลาวิดีโอแบบละเอียดทุกเฟรม */
-    if(done)return;
-    var d=v.duration;
-    if(d&&!v.paused){var left=d-v.currentTime;if(left<=PREP)prep();if(left<=OUT)end()}
-    requestAnimationFrame(watch)})();
-  v.addEventListener('ended',end);
-  v.addEventListener('error',end);
-  t=setTimeout(end,9000); /* กันค้าง: ถ้าวิดีโอโหลดช้า/ไม่เล่น ข้ามไปหน้าเว็บ */
-  /* มือถือ (โดยเฉพาะ iPhone) ไม่โหลดวิดีโอล่วงหน้า ต้องสั่งเล่นทันที ห้ามรอ canplaythrough */
-  var stillT;
-  function still(){ /* เล่นวิดีโอไม่ได้ (โหมดประหยัดแบต/เน็ตช้า): โชว์ภาพโลโก้จากคลิปแทน 2.6 วิ แล้วเข้าเว็บ */
-    if(done||stillT)return; clearTimeout(t); try{v.pause()}catch(e){}
-    el.classList.add('still'); stillT=setTimeout(end,2600)}
-  v.muted=true; v.defaultMuted=true;
-  var p=v.play(); if(p&&p.catch)p.catch(still);
-  setTimeout(function(){ if(!done&&v.currentTime<0.15)still() },3500); /* 3.5 วิแล้วยังไม่เริ่มเล่น */
-  snd.addEventListener('click',function(e){e.stopPropagation();v.muted=!v.muted;snd.textContent=v.muted?'🔇 SOUND':'🔊 SOUND'});
-  el.addEventListener('click',end);
-  addEventListener('keydown',function(e){if(e.key==='Escape'||e.key==='Enter'){end()}});
-})();
-</script>
-<div class="wm">AVISION · Rev3</div>
+<!-- ================= SHOWROOM HOMEPAGE ================= -->
+<header class="ah-header" id="ah-header">
+  <div class="ah-inner">
+    <a class="ah-logo" href="#top" aria-label="ASSURICH Industries Pte Ltd – Home">
+      <img src="assets/brand/logo.svg" alt="ASSURICH Industries Pte Ltd" width="227" height="74">
+    </a>
+    <nav class="ah-nav" id="ah-nav" aria-label="Main">
+      <ul class="ah-menu">
+        <li class="ah-item"><a class="ah-link" href="#top" aria-current="page">Home</a></li>
+        <li class="ah-item">
+          <button class="ah-link" type="button" aria-expanded="false" aria-controls="dd-about">About Us
+            <svg class="ah-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="ah-drop" id="dd-about">
+            <li><a href="#catalog" data-showcase="about">Company Profile</a></li>
+            <li><a href="#catalog" data-showcase="about">43 Years of History</a></li>
+            <li><a href="#offices" data-action="offices">ASEAN Service Network</a></li>
+            <li><a href="#catalog" data-showcase="robot">Brand Partners</a></li>
+          </ul>
+        </li>
+        <li class="ah-item">
+          <button class="ah-link" type="button" aria-expanded="false" aria-controls="dd-products">Products
+            <svg class="ah-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="ah-drop" id="dd-products">
+            <li><a href="#catalog" data-showcase="robot">Robotics Automation</a></li>
+            <li><a href="#catalog" data-showcase="robot">Cobot Welding Robot</a></li>
+            <li><a href="#catalog" data-showcase="erw">Engine Rebuild Equipment</a></li>
+            <li><a href="#catalog" data-showcase="onsite">On-Site Machine Tools</a></li>
+            <li><a href="#catalog">All Products</a></li>
+          </ul>
+        </li>
+        <li class="ah-item">
+          <button class="ah-link" type="button" aria-expanded="false" aria-controls="dd-support">Support
+            <svg class="ah-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="ah-drop" id="dd-support">
+            <li><a href="#supBtn" data-action="support">Technical Support</a></li>
+            <li><a href="#offices" data-action="offices">After-Sales Service</a></li>
+            <li><a href="#catalog">Catalogs &amp; Downloads</a></li>
+            <li><a href="#catalog" data-showcase="robot">ROI Calculator</a></li>
+          </ul>
+        </li>
+        <li class="ah-item">
+          <button class="ah-link" type="button" aria-expanded="false" aria-controls="dd-news">News &amp; Events
+            <svg class="ah-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="ah-drop" id="dd-news">
+            <li><a href="#catalog" data-showcase="about">Company News</a></li>
+            <li><a href="#catalog" data-showcase="about">Exhibitions &amp; Events</a></li>
+            <li><a href="#catalog" data-showcase="robot">Case Studies</a></li>
+          </ul>
+        </li>
+        <li class="ah-item"><a class="ah-link" href="#offices" data-action="offices">Contact Us</a></li>
+      </ul>
+    </nav>
+    <div class="ah-actions">
+      <button class="ah-icon-btn" id="ah-search-btn" type="button" aria-label="Search" aria-expanded="false" aria-controls="ah-search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      </button>
+      <a class="ah-cta" href="#offices" data-action="offices">Enquiry
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>
+      </a>
+      <button class="ah-icon-btn ah-burger" id="ah-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="ah-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <form class="ah-search" id="ah-search" role="search" action="#catalog" hidden>
+    <input type="search" name="q" placeholder="Search products, e.g. cobot welding" aria-label="Search">
+    <button type="submit">Search</button>
+    <span class="ah-search-status" role="status" aria-live="polite"></span>
+  </form>
+</header>
+
+<section class="showroom-hero" id="top" aria-label="ASSURICH showroom">
+  <div class="showroom-desktop" aria-hidden="true">
+    <div class="showroom-scene">
+      <img src="assets/hero/layers/layer-base.webp" alt="" style="left:0;top:0;width:100%">
+      <img src="assets/hero/layers/layer-light-trails.webp" alt="" style="left:0;top:66.319%;width:100%">
+      <img src="assets/hero/layers/layer-skyline.webp" alt="" style="left:53.125%;top:29.583%;width:33.789%">
+      <img src="assets/hero/layers/layer-merlion.webp" alt="" style="left:78.398%;top:20.833%;width:22.383%">
+      <a class="showroom-store-link" href="marketplace.html" aria-label="Browse the ASSURICH Marketplace">
+        <img src="assets/hero/building-marketplace.webp" alt="ASSURICH Marketplace showroom – ASSURICH Robotics Sdn. Bhd." width="1600" height="872" loading="eager" decoding="async">
+      </a>
+      <img class="showroom-person" src="assets/slides/slide-1-person.webp" alt="">
+      <img class="showroom-anniversary" src="assets/slides/badge-43years.webp" alt="">
+      <p class="showroom-since">Since 1983<br><em>Together for a Smarter, Stronger Tomorrow</em></p>
+    </div>
+  </div>
+  <div class="showroom-intro">
+    <img class="showroom-anniversary-badge" src="assets/slides/badge-43years.webp" alt="43 Years of Trust, Innovation &amp; Industrial Excellence">
+    <p class="showroom-seo">Industrial Automation · Robotics<br>Engine Rebuilding · On-Site Machining · Pumps &amp; Valves</p>
+  </div>
+  <div class="showroom-mobile">
+    <div class="showroom-mobile-slide">
+      <div class="showroom-mobile-stage">
+        <img src="assets/slides/slide-1-person.webp" alt="ASSURICH Group CEO">
+      </div>
+      <img class="showroom-mobile-badge" src="assets/slides/badge-43years.webp" alt="43 Years of Trust, Innovation &amp; Industrial Excellence">
+      <p class="showroom-mobile-since">Since 1983</p>
+      <p class="showroom-mobile-tagline">Together for a Smarter, Stronger Tomorrow</p>
+      <a class="showroom-mobile-cta" href="#catalog" data-showcase="about">Our Story <span aria-hidden="true">›</span></a>
+    </div>
+    <div class="showroom-mobile-store">
+      <a href="marketplace.html" aria-label="Browse the ASSURICH Marketplace">
+        <img src="assets/hero/building-marketplace.webp" alt="ASSURICH Marketplace showroom – ASSURICH Robotics Sdn. Bhd." width="1600" height="872" loading="eager" decoding="async">
+      </a>
+    </div>
+  </div>
+  <div class="showroom-products" aria-label="Featured products">
+    <div class="showroom-products-track">
+      <a class="showroom-product" href="#catalog" data-showcase="robot" data-search="cobot welding robot">
+        <img src="assets/products/cobot-welding.webp" alt=""><span>Cobot Welding<br>Robot</span>
+      </a>
+      <a class="showroom-product" href="#catalog" data-showcase="robot" data-search="seam tracking camera">
+        <img src="assets/products/seam-tracking.webp" alt=""><span>Seam Tracking<br>Camera</span>
+      </a>
+      <a class="showroom-product" href="#catalog" data-showcase="onsite" data-search="walking track rail">
+        <img src="assets/products/walking-track.webp" alt=""><span>Walking Track<br>Rail</span>
+      </a>
+      <a class="showroom-product" href="#catalog" data-showcase="onsite" data-search="axis positioner">
+        <img src="assets/products/axis-positioner.webp" alt=""><span>Axis Positioner</span>
+      </a>
+    </div>
+  </div>
+  <section class="showroom-carousel" id="catalog" aria-label="Explore the six ASSURICH pillars">
+    <a class="sr-mobile-store-icon" href="marketplace.html" aria-label="Browse the ASSURICH Marketplace">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 10h18l-1.6-6H4.6L3 10Z"/>
+        <path d="M5 10v10h14V10M9 20v-6h6v6M3 10c0 1.7 1.2 3 2.8 3s2.7-1.3 2.7-3c0 1.7 1.2 3 2.7 3s2.8-1.3 2.8-3c0 1.7 1.2 3 2.7 3s2.8-1.3 2.8-3"/>
+      </svg>
+    </a>
+    <div class="showroom-carousel-stage">
+      <div class="stage" id="stage"><div class="track" id="track"></div></div>
+    </div>
+    <div class="showcase-info sr-cap" id="showcaseInfo" aria-live="polite">
+      <div class="sr-cap-main">
+        <div class="sr-cap-heading">
+          <p class="showcase-tag" id="showcaseTag"></p>
+          <span class="sr-cap-count" id="srCapCount"></span>
+        </div>
+        <div class="sr-cap-title" id="srCapTitle"></div>
+        <h1 class="showcase-title" id="showcaseTitle"></h1>
+        <p class="showcase-description" id="showcaseDescription"></p>
+        <div class="sr-cap-actions">
+          <button class="showcase-explore" id="showcaseExplore" type="button">
+            <span class="sr-explore-mobile">Explore</span>
+            <span class="sr-explore-desktop">Explore More</span>
+            <span aria-hidden="true">→</span>
+          </button>
+          <div class="showcase-navigation" aria-label="Choose a pillar">
+            <button class="showcase-arrow" id="prev" type="button" aria-label="Previous pillar">‹</button>
+            <div class="showcase-dots">
+              <button class="showcase-dot" type="button" data-index="0" aria-label="Show Engine Rebuilding">1</button>
+              <button class="showcase-dot" type="button" data-index="1" aria-label="Show On-Site Machining">2</button>
+              <button class="showcase-dot" type="button" data-index="2" aria-label="Show About ASSURICH">3</button>
+              <button class="showcase-dot" type="button" data-index="3" aria-label="Show Robotics">4</button>
+              <button class="showcase-dot" type="button" data-index="4" aria-label="Show Robocare">5</button>
+              <button class="showcase-dot" type="button" data-index="5" aria-label="Show Valves">6</button>
+            </div>
+            <button class="showcase-arrow" id="next" type="button" aria-label="Next pillar">›</button>
+            <span class="counter" id="counter">01 / 06</span>
+          </div>
+        </div>
+      </div>
+      <div class="sr-features" role="list" aria-label="Category highlights">
+        <div class="sr-feature" role="listitem"><span class="sr-feature-icon"></span><span class="sr-feature-label"></span></div>
+        <div class="sr-feature" role="listitem"><span class="sr-feature-icon"></span><span class="sr-feature-label"></span></div>
+        <div class="sr-feature" role="listitem"><span class="sr-feature-icon"></span><span class="sr-feature-label"></span></div>
+      </div>
+      <div class="prog"><i id="progbar"></i></div>
+    </div>
+    <div class="hero-certifications sr-trust" aria-label="ISO 9001 and BizSAFE certifications">
+      <img class="iso-logo" src="images/iso-9001-white.png" alt="ISO 9001:2015" decoding="async">
+      <img class="bizsafe-logo" src="images/bizsafe-level-4.png" alt="BizSAFE Enterprise Level 4" decoding="async">
+    </div>
+  </section>
+  <div class="showroom-controls" aria-label="Featured products">
+    <button class="showroom-arrow" type="button" data-product-dir="-1" aria-label="Previous featured product">‹</button>
+    <div class="showroom-dots">
+      <button type="button" aria-label="Show product 1" aria-current="true"></button>
+      <button type="button" aria-label="Show product 2" aria-current="false"></button>
+      <button type="button" aria-label="Show product 3" aria-current="false"></button>
+      <button type="button" aria-label="Show product 4" aria-current="false"></button>
+    </div>
+    <button class="showroom-arrow" type="button" data-product-dir="1" aria-label="Next featured product">›</button>
+  </div>
+</section>
 
 <!-- ================= HERO ================= -->
-<section class="hero" id="top">
+<section class="hero" id="legacy-catalog" aria-label="Legacy ASSURICH product catalog">
   <div class="city-backdrop" aria-hidden="true"></div>
   <canvas id="fx"></canvas>
   <div class="rays"></div>
@@ -659,20 +1066,7 @@ body.of-open .whatsapp-tab{opacity:0;visibility:hidden;pointer-events:none}
     <svg viewBox="0 0 24 24" fill="none" stroke="#e8b53e" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M8 10l4-3 4 3M8.5 14.5h7"/></svg>
     <span>ASSURICH Referrer Scheme</span><em>(ARS)</em>
   </div>
-  <div class="hero-certifications" aria-label="ISO 9001 and BizSAFE certifications">
-    <img class="iso-logo" src="images/iso-9001-white.png" alt="ISO 9001:2015" decoding="async">
-    <img class="bizsafe-logo" src="images/bizsafe-level-4.png" alt="BizSAFE Enterprise Level 4" decoding="async">
-  </div>
-
-  <div class="stage" id="stage"><div class="track" id="track"></div></div>
-
   <div class="hint">Click any card to browse. Tap the card in the middle to explore.</div>
-  <div class="ctrl">
-    <button id="prev" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
-    <div class="counter" id="counter"><b>01</b> / 06</div>
-    <button id="next" aria-label="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button>
-  </div>
-  <div class="prog"><i id="progbar"></i></div>
   <div class="marquee"><div class="mq" id="mq"></div></div>
 </section>
 
@@ -691,7 +1085,7 @@ body.of-open .whatsapp-tab{opacity:0;visibility:hidden;pointer-events:none}
 </footer>
 
 <!-- ================= SUPPORT ================= -->
-<button class="support-tab" id="supBtn" aria-label="Customer support">
+<button class="support-tab" id="supBtn" type="button" aria-label="Open AI customer support" aria-controls="supPanel" aria-expanded="false">
   <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M3 18v-6a9 9 0 0118 0v6"/><path d="M21 19a2 2 0 01-2 2h-1v-6h3zM3 19a2 2 0 002 2h1v-6H3z"/></svg></span>
   <span class="vt">Customer Support</span>
 </button>
@@ -699,15 +1093,26 @@ body.of-open .whatsapp-tab{opacity:0;visibility:hidden;pointer-events:none}
   <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.4 8.4 0 01-12.4 7.4L3 20l1.2-4.8A8.4 8.4 0 1120.5 11.5z"/><path d="M9 8.5c.3-.6.6-.6.9-.6h.4c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4-.1.6.4.7 1 1.3 1.7 1.7.2.1.4.1.6-.1l.6-.5c.2-.2.4-.2.6-.1l1.7.7c.3.1.4.3.4.5v.4c0 .3 0 .6-.6.9-.5.3-1.6.5-3.1-.1-1.6-.7-2.9-2-3.6-3.6-.6-1.5-.4-2.6-.1-3.1z"/></svg></span>
   <span class="wa-label">WhatsApp</span>
 </a>
-<div class="support-panel" id="supPanel">
-  <button class="sp-close" id="supClose">×</button>
-  <h4>Customer Support</h4>
-  <p>Talk to our technical & after-sales team in 6 ASEAN countries.</p>
-  <div class="sp-row"><span>Thailand</span><span>+66 2 029 9378</span></div>
-  <div class="sp-row"><span>Singapore</span><span>+65 6459 1069</span></div>
-  <div class="sp-row"><span>WhatsApp</span><span>+65 9818 3419</span></div>
-  <div class="sp-row"><span>Email</span><span>sales@assurich.com</span></div>
-  <a class="btn red" style="margin-top:14px;width:100%;justify-content:center" href="https://www.assurich.com/en/">Request a callback →</a>
+<div class="support-panel" id="supPanel" role="dialog" aria-label="ASSURICH AI Support" aria-hidden="true">
+  <button class="sp-close" id="supClose" type="button" aria-label="Close customer support">×</button>
+  <div class="sp-head">
+    <span class="sp-avatar" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v2M5 9h14v9H5zM9 13h.01M15 13h.01M9 18v2M15 18v2M3 12v3M21 12v3"/></svg></span>
+    <div><h4>ASSURICH Support</h4><div class="sp-status"><i></i>Claude AI assistant</div></div>
+  </div>
+  <div class="sp-preview">Messages go to Anthropic · AI can be wrong · Don’t share sensitive data</div>
+  <div class="sp-messages" id="spMessages" role="log" aria-live="polite" aria-relevant="additions">
+    <div class="sp-message assistant">Hi! I’m ASSURICH’s AI support assistant. Ask me about our products and services, or how to contact our team.</div>
+  </div>
+  <div class="sp-suggestions" aria-label="Suggested questions">
+    <button type="button" data-question="Tell me about your products and services">Products &amp; services</button>
+    <button type="button" data-question="I would like to request a quote">Request a quote</button>
+    <button type="button" data-question="I want to talk to a person">Talk to a person</button>
+  </div>
+  <form class="sp-form" id="spForm">
+    <input class="sp-input" id="spInput" type="text" maxlength="500" placeholder="Ask about ASSURICH..." aria-label="Ask ASSURICH Support" autocomplete="off">
+    <button class="sp-send" type="submit" aria-label="Send message"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button>
+  </form>
+  <div class="sp-contact">Need a person? <a href="tel:+6564591069">Singapore</a> · <a href="tel:+6620299378">Thailand</a> · <a href="mailto:sales@assurich.com">Email us</a></div>
 </div>
 
 
@@ -749,13 +1154,74 @@ care:`<svg viewBox="0 0 300 470" preserveAspectRatio="xMidYMid slice"><defs><lin
 
 /* ---------- DATA ---------- */
 const SLIDES = [
- {key:'erw', art:'erwPoster', poster:true, title:'ERW', word:'ERW', acc:'#24466b', sub:'Engine rebuilding equipment', tag:'PILLAR 2'},
- {key:'onsite', art:'onsiteCard', poster:true, title:'On-Site', word:'On-Site', acc:'#e3141f', sub:'On-site machining tools', tag:'PILLAR 3'},
- {key:'about', poster:true, title:'About Assurich', word:'Assurich', acc:'#e8b53e', sub:'43+ years · 6 countries', tag:'01'},
- {key:'robot', art:'robotCard', poster:true, title:'Robot A1', word:'Robot A1', acc:'#f5a623', sub:'Cobots & material handling', tag:'PILLAR 1'},
- {key:'care', art:'robocareCard', poster:true, title:'Robocare', word:'Robocare', acc:'#2fa86c', sub:'Healthcare robotics', tag:'PILLAR 5'},
- {key:'valves', art:'valvesCard', poster:true, title:'Valves', word:'Valves', acc:'#168dff', sub:'Industrial valve shop', tag:'PILLAR 4 · SHOP'}
+ {key:'erw', art:'erwPoster', poster:true, title:'ERW', word:'ERW', acc:'#24466b', sub:'Engine rebuilding equipment', tag:'PILLAR 2', description:'Precision equipment and trusted brands for complete engine rebuilding workshops.'},
+ {key:'onsite', art:'onsiteCard', poster:true, title:'On-Site', word:'On-Site', acc:'#e3141f', sub:'On-site machining tools', tag:'PILLAR 3', description:'Portable machining and welding solutions, supported wherever the work takes you.'},
+ {key:'about', poster:true, title:'About Assurich', word:'Assurich', acc:'#e8b53e', sub:'43+ years · 6 countries', tag:'ABOUT ASSURICH', description:'More than 43 years of industrial expertise, serving customers across six ASEAN countries.'},
+ {key:'robot', art:'robotCard', poster:true, title:'Robot A1', word:'Robot A1', acc:'#f5a623', sub:'Cobots & material handling', tag:'PILLAR 1', description:'Robotics, collaborative automation and material handling for smarter production.'},
+ {key:'care', art:'robocareCard', poster:true, title:'Robocare', word:'Robocare', acc:'#2fa86c', sub:'Healthcare robotics', tag:'PILLAR 5', description:'Thoughtful healthcare robotics that support responsive care and daily operations.'},
+ {key:'valves', art:'valvesCard', poster:true, title:'Valves', word:'Valves', acc:'#168dff', sub:'Industrial valve shop', tag:'PILLAR 4 · SHOP', description:'Pumps, valves and couplings with practical solutions for industrial flow control.'}
 ];
+
+const CAP_TITLE = {
+  erw: 'Engine Rebuilding',
+  onsite: 'On-Site',
+  about: 'About ASSURICH',
+  robot: 'Robot A1',
+  care: 'Robocare',
+  valves: 'Valves & Pumps'
+};
+const FEATURES = {
+  erw: [
+    {label:'Precision Machining',icon:'precision'},
+    {label:'Proven OEM Brands',icon:'oem'},
+    {label:'Training & Service',icon:'training'}
+  ],
+  onsite: [
+    {label:'Expert Support',icon:'support'},
+    {label:'Reliable Quality',icon:'quality'},
+    {label:'Fast Response',icon:'response'}
+  ],
+  about: [
+    {label:'43+ Years',icon:'years'},
+    {label:'6 ASEAN Countries',icon:'asean'},
+    {label:'ISO 9001 Certified',icon:'iso'}
+  ],
+  robot: [
+    {label:'Welding Cobots',icon:'welding'},
+    {label:'Higher Productivity',icon:'productivity'},
+    {label:'Local Integration',icon:'integration'}
+  ],
+  care: [
+    {label:'Elderly Care',icon:'care'},
+    {label:'Safety First',icon:'safety'},
+    {label:'Smart Monitoring',icon:'monitor'}
+  ],
+  valves: [
+    {label:'Pumps & Valves',icon:'pumps'},
+    {label:'Genuine Brands',icon:'genuine'},
+    {label:'Spare Parts Supply',icon:'parts'}
+  ]
+};
+const FEATURE_ICON_PATHS = {
+  precision: ['M12 3.2a8.8 8.8 0 1 0 0 17.6a8.8 8.8 0 1 0 0-17.6','M12 8.5a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0-7','M12 2v3M12 19v3M2 12h3M19 12h3'],
+  oem: ['M12 3 19 6v5c0 4.7-3.1 8-7 10-3.9-2-7-5.3-7-10V6z','m9 12 2 2 4-4'],
+  training: ['M4 5.5c2.8-1 5.5-.8 8 1v13c-2.5-1.8-5.2-2-8-1z','M20 5.5c-2.8-1-5.5-.8-8 1v13c2.5-1.8 5.2-2 8-1z','M12 7v12'],
+  support: ['M4 13v-1a8 8 0 0 1 16 0v1','M4 13h3v6H6a2 2 0 0 1-2-2z','M20 13h-3v6h1a2 2 0 0 0 2-2z','M17 19a5 5 0 0 1-5 2'],
+  quality: ['M12 3 19 6v5c0 4.7-3.1 8-7 10-3.9-2-7-5.3-7-10V6z','m9 12 2 2 4-4'],
+  response: ['M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18','M12 7v5l3 2'],
+  years: ['M12 3 14.5 8.2 20 9l-4 4 .9 5.7L12 16l-4.9 2.7L8 13l-4-4 5.5-.8z','M8 21l-1 2M16 21l1 2'],
+  asean: ['M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18','M3.5 12h17','M12 3a14 14 0 0 1 0 18','M12 3a14 14 0 0 0 0 18'],
+  iso: ['M7 3h10v12H7z','M9 7h6M9 10h6','m9 15-1 6 4-2 4 2-1-6'],
+  welding: ['m12 2 1.8 6.2L20 6l-3.8 5.1L22 13l-6.4 1.1L18 20l-5.4-3.8L9 22l.8-6.5L4 18l3.2-5.7L1 10l6.5-.7L5 3l5.8 3z'],
+  productivity: ['M4 19V5','M4 19h17','m7 15 4-4 3 2 5-6','m16 7h3v3'],
+  integration: ['M12 12 5 5M12 12l7-7M12 12v8','M3 3h4v4H3z','M17 3h4v4h-4z','M10 18h4v4h-4z'],
+  care: ['M20.8 8.8c0 5-8.8 10-8.8 10s-8.8-5-8.8-10a4.8 4.8 0 0 1 8.8-2.5 4.8 4.8 0 0 1 8.8 2.5z'],
+  safety: ['M12 3 19 6v5c0 4.7-3.1 8-7 10-3.9-2-7-5.3-7-10V6z','m9 12 2 2 4-4'],
+  monitor: ['M4 4h16v12H4z','M8 20h8M12 16v4','M7 9h4M7 12h2M15 8v4'],
+  pumps: ['M5 8h14v8H5z','M8 8V5h8v3','M8 16v3h8v-3','M2 12h3M19 12h3','M12 8v8'],
+  genuine: ['M12 3 14.5 8.2 20 9l-4 4 .9 5.7L12 16l-4.9 2.7L8 13l-4-4 5.5-.8z','m10 11 1.5 1.5L14.5 9'],
+  parts: ['m14.7 6.3 3-3a5 5 0 0 1-6.4 6.4l-7.5 7.5a2.1 2.1 0 0 0 3 3l7.5-7.5a5 5 0 0 0 6.4-6.4l-3 3z']
+};
 
 const L = (name, desc, url, logo) => ({name, desc, url, logo});
 const RA1 = b => 'https://robota1.com/#/products?brand='+b; /* เปิดหน้าสินค้า robota1.com กรองเฉพาะแบรนด์นั้น */
@@ -993,6 +1459,12 @@ care:()=>`
 const track = document.getElementById('track');
 const counter = document.getElementById('counter');
 const N = SLIDES.length;
+const showcaseInfo = document.getElementById('showcaseInfo');
+const showcaseDots = [...document.querySelectorAll('.showcase-dot')];
+const srCapTitle = document.getElementById('srCapTitle');
+const srCapCount = document.getElementById('srCapCount');
+const srFeatureSlots = [...document.querySelectorAll('.sr-feature')];
+const SVG_NS = 'http://www.w3.org/2000/svg';
 let cur = SLIDES.findIndex(s=>s.key==='about');
 
 SLIDES.forEach((s,i)=>{
@@ -1007,19 +1479,44 @@ SLIDES.forEach((s,i)=>{
 });
 const slides=[...track.children];
 
+function createFeatureIcon(name){
+  const svg=document.createElementNS(SVG_NS,'svg');
+  svg.setAttribute('viewBox','0 0 24 24');
+  svg.setAttribute('aria-hidden','true');
+  for(const d of FEATURE_ICON_PATHS[name]||[]){
+    const path=document.createElementNS(SVG_NS,'path');
+    path.setAttribute('d',d);
+    svg.appendChild(path);
+  }
+  return svg;
+}
+
+function renderFeatures(key){
+  const features=FEATURES[key];
+  srFeatureSlots.forEach((slot,index)=>{
+    const feature=features[index];
+    const icon=slot.querySelector('.sr-feature-icon');
+    icon.replaceChildren(createFeatureIcon(feature.icon));
+    slot.querySelector('.sr-feature-label').textContent=feature.label;
+  });
+}
+
 function layout(){
   const w = Math.min(window.innerWidth,1500);
-  const gap = Math.max(140, Math.min(w*0.2, window.innerHeight*0.34));
+  const defaultGap = Math.max(140, Math.min(w*0.2, window.innerHeight*0.34));
+  const showroomDesktop = document.querySelector('.showroom-carousel-stage') && window.innerWidth > 1023;
+  const cardWidth = slides.length ? slides[0].getBoundingClientRect().width : 0;
+  const gap = showroomDesktop ? Math.max(140, cardWidth*1.05) : defaultGap;
   slides.forEach((el,i)=>{
     let d = i-cur;
     if(d > N/2) d -= N; if(d < -N/2) d += N;
     const ad = Math.abs(d);
     const x = d*gap - (ad>1 ? Math.sign(d)*gap*0.32*(ad-1) : 0);
-    const rot = -d*28;
+    const rot = -d*22;
     const sc = ad===0 ? 1.12 : 1-ad*0.12;
     const z = -ad*140;
     el.style.transform = `translate(-50%,-50%) translateX(${x}px) translateZ(${z}px) rotateY(${rot}deg) scale(${sc})`;
-    el.style.opacity = ad>2 ? 0 : 1;
+    el.style.opacity = ad>2 ? 0 : ad===2 ? .55 : 1;
     el.style.filter = ad===0 ? 'none' : `brightness(${1-ad*0.22})`;
     el.style.zIndex = 10-ad;
     el.style.pointerEvents = ad>2 ? 'none':'auto';
@@ -1027,13 +1524,27 @@ function layout(){
   });
   const S=SLIDES[cur];
   document.documentElement.style.setProperty('--acc',S.acc);
+  showcaseInfo.style.setProperty('--acc',S.acc);
+  document.getElementById('showcaseTag').textContent=S.tag;
+  srCapTitle.textContent=CAP_TITLE[S.key];
+  srCapCount.textContent=`${String(cur+1).padStart(2,'0')}/${String(N).padStart(2,'0')}`;
+  srCapCount.setAttribute('aria-label',`Slide ${cur+1} of ${N}`);
+  renderFeatures(S.key);
+  document.getElementById('showcaseTitle').textContent=S.title;
+  document.getElementById('showcaseDescription').textContent=S.description;
+  showcaseDots.forEach((dot,i)=>dot.setAttribute('aria-current',String(i===cur)));
   const bw=document.getElementById('bigword');
   if(bw.dataset.k!==S.key){bw.dataset.k=S.key;bw.textContent=S.word;bw.classList.remove('pop');void bw.offsetWidth;bw.classList.add('pop');}
-  counter.innerHTML = `<b>${String(cur+1).padStart(2,'0')}</b> / ${String(N).padStart(2,'0')}`;
+  counter.textContent=`${String(cur+1).padStart(2,'0')} / ${String(N).padStart(2,'0')}`;
+  showcaseInfo.classList.remove('sr-changing');
+  void showcaseInfo.offsetWidth;
+  showcaseInfo.classList.add('sr-changing');
 }
 function go(i){ cur=(i+N)%N; layout(); openPane(cur,false); }
 document.getElementById('prev').onclick=()=>go(cur-1);
 document.getElementById('next').onclick=()=>go(cur+1);
+showcaseDots.forEach(dot=>dot.addEventListener('click',()=>go(Number(dot.dataset.index))));
+document.getElementById('showcaseExplore').addEventListener('click',()=>openPane(cur,true));
 window.addEventListener('resize',layout);
 document.addEventListener('keydown',e=>{ if(e.key==='ArrowLeft')go(cur-1); if(e.key==='ArrowRight')go(cur+1); });
 
@@ -1074,7 +1585,7 @@ function closePane(fromHistory){
 }
 document.getElementById('backBtn').onclick=()=>closePane();
 window.addEventListener('popstate',()=>closePane(true)); /* ปุ่มย้อนกลับของเบราว์เซอร์/มือถือ = กลับไปการ์ด */
-document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(offOpen())closeOffices(); else closePane(); } });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(sp.classList.contains('open'))setSupportOpen(false,true); else if(offOpen())closeOffices(); else closePane(); } });
 
 
 /* ---------- OFFICES POPUP (ข้อมูลสาขา แก้ได้ที่นี่) ---------- */
@@ -1112,9 +1623,83 @@ ofEl.querySelectorAll('[data-ofclose]').forEach(b=>b.onclick=closeOffices);
 
 /* ---------- SUPPORT ---------- */
 const sp=document.getElementById('supPanel');
-function openSup(){sp.classList.add('open');}
-document.getElementById('supBtn').onclick=()=>sp.classList.toggle('open');
-document.getElementById('supClose').onclick=()=>sp.classList.remove('open');
+const supBtn=document.getElementById('supBtn');
+const spMessages=document.getElementById('spMessages');
+const spInput=document.getElementById('spInput');
+const spForm=document.getElementById('spForm');
+const spSend=document.querySelector('.sp-send');
+const supportHistory=[];
+let supportSending=false;
+function setSupportOpen(open,focus){
+  sp.classList.toggle('open',open);
+  sp.setAttribute('aria-hidden',String(!open));
+  supBtn.setAttribute('aria-expanded',String(open));
+  if(open&&focus)spInput.focus();
+  if(!open&&focus)supBtn.focus();
+}
+function openSup(){setSupportOpen(true,true);}
+supBtn.onclick=()=>setSupportOpen(!sp.classList.contains('open'),!sp.classList.contains('open'));
+document.getElementById('supClose').onclick=()=>setSupportOpen(false,true);
+function addSupportMessage(text,type){
+  const message=document.createElement('div');
+  message.className='sp-message '+type;
+  message.textContent=text;
+  spMessages.appendChild(message);
+  spMessages.scrollTop=spMessages.scrollHeight;
+  return message;
+}
+async function sendSupportMessage(text){
+  const question=text.trim();
+  if(!question||supportSending)return;
+  addSupportMessage(question,'user');
+  spInput.value='';
+  const requestMessages=supportHistory.slice();
+  while(requestMessages.length>=10)requestMessages.splice(0,2);
+  requestMessages.push({role:'user',content:question});
+  const waiting=addSupportMessage('Connecting to Claude…','assistant');
+  supportSending=true;
+  spInput.disabled=true;
+  spSend.disabled=true;
+  spForm.setAttribute('aria-busy','true');
+  try{
+    const response=await fetch('/api/chat.php',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({messages:requestMessages})
+    });
+    const result=await response.json();
+    waiting.remove();
+    if(!response.ok){
+      addSupportMessage(result&&typeof result.error==='string'?result.error:'AI support request failed. Please try again or contact our team.','assistant');
+      return;
+    }
+    if(!result||typeof result.reply!=='string'||!result.reply.trim()){
+      console.error('AI support returned an invalid response.');
+      addSupportMessage('AI support could not prepare a reply. Please try again or contact our team.','assistant');
+      return;
+    }
+    const reply=result.reply.trim();
+    supportHistory.splice(0,supportHistory.length,...requestMessages,{role:'assistant',content:reply});
+    addSupportMessage(reply,'assistant');
+  }catch(error){
+    waiting.remove();
+    console.error('AI support request failed:',error);
+    addSupportMessage('Could not connect to AI support. Please try again or contact our team below.','assistant');
+  }finally{
+    supportSending=false;
+    spInput.disabled=false;
+    spSend.disabled=false;
+    spForm.removeAttribute('aria-busy');
+    if(sp.classList.contains('open'))spInput.focus();
+  }
+}
+spForm.addEventListener('submit',event=>{
+  event.preventDefault();
+  sendSupportMessage(spInput.value);
+});
+sp.querySelectorAll('[data-question]').forEach(button=>{
+  button.addEventListener('click',()=>sendSupportMessage(button.dataset.question));
+});
 
 layout(); openPane(cur,false);
 
@@ -1132,14 +1717,12 @@ stage.addEventListener('pointerleave',()=>slides.forEach(s=>{s.style.setProperty
 /* ---------- BOOM: autoplay with progress ---------- */
 var bar=document.getElementById('progbar'), timer=null, paused=false, userTook=false;
 function restart(){clearTimeout(timer);bar.classList.remove('run');void bar.offsetWidth;
-  if(paused||userTook||isViewing()||/intro-(lock|prep)/.test(document.body.className))return; /* ไม่หมุนระหว่างเล่นไตเติล */ bar.classList.add('run'); timer=setTimeout(()=>{cur=(cur+1)%N;layout();openPane(cur,false);restart();},5000);}
+  if(paused||userTook||isViewing())return; bar.classList.add('run'); timer=setTimeout(()=>{cur=(cur+1)%N;layout();openPane(cur,false);restart();},5000);}
 /* ลูกค้ากด/เลือกการ์ดเองแล้ว (userTook) = หยุดหมุนอัตโนมัติ การ์ดจะค้างอยู่ที่ใบที่เลือก */
 const _go=go; go=function(i){userTook=true;_go(i);restart();};
 stage.addEventListener('mouseenter',()=>{paused=true;restart();});
 stage.addEventListener('mouseleave',()=>{paused=false;restart();});
 restart();
-addEventListener('introdone',()=>{cur=SLIDES.findIndex(s=>s.key==='about');layout();openPane(cur,false);restart();}); /* จบไตเติล: เริ่มที่ About (01) ตรงกลาง */
-
 /* ---------- BOOM: marquee ---------- */
 const words=['Robotics','Cobot Arms','Engine Rebuilding','On-Site Machining','Industrial Valves','Robocare','43+ Years','6 ASEAN Countries'];
 const one=words.map(w=>`<span>${w}<b>✦</b></span>`).join('');
@@ -1153,7 +1736,7 @@ rs(); window.addEventListener('resize',rs);
 function spawn(){const w=cv.width,h=cv.height;return{x:w/2+(Math.random()-.5)*w*.7,y:h*.9+Math.random()*h*.1,vx:(Math.random()-.5)*.4,vy:-(.4+Math.random()*1.4)*DPR,r:(Math.random()*1.8+.4)*DPR,l:0,m:200+Math.random()*260};}
 for(let i=0;i<60;i++){const p=spawn();p.l=Math.random()*p.m;P.push(p);}
 (function tick(){
-  if(document.hidden||/intro-(lock|prep)|viewing/.test(document.body.className)){requestAnimationFrame(tick);return} /* หยุดวาดประกายไฟระหว่างเล่นวิดีโอ */
+  if(document.hidden||isViewing()){requestAnimationFrame(tick);return}
   cx.clearRect(0,0,cv.width,cv.height);
   const acc=document.documentElement.style.getPropertyValue('--acc').trim()||'#e3141f'; /* อ่านค่าตรงๆ ไม่ต้องคำนวณ style ทั้งหน้าทุกเฟรม */
   cx.globalCompositeOperation='lighter';
@@ -1164,6 +1747,73 @@ for(let i=0;i<60;i++){const p=spawn();p.l=Math.random()*p.m;P.push(p);}
     if(p.l>p.m)P[i]=spawn();});
   cx.globalAlpha=1;requestAnimationFrame(tick);
 })();
+</script>
+<script src="js/header.js"></script>
+<script>
+document.querySelectorAll('[data-showcase]').forEach(link=>{
+  link.addEventListener('click',event=>{
+    event.preventDefault();
+    const index=SLIDES.findIndex(slide=>slide.key===link.dataset.showcase);
+    if(index>=0){
+      go(index);
+      openPane(index,true);
+    }
+  });
+});
+document.querySelectorAll('[data-action="support"]').forEach(link=>{
+  link.addEventListener('click',event=>{
+    event.preventDefault();
+    openSup();
+  });
+});
+document.querySelectorAll('[data-action="offices"]').forEach(link=>{
+  link.addEventListener('click',event=>{
+    event.preventDefault();
+    openOffices();
+  });
+});
+const searchForm=document.getElementById('ah-search');
+const searchInput=searchForm.querySelector('input');
+const searchStatus=searchForm.querySelector('.ah-search-status');
+searchForm.addEventListener('submit',event=>{
+  event.preventDefault();
+  const query=searchInput.value.trim().toLowerCase();
+  if(!query)return;
+  const product=[...document.querySelectorAll('.showroom-product')].find(item=>item.dataset.search.includes(query));
+  const slide=SLIDES.find(item=>`${item.title} ${item.sub} ${item.key}`.toLowerCase().includes(query));
+  const key=product?product.dataset.showcase:slide&&slide.key;
+  const index=SLIDES.findIndex(item=>item.key===key);
+  if(index<0){
+    searchStatus.textContent='No matching products found. Try robot, engine, machining or valve.';
+    return;
+  }
+  searchStatus.textContent='';
+  go(index);
+  openPane(index,true);
+  searchForm.hidden=true;
+  document.getElementById('ah-search-btn').setAttribute('aria-expanded','false');
+});
+const productTrack=document.querySelector('.showroom-products-track');
+const productItems=[...productTrack.children];
+const productDots=[...document.querySelectorAll('.showroom-dots button')];
+let activeProduct=0;
+const showroomObserver=new IntersectionObserver(([entry])=>{
+  document.body.classList.toggle('at-showroom',entry.isIntersecting);
+});
+showroomObserver.observe(document.querySelector('.showroom-hero'));
+function selectProduct(index){
+  activeProduct=(index+productItems.length)%productItems.length;
+  productItems.forEach((item,i)=>item.classList.toggle('is-current',i===activeProduct));
+  productDots.forEach((dot,i)=>dot.setAttribute('aria-current',String(i===activeProduct)));
+  if(matchMedia('(max-width: 1023px)').matches){
+    productItems[activeProduct].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'});
+  }
+}
+document.querySelectorAll('[data-product-dir]').forEach(button=>{
+  button.addEventListener('click',()=>selectProduct(activeProduct+Number(button.dataset.productDir)));
+});
+productDots.forEach((dot,index)=>dot.addEventListener('click',()=>selectProduct(index)));
+selectProduct(0);
 </script>
 </body>
 </html>

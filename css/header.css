@@ -1,0 +1,200 @@
+/* =========================================================
+   ASSURICH – Site Header (Logo + Nav + Search + Enquiry)
+   Rev1 · ใช้คู่กับ components/header.html และ js/header.js
+   ========================================================= */
+:root {
+  --ah-navy: #06102b;
+  --ah-blue: #1a6bff;
+  --ah-blue-2: #0a46d8;
+  --ah-cyan: #29b6ff;
+  --ah-text: #ffffff;
+  --ah-muted: rgba(255, 255, 255, .78);
+  --ah-height: 96px;
+  --ah-font: "Poppins", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.ah-header {
+  position: absolute; inset: 0 0 auto 0; z-index: 50;
+  height: var(--ah-height);
+  font-family: var(--ah-font);
+  background: linear-gradient(180deg, rgba(4, 10, 32, .72) 0%, rgba(4, 10, 32, 0) 100%);
+  transition: background .3s, height .3s, box-shadow .3s;
+}
+/* เลื่อนลงแล้วแถบจะติดด้านบนและมีพื้นทึบ */
+.ah-header.is-scrolled {
+  position: fixed; height: 72px;
+  background: rgba(6, 16, 43, .94);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 1px 0 rgba(41, 182, 255, .25), 0 8px 24px rgba(0, 0, 0, .35);
+}
+
+.ah-inner {
+  max-width: 1600px; height: 100%; margin: 0 auto;
+  padding: 0 clamp(16px, 3vw, 48px);
+  display: flex; align-items: center; gap: 24px;
+}
+
+/* ---------- Logo ---------- */
+.ah-logo { display: flex; align-items: center; flex: 0 0 auto; }
+.ah-logo img { height: 74px; width: auto; display: block; transition: height .3s; }
+.ah-header.is-scrolled .ah-logo img { height: 48px; }
+
+/* ---------- Nav ---------- */
+.ah-nav { margin-left: auto; }
+.ah-menu { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 4px; }
+.ah-item { position: relative; }
+
+.ah-link {
+  position: relative; display: inline-flex; align-items: center; gap: 6px;
+  padding: 12px 18px;
+  color: var(--ah-text); text-decoration: none;
+  font-size: 17px; font-weight: 500; letter-spacing: .2px;
+  background: none; border: 0; cursor: pointer; font-family: inherit;
+  white-space: nowrap;
+}
+.ah-link::after { /* เส้นเรืองแสงตอน hover */
+  content: ""; position: absolute; left: 18px; right: 18px; bottom: 4px; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--ah-cyan), transparent);
+  transform: scaleX(0); transition: transform .25s;
+}
+.ah-link:hover::after, .ah-link:focus-visible::after { transform: scaleX(1); }
+.ah-link:focus-visible { outline: 2px solid var(--ah-cyan); outline-offset: 2px; border-radius: 6px; }
+
+/* ปุ่ม Home (หน้าปัจจุบัน) = แถบเฉียงสีน้ำเงินเรืองแสง ตามแบบ */
+.ah-link[aria-current="page"] { color: var(--ah-cyan); font-weight: 600; }
+.ah-link[aria-current="page"]::before {
+  content: ""; position: absolute; inset: 6px 2px; z-index: -1;
+  transform: skewX(-18deg);
+  background: linear-gradient(180deg, rgba(26, 107, 255, .35), rgba(10, 70, 216, .15));
+  border-bottom: 3px solid var(--ah-cyan);
+  box-shadow: 0 6px 18px rgba(41, 182, 255, .45);
+  border-radius: 4px;
+}
+.ah-link[aria-current="page"]::after { display: none; }
+
+.ah-chev { width: 12px; height: 12px; transition: transform .2s; }
+.ah-item.is-open .ah-chev { transform: rotate(180deg); }
+
+/* ---------- Dropdown ---------- */
+.ah-drop {
+  position: absolute; top: calc(100% + 6px); left: 8px; min-width: 240px;
+  list-style: none; margin: 0; padding: 8px;
+  background: rgba(8, 20, 52, .97);
+  border: 1px solid rgba(41, 182, 255, .3); border-radius: 12px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .45);
+  opacity: 0; visibility: hidden; transform: translateY(6px);
+  transition: opacity .2s, transform .2s, visibility .2s;
+}
+.ah-item.is-open > .ah-drop,
+.ah-item:hover > .ah-drop { opacity: 1; visibility: visible; transform: none; }
+.ah-drop a {
+  display: block; padding: 10px 14px; border-radius: 8px;
+  color: var(--ah-muted); text-decoration: none; font-size: 15px;
+}
+.ah-drop a:hover, .ah-drop a:focus-visible { background: rgba(26, 107, 255, .22); color: #fff; outline: none; }
+
+/* ---------- Actions ---------- */
+.ah-actions { display: flex; align-items: center; gap: 16px; margin-left: 12px; }
+.ah-icon-btn {
+  width: 44px; height: 44px; display: grid; place-items: center;
+  background: none; border: 0; border-radius: 50%; color: #fff; cursor: pointer;
+}
+.ah-icon-btn svg { width: 26px; height: 26px; }
+.ah-icon-btn:hover { background: rgba(255, 255, 255, .08); }
+.ah-icon-btn:focus-visible { outline: 2px solid var(--ah-cyan); }
+
+/* ปุ่ม Enquiry */
+.ah-cta {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 13px 26px; border-radius: 999px;
+  font-size: 18px; font-weight: 600; color: #fff; text-decoration: none;
+  background: linear-gradient(180deg, #2a7bff 0%, var(--ah-blue-2) 100%);
+  border: 1px solid rgba(120, 190, 255, .55);
+  box-shadow: 0 0 0 1px rgba(26, 107, 255, .35), 0 8px 24px rgba(26, 107, 255, .55), inset 0 1px 0 rgba(255, 255, 255, .35);
+  transition: transform .15s, box-shadow .2s;
+  white-space: nowrap;
+}
+.ah-cta svg { width: 16px; height: 16px; transition: transform .2s; }
+.ah-cta:hover { transform: translateY(-1px); box-shadow: 0 0 0 1px rgba(41, 182, 255, .6), 0 10px 30px rgba(26, 107, 255, .75), inset 0 1px 0 rgba(255, 255, 255, .4); }
+.ah-cta:hover svg { transform: translateX(3px); }
+.ah-cta:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+/* ---------- Search panel ---------- */
+.ah-search {
+  position: absolute; top: 100%; right: clamp(16px, 3vw, 48px); width: min(460px, 92vw);
+  display: flex; gap: 8px; padding: 10px;
+  background: rgba(8, 20, 52, .97); border: 1px solid rgba(41, 182, 255, .3); border-radius: 14px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .45);
+}
+.ah-search[hidden] { display: none; }
+.ah-search input {
+  flex: 1; min-width: 0; padding: 12px 14px; border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, .15); background: rgba(255, 255, 255, .06);
+  color: #fff; font: 16px var(--ah-font);
+}
+.ah-search input::placeholder { color: rgba(255, 255, 255, .5); }
+.ah-search button {
+  padding: 0 18px; border: 0; border-radius: 10px; cursor: pointer;
+  background: var(--ah-blue); color: #fff; font: 600 15px var(--ah-font);
+}
+
+/* ---------- Hamburger (มือถือ) ---------- */
+.ah-burger { display: none; }
+
+/* =================== Tablet / Mobile =================== */
+@media (max-width: 1279px) {
+  .ah-link { padding: 12px 12px; font-size: 16px; }
+  .ah-cta { padding: 11px 20px; font-size: 16px; }
+}
+
+@media (max-width: 1023px) {
+  :root { --ah-height: 72px; }
+  .ah-logo img { height: 46px; }
+  .ah-burger { display: grid; }
+  .ah-actions { margin-left: auto; gap: 6px; }
+  .ah-cta { padding: 9px 16px; font-size: 15px; }
+  .ah-cta svg { display: none; }
+
+  /* เมนูมือถือ = กรอบกระจกฝ้าโปร่งแสง มองเห็นภาพด้านหลัง */
+  .ah-nav {
+    position: fixed; top: 80px; left: 12px; right: 12px; margin: 0;
+    max-height: calc(100vh - 96px); max-height: calc(100dvh - 96px);
+    overflow-y: auto; padding: 8px 18px 16px;
+    background: rgba(8, 20, 52, .38);
+    -webkit-backdrop-filter: blur(6px) saturate(140%);
+    backdrop-filter: blur(6px) saturate(140%);
+    border: 1px solid rgba(41, 182, 255, .35);
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .12);
+    opacity: 0; visibility: hidden; transform: translateY(-10px);
+    transition: opacity .25s, transform .25s, visibility .25s;
+  }
+  .ah-header.menu-open .ah-nav { opacity: 1; visibility: visible; transform: none; }
+  /* ปิด blur ของแถบหัวบนมือถือ ไม่ให้ไปรบกวนกรอบเมนู */
+  .ah-header.is-scrolled { -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .ah-menu { flex-direction: column; align-items: stretch; gap: 0; }
+  .ah-item { border-bottom: 1px solid rgba(255, 255, 255, .12); }
+  .ah-item:last-child { border-bottom: 0; }
+  .ah-link { text-shadow: 0 1px 6px rgba(0, 0, 0, .55); }
+  .ah-link { width: 100%; justify-content: space-between; padding: 16px 4px; font-size: 18px; }
+  .ah-link::after { display: none; }
+  .ah-link[aria-current="page"]::before { inset: 8px -6px; transform: none; }
+  .ah-drop {
+    position: static; display: none; opacity: 1; visibility: visible; transform: none;
+    background: none; border: 0; box-shadow: none; padding: 0 0 10px 10px; min-width: 0;
+  }
+  .ah-item:hover > .ah-drop { display: none; }
+  .ah-item.is-open > .ah-drop { display: block; }
+}
+
+@media (max-width: 420px) {
+  .ah-inner { gap: 8px; padding-right: 12px; padding-left: 12px; }
+  .ah-logo img { width: min(36vw, 132px); height: 38px; object-fit: contain; }
+  .ah-actions { gap: 3px; }
+  .ah-icon-btn { width: 36px; height: 36px; }
+  .ah-cta { padding: 7px 10px; font-size: 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ah-header, .ah-nav, .ah-drop, .ah-cta, .ah-chev, .ah-link::after { transition: none; }
+}

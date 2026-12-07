@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore industrial robotics, on-site machine tools, engine rebuilding, material handling and industrial parts from ASSURICH.">
+  <meta name="theme-color" content="#030714">
+  <title>ASSURICH Marketplace | Industrial Products &amp; Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/marketplace.css">
+  <script src="js/marketplace.js" defer></script>
+</head>
+<body>
+  <div class="market-watermark" aria-hidden="true">AVISION · Rev5</div>
+  <header class="market-header">
+    <div class="header-inner">
+      <a class="market-brand" href="index.html" aria-label="ASSURICH home">
+        <img src="images/assurich-logo.png" alt="ASSURICH Industries" width="220" height="59">
+      </a>
+      <span class="market-label">MARKETPLACE</span>
+      <label class="search-box">
+        <span class="sr-only">Search products, brands or applications</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        <input id="productSearch" type="search" placeholder="Search products, brands or applications…" autocomplete="off">
+        <kbd aria-hidden="true">/</kbd>
+      </label>
+      <a class="home-link" href="index.html">← Home</a>
+      <a class="button button-primary header-quote" id="headerQuote" href="https://wa.me/6598183419" aria-label="Get a quote on WhatsApp">Get a quote <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <nav class="category-nav" aria-label="Marketplace categories">
+    <div class="category-chips" id="categoryChips"></div>
+  </nav>
+
+  <main class="page-shell">
+    <h1 class="sr-only">ASSURICH Marketplace — Industrial Products and Solutions</h1>
+    <section class="promotions-section" aria-labelledby="promotionsTitle">
+      <div class="section-heading promo-heading">
+        <div>
+          <p class="eyebrow">LIMITED-TIME OFFERS</p>
+          <h2 id="promotionsTitle">🔥 Featured Promotions</h2>
+        </div>
+        <p class="countdown"><span aria-hidden="true">⏳</span> <span id="promoCountdown">Ends soon</span></p>
+      </div>
+      <div class="promo-banner" id="promoBanner" aria-roledescription="carousel" aria-label="Featured promotions">
+        <div class="promo-copy">
+          <span class="promo-badge" id="promoLabel"></span>
+          <p class="promo-category" id="promoCategory"></p>
+          <h3 id="promoTitle"></h3>
+          <p class="promo-subtitle" id="promoSubtitle"></p>
+          <p class="promo-offer" id="promoOffer"></p>
+          <div class="promo-actions">
+            <a class="button button-primary" id="promoClaim" href="https://wa.me/6598183419">Claim this offer →</a>
+            <button class="button button-ghost" id="promoView" type="button">View product</button>
+          </div>
+        </div>
+        <div class="promo-visual">
+          <img id="promoImage" src="images/assurich-logo.png" alt="" loading="lazy">
+        </div>
+        <button class="promo-arrow promo-prev" id="promoPrev" type="button" aria-label="Previous promotion">‹</button>
+        <button class="promo-arrow promo-next" id="promoNext" type="button" aria-label="Next promotion">›</button>
+        <div class="promo-dots" id="promoDots" aria-label="Choose a promotion"></div>
+      </div>
+      <div class="promo-cards" id="promoCards" aria-label="Promotion products"></div>
+    </section>
+
+    <div class="catalog-heading">
+      <div>
+        <p class="eyebrow">EXPLORE OUR RANGE</p>
+        <h2>Industrial solutions, ready to work</h2>
+      </div>
+      <button class="button button-ghost filters-open" id="filterOpen" type="button" aria-controls="filterSidebar" aria-expanded="false">⚙ Filters</button>
+    </div>
+
+    <div class="catalog-layout">
+      <div class="filter-backdrop" id="filterBackdrop" hidden></div>
+      <aside class="filter-sidebar" id="filterSidebar" aria-label="Product filters" aria-hidden="false">
+        <div class="filter-title">
+          <h2>Filters</h2>
+          <button class="icon-button filter-close" id="filterClose" type="button" aria-label="Close filters">×</button>
+        </div>
+        <div class="filter-groups" id="filterGroups"></div>
+        <button class="clear-filters" id="clearFilters" type="button">Clear all filters</button>
+      </aside>
+
+      <section class="products-area" aria-label="Products">
+        <div class="products-toolbar">
+          <p class="results-count" id="resultsCount" aria-live="polite">Loading products…</p>
+          <label class="sort-control">Sort by
+            <select id="sortSelect" aria-label="Sort products">
+              <option value="recommended">Recommended</option>
+              <option value="name">Name A→Z</option>
+              <option value="brand">Brand</option>
+            </select>
+          </label>
+        </div>
+        <p class="status-message" id="statusMessage" role="status" aria-live="polite"></p>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <span class="empty-icon" aria-hidden="true">⌕</span>
+          <h3>No matching products found</h3>
+          <p>Tell us what you need and our team can help source it.</p>
+          <a class="button button-primary" id="sourceRequest" href="https://wa.me/6598183419">Ask our team to source it →</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="market-footer">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <img src="images/assurich-logo.png" alt="ASSURICH Industries" width="180" height="48" loading="lazy">
+        <p>One trusted ASEAN partner for machinery, engineering solutions and after-sales support.</p>
+      </div>
+      <div>
+        <h2>Singapore headquarters</h2>
+        <p>Assurich Industries Pte Ltd<br>9 Tagore Lane #04-28, 9@Tagore<br>Singapore 787472</p>
+      </div>
+      <div>
+        <h2>Thailand branch</h2>
+        <p>69/5 Soi 11/1, Sukhaphiban 2 Road<br>Prawet, Bangkok 10250<br>Tel +66 2 029 9378</p>
+      </div>
+      <div>
+        <h2>ASEAN network</h2>
+        <p>Singapore · Malaysia · Indonesia<br>Vietnam · Philippines · Thailand</p>
+      </div>
+    </div>
+    <p class="footer-legal">© ASSURICH Industries Pte Ltd · Industrial solutions since 1983</p>
+  </footer>
+
+  <section class="compare-bar" id="compareBar" aria-label="Product comparison" hidden>
+    <p><strong id="compareCount">0</strong> selected <span>(up to 3)</span></p>
+    <div>
+      <button class="button button-ghost" id="clearCompare" type="button">Clear</button>
+      <button class="button button-primary" id="openCompare" type="button">Compare products</button>
+    </div>
+  </section>
+
+  <dialog class="detail-dialog" id="detailDialog" aria-labelledby="detailTitle">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="Close product details">×</button>
+    <div id="detailContent"></div>
+  </dialog>
+
+  <dialog class="compare-dialog" id="compareDialog" aria-labelledby="compareTitle">
+    <div class="compare-dialog-head">
+      <div><p class="eyebrow">SIDE-BY-SIDE</p><h2 id="compareTitle">Compare products</h2></div>
+      <button class="dialog-close" type="button" data-close-dialog aria-label="Close product comparison">×</button>
+    </div>
+    <div class="compare-table-wrap" id="compareTable"></div>
+  </dialog>
+</body>
+</html>
