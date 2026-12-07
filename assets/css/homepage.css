@@ -595,3 +595,41 @@ body.viewing .ah-header {
     transition: none;
   }
 }
+
+/* ===== Marketplace clickable cues ===== */
+.store-pin{position:absolute;left:44%;top:-4%;transform:translateX(-50%);display:flex;align-items:center;gap:7px;padding:9px 16px;border-radius:999px;background:linear-gradient(135deg,#ffd760,#e0a51c);color:#06102b;font:700 clamp(11px,.95vw,15px)/1 Poppins,system-ui,sans-serif;white-space:nowrap;box-shadow:0 8px 22px rgba(0,0,0,.45),0 0 0 3px rgba(255,215,96,.25);animation:spFloat 2.4s ease-in-out infinite;z-index:3}
+.store-pin::after{content:"";position:absolute;left:50%;bottom:-7px;transform:translateX(-50%);border:7px solid transparent;border-bottom:0;border-top-color:#e9b02a}
+.store-pin svg{width:1.25em;height:1.25em}
+.store-pin .sp-b{display:none}
+.store-pulse{position:absolute;left:39%;top:61%;width:16px;height:16px;border-radius:50%;background:#ffd760;box-shadow:0 0 12px #ffd760;z-index:3}
+.store-pulse::before,.store-pulse::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #ffd760;animation:spRing 1.8s ease-out infinite}
+.store-pulse::after{animation-delay:.9s}
+.showroom-store-link:hover .store-pin,.showroom-store-link:focus-visible .store-pin{background:linear-gradient(135deg,#fff,#ffe08a)}
+.showroom-store-link:hover .sp-a,.showroom-store-link:focus-visible .sp-a{display:none}
+.showroom-store-link:hover .sp-b,.showroom-store-link:focus-visible .sp-b{display:inline}
+@keyframes spFloat{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-7px)}}
+@keyframes spRing{from{transform:scale(1);opacity:.7}to{transform:scale(3.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){.store-pin,.store-pulse::before,.store-pulse::after{animation:none}}
+.ah-market{color:#ffd760!important;font-weight:600}
+@media (min-width:1024px){.ah-menu .ah-link{padding-left:10px!important;padding-right:10px!important;font-size:clamp(14px,1.15vw,17px)!important}}
+@media (max-width:1023px){
+ .sr-mobile-store-icon{width:auto!important;height:auto!important;padding:7px 10px 6px!important;border-radius:14px!important;gap:2px;border-color:rgba(255,215,96,.7)!important}
+ .sr-mobile-store-icon small{font:700 9.5px/1 Poppins,system-ui,sans-serif;color:#ffd760;letter-spacing:.3px}
+ .sr-mobile-store-icon .ms-dot{position:absolute;top:-3px;right:-3px;width:10px;height:10px;border-radius:50%;background:#ff3b3b;box-shadow:0 0 0 2px #06102b}
+}
+/* Keep Enquiry on screen now that the menu has one more item */
+@media (min-width:1024px) and (max-width:1439px){
+ .ah-inner{gap:14px}
+ .ah-actions{gap:8px;margin-left:0}
+ .ah-menu .ah-link{padding-left:7px!important;padding-right:7px!important}
+}
+@media (min-width:1024px) and (max-width:1219px){
+ .ah-inner{gap:8px}
+ .ah-menu{gap:0}
+ .ah-menu .ah-link{gap:4px;padding-left:5px!important;padding-right:5px!important;font-size:13px!important}
+ .ah-header:not(.is-scrolled) .ah-logo img{height:54px}
+ .ah-actions{gap:4px}
+ .ah-cta{gap:6px;padding:10px 14px;font-size:14px}
+}
+/* Short phones: keep the Shop button clear of the status line */
+@media (max-width:1023px) and (max-height:759.98px){.sr-mobile-store-icon{top:12px!important}}

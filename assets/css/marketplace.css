@@ -154,6 +154,7 @@ h1, h2, h3 { font-family: Archivo, Inter, sans-serif; letter-spacing: -.025em; }
 .footer-legal { width: min(100%, 1400px); margin: 28px auto 0; padding-top: 15px; border-top: 1px solid rgba(39,57,89,.55); color: #6f7d96; font-size: 10px; }
 
 .compare-bar { position: fixed; z-index: 120; right: 20px; bottom: 18px; left: 20px; display: flex; width: min(calc(100% - 40px), 780px); min-height: 62px; align-items: center; justify-content: space-between; gap: 14px; margin: 0 auto; padding: 10px 14px 10px 18px; border: 1px solid #344a70; border-radius: 16px; background: rgba(8,17,39,.96); box-shadow: 0 15px 45px rgba(0,0,0,.5); backdrop-filter: blur(18px); }
+.compare-bar[hidden] { display: none; }
 .compare-bar p { margin: 0; color: #dbe4f3; font-size: 12px; }
 .compare-bar p span { color: var(--muted); }
 .compare-bar > div { display: flex; gap: 8px; }
@@ -242,8 +243,8 @@ h1, h2, h3 { font-family: Archivo, Inter, sans-serif; letter-spacing: -.025em; }
   .promo-copy { min-height: 275px; padding: 26px 26px 44px; }
   .promo-copy h3 { max-width: 360px; font-size: clamp(32px, 10vw, 43px); }
   .promo-subtitle { max-width: 420px; font-size: 12px; }
-  .promo-visual { position: absolute; right: 0; bottom: 5px; width: 42%; min-height: 0; height: 130px; padding: 5px 8px; opacity: .45; }
-  .promo-visual img { max-height: 120px; }
+  .promo-visual { order: -1; min-height: 0; height: 130px; padding: 20px 26px 0; }
+  .promo-visual img { width: auto; max-width: 100%; max-height: 110px; }
   .promo-arrow { top: auto; bottom: 9px; width: 32px; height: 32px; transform: none; font-size: 22px; }
   .promo-prev { right: 84px; left: auto; }
   .promo-next { right: 42px; }
@@ -286,4 +287,30 @@ h1, h2, h3 { font-family: Archivo, Inter, sans-serif; letter-spacing: -.025em; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
+/* ARS referral reward chip */
+.product-grid { grid-auto-rows: 1fr; }
+.product-tag-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.product-tag-row .product-tags { min-width: 0; flex: 1 1 0; }
+.ars-chip { position: relative; display: inline-flex; flex: none; align-items: center; gap: 8px; padding: 7px 12px 7px 8px; overflow: hidden; border-radius: 999px; background: linear-gradient(135deg, #ffd760, #e0a51c); box-shadow: 0 6px 16px rgba(224,165,28,.35), 0 0 0 1px rgba(255,255,255,.25) inset; color: #06102b; text-decoration: none; white-space: nowrap; transition: transform .2s, box-shadow .2s; }
+.ars-ico { display: grid; width: 26px; height: 26px; flex: none; place-items: center; border-radius: 50%; background: #06102b; color: #ffd760; }
+.ars-ico svg { width: 15px; height: 15px; }
+.ars-txt small { display: block; font-size: 9.5px; letter-spacing: .6px; line-height: 1; opacity: .75; text-transform: uppercase; }
+.ars-txt b { display: block; font-size: 14px; font-weight: 800; line-height: 1.1; }
+.ars-arrow { font-size: 16px; font-weight: 700; line-height: 1; }
+/* ::before = subtle shimmer every 4s, ::after = one sweep on hover/focus */
+.ars-chip::before, .ars-chip::after { position: absolute; top: 0; bottom: 0; left: 0; width: 40%; transform: translateX(-160%) skewX(-20deg); background: linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent); content: ""; pointer-events: none; }
+.ars-chip::before { animation: arsShimmer 4s ease-in-out infinite; }
+.ars-chip::after { background: linear-gradient(100deg, transparent, rgba(255,255,255,.75), transparent); }
+.ars-chip:hover, .ars-chip:focus-visible { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(224,165,28,.55), 0 0 0 1px rgba(255,255,255,.25) inset; }
+.ars-chip:hover::after, .ars-chip:focus-visible::after { animation: arsSweep .65s ease-out 1; }
+@keyframes arsShimmer { 0%, 70% { transform: translateX(-160%) skewX(-20deg); } 100% { transform: translateX(320%) skewX(-20deg); } }
+@keyframes arsSweep { to { transform: translateX(320%) skewX(-20deg); } }
+@media (max-width: 600px) {
+  .product-tag-row .product-tags { flex-basis: 100%; }
+  .ars-chip { width: 100%; justify-content: center; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ars-chip::before, .ars-chip::after { display: none; }
 }

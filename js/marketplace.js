@@ -1,3 +1,7 @@
+const ARS_APP_URL = "https://ars.assurich.com";   // ASSURICH Referrer Scheme app
+const ARS_DEFAULT_RATE = 5;                         // % used when a product has no "ars" value
+const ARS_ENABLED = false;                         // set to true once ARS_APP_URL is live
+
 /* Edit CATEGORIES and PROMOS here; add or update listings in data/products.json. */
 const CATEGORIES = {
   "Robotics / Automation": ["AGV", "Cobot", "Manipulator"],
@@ -193,6 +197,18 @@ function getVisibleProducts() {
   return result;
 }
 
+function arsChip(product) {
+  if (!ARS_ENABLED) return "";
+  const rate = escapeHTML(Number(product.ars) || ARS_DEFAULT_RATE);
+  const name = escapeHTML(product.name);
+  const link = escapeHTML(`${ARS_APP_URL}/?product=${encodeURIComponent(product.id)}&name=${encodeURIComponent(product.name)}&src=marketplace`);
+  return `<a class="ars-chip" href="${link}" target="_blank" rel="noopener noreferrer" aria-label="Refer ${name} with ASSURICH Referrer Scheme and earn up to ${rate}%">
+          <span class="ars-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></span>
+          <span class="ars-txt"><small>ARS reward</small><b>Earn ${rate}%</b></span>
+          <span class="ars-arrow" aria-hidden="true">›</span>
+        </a>`;
+}
+
 function productCard(product) {
   const tags = Array.isArray(product.tags) ? product.tags.slice(0, 3) : [];
   const description = String(product.description || "").trim();
@@ -207,7 +223,10 @@ function productCard(product) {
       <p class="product-meta">${escapeHTML(product.brand)} · ${escapeHTML(product.category)}</p>
       <h3 class="product-title">${escapeHTML(product.name)}</h3>
       <p class="product-description${description ? "" : " is-empty"}">${escapeHTML(description || "Description coming soon")}</p>
-      <div class="product-tags">${tags.map(tag => `<span class="product-tag">${escapeHTML(tag)}</span>`).join("")}</div>
+      <div class="product-tag-row">
+        <div class="product-tags">${tags.map(tag => `<span class="product-tag">${escapeHTML(tag)}</span>`).join("")}</div>
+        ${arsChip(product)}
+      </div>
       <div class="product-card-bottom">
         <label class="compare-check"><input class="compare-input" type="checkbox" value="${escapeHTML(product.id)}" aria-label="Compare ${escapeHTML(product.name)}" ${selectedIds.has(product.id) ? "checked" : ""}><span>Compare</span></label>
       </div>
@@ -420,6 +439,7 @@ function openDetails(id) {
       <table class="spec-table"><tbody>${specRows(product)}</tbody></table>
       <div class="detail-actions">
         <a class="button button-primary" href="${escapeHTML(quoteUrl(product))}" target="_blank" rel="noopener noreferrer" aria-label="Request a quote and free ROI study for ${escapeHTML(product.name)}">Request quote + free ROI study →</a>
+        ${arsChip(product)}
         ${brandUrl ? `<a class="button button-ghost" href="${escapeHTML(brandUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Visit ${escapeHTML(product.brand)} website">Brand website ↗</a>` : ""}
       </div>
     </div>
