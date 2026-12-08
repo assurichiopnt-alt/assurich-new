@@ -1,17 +1,27 @@
-section,group,brand,description,website
-Robot A1,Cobot Arms,CRP,Collaborative robot arms,https://www.crobotp-robot.com
-Robot A1,Cobot Arms,IIMT,Cobot arms & automation cells,https://www.iimtcobot.com
-Robot A1,Cobot Arms,GZCR,Industrial robot arms,https://www.hy1862.com
-Robot A1,Cobot Arms,JATEN,Cobots for welding & handling,https://www.jtrobots.com
-Robot A1,Cobot Arms,LANXIX,Robot solutions,TODO
-Robot A1,Lifting & Handling,Edmolift,Lift tables (Sweden),https://www.edmolift.com
-Robot A1,Lifting & Handling,Taiyu,Material handling,TODO
-Robot A1,Lifting & Handling,Frezer,Industrial equipment,TODO
-Robot A1,Lifting & Handling,Noblelift,Forklifts & warehouse equipment,https://www.noblelift.com
-ERW,Engine Rebuilding,Rottler,Boring/honing/machining centers,https://www.rottlermfg.com
-ERW,Engine Rebuilding,AZ,Crankshaft & camshaft grinders,https://www.azspa.it
-ERW,Engine Rebuilding,Averrich,Engineering & service,TODO
-ERW,Engine Rebuilding,Utratachno,Engine rebuilding tools,TODO
-ERW,Engine Rebuilding,Kwi,Workshop equipment,TODO
-On-Site,On-site Machining,Insitools,Line boring / flange facing / milling,https://www.insitools.com
-On-Site,On-site Machining,UROmac,Portable machine tools,TODO
+section,group,brand,description,website,sole_agent
+Robot A1,Cobot Arms,CRP,Collaborative robot arms,https://www.crobotp-robot.com,no
+Robot A1,Cobot Arms,IIMT,Cobot arms & automation cells,https://www.iimtcobot.com,no
+Robot A1,Cobot Arms,GZCR,Industrial robot arms,https://www.hy1862.com,no
+Robot A1,Cobot Arms,JATEN,Cobots for welding & handling,https://www.jtrobots.com,no
+Robot A1,Cobot Arms,LANXIX,Robot solutions,TODO,no
+Robot A1,Lifting & Handling,Edmolift,Lift tables (Sweden),https://www.edmolift.com,yes
+Robot A1,Lifting & Handling,Taiyu,Material handling,TODO,no
+Robot A1,Lifting & Handling,Fezer,Industrial equipment,TODO,no
+Robot A1,Lifting & Handling,Noblelift,Forklifts & warehouse equipment,https://www.noblelift.com,no
+ERW,Engine Rebuilding,Rottler,Boring/honing/machining centers,https://www.rottlermfg.com,no
+ERW,Engine Rebuilding,AZ Spa,Crankshaft & camshaft grinders,https://www.azspa.it,no
+ERW,Engine Rebuilding,Averich,Engineering & service,TODO,no
+ERW,Engine Rebuilding,Ultratecno,Engine rebuilding tools,TODO,no
+ERW,Engine Rebuilding,Kwikway,Workshop equipment,TODO,no
+On-Site,On-site Machining,Insitools,Line boring / flange facing / milling,https://www.insitools.com,no
+On-Site,On-site Machining,Uromac,Portable machine tools,TODO,no
+Robot A1,Cobot Arms / Industrial robots,GSK,Industrial welding / handling / palletizing robots,TODO,no
+Robot A1,Lifting & Handling,THEMA S.r.l.,Manipulators,TODO,no
+Robot A1,Lifting & Handling,Tecnomagnete,Lifting magnets,TODO,no
+Robot A1,Lifting & Handling,Urolift,Pallet trucks & lifting equipment,TODO,no
+On-Site,On-site Machining,Axis,Flange facers / milling / drilling & tapping,TODO,no
+On-Site,On-site Machining,LarsLap®,Valve grinding equipment,TODO,no
+On-Site,Tube Expanders & Maintenance Tools,Sugino,Tube cutting / pulling / cleaning & pumps,TODO,no
+Others,Couplings & Drives,Flender,Couplings,TODO,no
+Others,Dust Collector,Goyen,Dust collector valves & controllers,TODO,no
+Others,Surface Technology & Coating,Makino,Additive manufacturing,TODO,no

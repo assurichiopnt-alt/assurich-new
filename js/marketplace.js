@@ -65,6 +65,21 @@ const SPEC_FIELDS = [
   "Origin",
   "Warranty"
 ];
+const COUNTRIES = { SG: "Singapore", MY: "Malaysia", TH: "Thailand", ID: "Indonesia", VN: "Vietnam", PH: "Philippines" };
+
+/* Search: words on the same line find each other's products */
+const SYNONYMS = [
+  ["robot arm", "robotic arm", "cobot"],
+  ["agv", "amr", "forklift", "stacker"],
+  ["scissor", "lift table"],
+  ["flange", "facing", "facer"],
+  ["engine", "cylinder", "crankshaft", "honing", "boring", "rebuild"],
+  ["magnet", "magnetic"],
+  ["vacuum", "suction"],
+  ["washing", "cleaning"],
+  ["coupling", "drive"],
+  ["crp", "crobotp"]
+];
 const MAIN_GROUPS = Object.keys(CATEGORIES);
 const productGrid = document.getElementById("productGrid");
 const filterGroups = document.getElementById("filterGroups");
@@ -77,10 +92,12 @@ const filterState = {
   group: new Set(),
   category: new Set(),
   brand: new Set(),
-  seller: new Set()
+  seller: new Set(),
+  country: new Set()
 };
 
 let products = [];
+let brandList = [];
 let selectedIds = new Set();
 let activePromo = 0;
 let promoTimer = 0;
@@ -100,6 +117,23 @@ function escapeHTML(value) {
 function safeAssetPath(value) {
   if (typeof value !== "string" || value.includes("..") || value.startsWith("/") || value.includes("\\")) return "";
   return /^(images|assets)\/[a-zA-Z0-9._/-]+$/.test(value) ? value : "";
+}
+
+/* Local image, or a product photo on our own assurich.com */
+function safeImage(value) {
+  if (/^https:\/\/www\.assurich\.com\/[\w./-]+\.(jpe?g|png|webp)$/i.test(value || "")) return value;
+  return safeAssetPath(value);
+}
+
+function productRegions(product) {
+  const regions = Array.isArray(product.regions) ? product.regions.filter(code => COUNTRIES[code]) : [];
+  return regions.length ? regions : Object.keys(COUNTRIES);
+}
+
+function productAlt(product) {
+  const label = product.model ? `${product.brand} ${product.model}` :
+    product.name.toLowerCase().startsWith(product.brand.toLowerCase()) ? product.name : `${product.brand} ${product.name}`;
+  return `${label} – ${product.category}`;
 }
 
 function safeExternalUrl(value) {
@@ -158,10 +192,16 @@ function logoPath(product) {
 }
 
 function visualMarkup(product, detail = false) {
-  const image = safeAssetPath(product.image);
+  const image = safeImage(product.image);
   if (image) {
-    return `<img class="${detail ? "detail-photo" : "product-photo"}" src="${escapeHTML(image)}" alt="${escapeHTML(product.name)}" loading="lazy">`;
+    const remote = image.startsWith("https:");
+    const src = remote && !detail ? image.replace("-large_default/", "-home_default/") : image;
+    return `<img class="${detail ? "detail-photo" : "product-photo"}${remote ? " is-packshot" : ""}" src="${escapeHTML(src)}" alt="${escapeHTML(productAlt(product))}" data-image-of="${escapeHTML(product.id)}" loading="lazy">`;
   }
+  return fallbackVisual(product);
+}
+
+function fallbackVisual(product) {
   const logo = logoPath(product);
   if (logo) {
     return `<div class="product-logo-frame"><img src="${escapeHTML(logo)}" alt="${escapeHTML(product.brand)} logo" loading="lazy"></div>`;
@@ -169,30 +209,102 @@ function visualMarkup(product, detail = false) {
   return placeholderMarkup();
 }
 
-function productMatches(product, query) {
+function searchWords(value) {
+  return String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+}
+
+const singular = word => word.length > 3 && word.endsWith("s") && !word.endsWith("ss") ? word.slice(0, -1) : word;
+
+/* Split the search text into terms; each term holds what was typed plus its synonyms */
+function parseQuery(text) {
+  const typed = searchWords(text);
+  const terms = [];
+  for (let i = 0; i < typed.length;) {
+    let size = 1, synonyms = [];
+    for (const group of SYNONYMS) {
+      for (const entry of group) {
+        const words = entry.split(" ");
+        if (words.length < size || (words.length === size && synonyms.length)) continue;
+        if (words.every((word, n) => typed[i + n] && singular(typed[i + n]) === word)) {
+          size = words.length;
+          synonyms = group.map(item => item.replace(/ /g, ""));
+        }
+      }
+    }
+    terms.push({ typed: typed.slice(i, i + size), synonyms });
+    i += size;
+  }
+  return { terms, whole: typed.join("") };
+}
+
+/* Every field as "text from each word onwards", so "rh14", "pb350" and "PB 350" all match */
+function searchIndex(values) {
+  return values.map(searchWords).filter(words => words.length).map(words => ({
+    joined: words.join(""),
+    starts: words.map((_, i) => words.slice(i).join(""))
+  }));
+}
+
+function productIndex(product) {
+  return product.searchIndex ||= searchIndex([
+    product.name, product.brand, product.model, product.group, product.category, product.description, product.id,
+    ...(Array.isArray(product.tags) ? product.tags : []),
+    ...Object.values(product.specs && typeof product.specs === "object" ? product.specs : {})
+  ]);
+}
+
+/* 0 = no match, 1 = matched through a synonym, 2 = matched what was typed */
+function matchScore(index, query) {
+  const startsWith = word => index.some(field => field.starts.some(start => start.startsWith(word)));
+  const contains = word => startsWith(word) || (word.length > 2 && index.some(field => field.joined.includes(word)));
+  if (!query.terms.length || startsWith(query.whole)) return 2;
+  let score = 2;
+  for (const term of query.terms) {
+    if (term.typed.every(word => contains(word) || contains(singular(word)))) continue;
+    if (!term.synonyms.some(startsWith)) return 0;
+    score = 1;
+  }
+  return score;
+}
+
+function searchText() {
+  return document.getElementById("productSearch").value.trim();
+}
+
+/* Brands we carry that have no listed product yet */
+function matchingBrands(query) {
+  if (!query.terms.length) return [];
+  const listed = new Set(products.map(product => product.brand));
+  return brandList.filter(item => !listed.has(item.brand) &&
+    query.terms.some(term => term.typed.some(word => searchWords(item.brand).join("").startsWith(word))) &&
+    matchScore(searchIndex([item.brand, item.group, item.section, item.description]), query));
+}
+
+function productMatches(product) {
   if (promoOnly && !product.promo) return false;
   for (const [key, selected] of Object.entries(filterState)) {
     if (selected.size === 0) continue;
+    if (key === "country") {
+      if (!productRegions(product).some(code => selected.has(code))) return false;
+      continue;
+    }
     const value = key === "seller" ? product.seller : key === "group" ? product.group : key === "category" ? product.category : product.brand;
     if (!selected.has(value)) return false;
   }
-  if (!query) return true;
-  const specValues = product.specs && typeof product.specs === "object" ? Object.values(product.specs) : [];
-  const haystack = [
-    product.name, product.brand, product.group, product.category, product.description,
-    ...(Array.isArray(product.tags) ? product.tags : []),
-    ...specValues
-  ].join(" ").toLowerCase();
-  return haystack.includes(query);
+  return true;
 }
 
-function getVisibleProducts() {
-  const query = document.getElementById("productSearch").value.trim().toLowerCase();
-  const result = products.filter(product => productMatches(product, query));
+function getVisibleProducts(query) {
+  const scores = new Map();
+  const result = products.filter(product => {
+    if (!productMatches(product)) return false;
+    scores.set(product, matchScore(productIndex(product), query));
+    return scores.get(product) > 0;
+  });
   const sort = document.getElementById("sortSelect").value;
   if (sort === "name") result.sort((a, b) => a.name.localeCompare(b.name));
   else if (sort === "brand") result.sort((a, b) => a.brand.localeCompare(b.brand) || a.name.localeCompare(b.name));
-  else result.sort((a, b) => Number(Boolean(b.promo)) - Number(Boolean(a.promo)) || (a.rank || 999) - (b.rank || 999));
+  else result.sort((a, b) => scores.get(b) - scores.get(a) || Number(Boolean(b.promo)) - Number(Boolean(a.promo)) || (a.rank || 999) - (b.rank || 999));
   return result;
 }
 
@@ -215,6 +327,7 @@ function productCard(product) {
     <div class="product-visual">
       ${visualMarkup(product)}
       <span class="group-tag">${escapeHTML(groupLabel(product.group))}</span>
+      ${Array.isArray(product.regions) && product.regions.join() === "MY" ? '<span class="region-badge">🇲🇾 Malaysia only</span>' : ""}
       ${product.promo ? `<span class="promo-ribbon">🔥 ${escapeHTML(product.promo)}</span>` : ""}
     </div>
     <div class="product-body">
@@ -246,18 +359,33 @@ function partnerCard() {
   </article>`;
 }
 
+function brandCard(item) {
+  return `<article class="partner-card brand-card">
+    <p class="product-meta">${escapeHTML(item.section)} · ${escapeHTML(item.group)}</p>
+    <h3>${escapeHTML(item.brand)}</h3>
+    <p>${escapeHTML(item.description)}. Models are not listed online yet – ask our team for the range.</p>
+    <a class="button button-primary" href="${escapeHTML(quoteUrl({ name: `${item.brand} product enquiry`, brand: item.brand }))}" target="_blank" rel="noopener noreferrer" aria-label="Get a quote for ${escapeHTML(item.brand)}">Get quote</a>
+  </article>`;
+}
+
 function renderProducts() {
-  const visible = getVisibleProducts();
+  const text = searchText();
+  const query = parseQuery(text);
+  const visible = getVisibleProducts(query);
+  const brands = matchingBrands(query);
   const count = visible.length;
+  const empty = count + brands.length === 0;
   document.getElementById("resultsCount").textContent = `${count} ${count === 1 ? "product" : "products"} of ${products.length}`;
-  document.getElementById("emptyState").hidden = count !== 0;
-  productGrid.hidden = count === 0;
-  if (!count) {
+  document.getElementById("emptyState").hidden = !empty;
+  productGrid.hidden = empty;
+  if (empty) {
     productGrid.innerHTML = "";
-    document.getElementById("sourceRequest").href = quoteUrl(null);
+    document.getElementById("emptyTitle").textContent = text ? `No products found for “${text}”` : "No matching products found";
+    document.getElementById("sourceRequest").href = `https://wa.me/6598183419?text=${encodeURIComponent(text ? `Hello ASSURICH, I am looking for: ${text}` : "Hello ASSURICH, I need help finding a product.")}`;
+    document.getElementById("emptyQuote").href = quoteUrl(text ? { name: text } : null);
     return;
   }
-  productGrid.innerHTML = visible.map(productCard).join("") + partnerCard();
+  productGrid.innerHTML = brands.map(brandCard).join("") + visible.map(productCard).join("") + partnerCard();
 }
 
 function renderFilterGroup(title, type, values, counts) {
@@ -281,11 +409,16 @@ function renderFilters() {
   const categories = counts("category", Object.values(CATEGORIES).flat());
   const brands = counts("brand", [...new Set(products.map(product => product.brand))].sort((a, b) => a.localeCompare(b)));
   const sellers = counts("seller", ["official", "partner"]);
+  const countries = new Map(Object.keys(COUNTRIES).map(code => [code, products.filter(product => productRegions(product).includes(code)).length]));
   filterGroups.innerHTML =
     renderFilterGroup("Main group", "group", MAIN_GROUPS, groups) +
     renderFilterGroup("Category", "category", Object.values(CATEGORIES).flat(), categories) +
     renderFilterGroup("Brand", "brand", [...brands.keys()], brands) +
+    renderFilterGroup("Country", "country", Object.keys(COUNTRIES), countries) +
     renderFilterGroup("Seller", "seller", ["official", "partner"], sellers);
+  filterGroups.querySelectorAll('input[data-filter-type="country"]').forEach(input => {
+    input.closest(".filter-option").querySelector("span").textContent = COUNTRIES[input.value];
+  });
   filterGroups.querySelectorAll('input[data-filter-type="seller"]').forEach(input => {
     const label = input.closest(".filter-option");
     const text = label.querySelector("span");
@@ -402,17 +535,15 @@ function syncFilterDrawer() {
   }
 }
 
-function productVisualForDetail(product) {
-  const image = safeAssetPath(product.image);
-  if (image) return `<img class="detail-photo" src="${escapeHTML(image)}" alt="${escapeHTML(product.name)}" loading="lazy">`;
-  return visualMarkup(product, true);
+function specValue(product, key) {
+  return product.specs?.[key] || (key === "Model" ? product.model : "");
 }
 
 function specRows(product) {
   const specs = product.specs && typeof product.specs === "object" && !Array.isArray(product.specs) ? product.specs : {};
   const keys = [...SPEC_FIELDS, ...Object.keys(specs).filter(key => !SPEC_FIELDS.includes(key))];
   return keys.map(key => {
-    const value = specs[key];
+    const value = specValue(product, key);
     const empty = value === undefined || value === null || String(value).trim() === "";
     return `<tr><th scope="row">${escapeHTML(key)}</th><td class="${empty ? "spec-empty" : ""}">${empty ? "—" : escapeHTML(value)}</td></tr>`;
   }).join("");
@@ -425,10 +556,12 @@ function openDetails(id) {
     return;
   }
   const description = String(product.description || "").trim();
-  const brandUrl = safeExternalUrl(product.url);
+  const brand = brandList.find(item => item.brand === product.brand);
+  const brandUrl = brand?.sole_agent === "yes" ? safeExternalUrl(brand.website) : "";
+  const sourceUrl = safeExternalUrl(product.source_url);
   const content = document.getElementById("detailContent");
   content.innerHTML = `<div class="detail-layout">
-    <div class="detail-visual">${productVisualForDetail(product)}</div>
+    <div class="detail-visual">${visualMarkup(product, true)}</div>
     <div class="detail-copy">
       <p class="product-meta">${escapeHTML(product.brand)} · ${escapeHTML(product.category)}</p>
       <h2 id="detailTitle">${escapeHTML(product.name)}</h2>
@@ -438,7 +571,8 @@ function openDetails(id) {
       <div class="detail-actions">
         <a class="button button-primary" href="${escapeHTML(quoteUrl(product))}" target="_blank" rel="noopener noreferrer" aria-label="Request a quote and free ROI study for ${escapeHTML(product.name)}">Request quote + free ROI study →</a>
         ${arsChip(product)}
-        ${brandUrl ? `<a class="button button-ghost" href="${escapeHTML(brandUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Visit ${escapeHTML(product.brand)} website">Brand website ↗</a>` : ""}
+        ${sourceUrl ? `<a class="button button-ghost" href="${escapeHTML(sourceUrl)}" target="_blank" rel="noopener noreferrer">Full specs on assurich.com ↗</a>` : ""}
+        ${brandUrl ? `<a class="button button-ghost" href="${escapeHTML(brandUrl)}" target="_blank" rel="noopener noreferrer">Official brand site ↗</a>` : ""}
       </div>
     </div>
   </div>`;
@@ -463,7 +597,7 @@ function renderComparison() {
     ["Main group", item => item.group],
     ["Category", item => item.category],
     ["Description", item => item.description || "—"],
-    ...SPEC_FIELDS.map(field => [field, item => item.specs && item.specs[field] || "—"])
+    ...SPEC_FIELDS.map(field => [field, item => specValue(item, field) || "—"])
   ];
   const header = `<thead><tr><th scope="col">Feature</th>${chosen.map(product => `<th scope="col">${escapeHTML(product.name)}</th>`).join("")}</tr></thead>`;
   const body = `<tbody>${rows.map(([label, getter]) => `<tr><th scope="row">${escapeHTML(label)}</th>${chosen.map(product => {
@@ -518,19 +652,67 @@ function closeOpenLayers() {
   return false;
 }
 
+/* brands.csv: section,group,brand,description,website,sole_agent */
+async function loadBrands() {
+  try {
+    const response = await fetch("brands.csv");
+    if (!response.ok) throw new Error(`Brand list request failed (${response.status}).`);
+    const [head, ...rows] = (await response.text()).replace(/^\uFEFF/, "").trim().split(/\r?\n/).map(line =>
+      [...line.matchAll(/(?:^|,)(?:"((?:[^"]|"")*)"|([^,]*))/g)].map(cell => (cell[1]?.replace(/""/g, '"') ?? cell[2]).trim()));
+    brandList = rows.map(row => Object.fromEntries(head.map((name, i) => [name, row[i] || ""])));
+  } catch (error) {
+    console.warn("Brand list is unavailable:", error);
+  }
+}
+
+/* Structured data for search engines (no prices or ratings) */
+function renderStructuredData() {
+  const page = document.querySelector('link[rel="canonical"]').href;
+  const script = document.createElement("script");
+  script.type = "application/ld+json";
+  script.textContent = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "ASSURICH Marketplace products",
+    numberOfItems: products.length,
+    itemListElement: products.map((product, index) => {
+      const image = safeImage(product.image);
+      return {
+        "@type": "ListItem",
+        position: index + 1,
+        item: {
+          "@type": "Product",
+          name: product.name,
+          url: `${page}?product=${encodeURIComponent(product.id)}`,
+          brand: { "@type": "Brand", name: product.brand },
+          category: `${product.group} > ${product.category}`,
+          ...(product.model ? { model: product.model } : {}),
+          ...(image ? { image: new URL(image, page).href } : {})
+        }
+      };
+    })
+  });
+  document.head.append(script);
+}
+
 async function loadProducts() {
   try {
+    const brandsReady = loadBrands();
     const response = await fetch("data/products.json", { headers: { Accept: "application/json" } });
     if (!response.ok) throw new Error(`Product list request failed (${response.status}).`);
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error("Product data must be a JSON array.");
     products = data.filter(item => item && typeof item.id === "string" && typeof item.name === "string");
     if (products.length !== data.length) console.warn("Some invalid product records were skipped.");
+    await brandsReady;
     applyDeepLink();
     renderFilters();
     updateResults();
     renderPromoCards();
     renderPromo(0);
+    renderStructuredData();
+    const linked = new URLSearchParams(window.location.search).get("product");
+    if (linked && products.some(product => product.id === linked)) openDetails(linked);
     updateCountdown();
     window.setInterval(updateCountdown, 60000);
     schedulePromo();
@@ -594,6 +776,12 @@ document.getElementById("categoryChips").addEventListener("click", event => {
     updateResults();
   }
 });
+
+/* A photo that fails to load falls back to the brand logo or placeholder */
+document.addEventListener("error", event => {
+  const product = products.find(item => item.id === event.target.dataset?.imageOf);
+  if (product) event.target.outerHTML = fallbackVisual(product);
+}, true);
 
 productGrid.addEventListener("click", event => {
   const button = event.target.closest("[data-detail]");

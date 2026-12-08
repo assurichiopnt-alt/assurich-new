@@ -3,9 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore industrial robotics, on-site machine tools, engine rebuilding, material handling and industrial parts from ASSURICH.">
+  <meta name="description" content="Compare cobots, engine rebuilding machines, on-site machining tools and lifting equipment from trusted brands. Get a quote from ASSURICH across ASEAN.">
   <meta name="theme-color" content="#030714">
-  <title>ASSURICH Marketplace | Industrial Products &amp; Solutions</title>
+  <title>Industrial Marketplace – Cobots, Engine Rebuilding, On-Site Machining | ASSURICH</title>
+  <link rel="canonical" href="https://assurichiopnt-alt.github.io/assurich-new/marketplace.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ASSURICH">
+  <meta property="og:title" content="Industrial Marketplace – Cobots, Engine Rebuilding, On-Site Machining | ASSURICH">
+  <meta property="og:description" content="Compare cobots, engine rebuilding machines, on-site machining tools and lifting equipment from trusted brands. Get a quote from ASSURICH across ASEAN.">
+  <meta property="og:url" content="https://assurichiopnt-alt.github.io/assurich-new/marketplace.html">
+  <meta property="og:image" content="https://assurichiopnt-alt.github.io/assurich-new/images/og-marketplace.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -27,7 +37,7 @@
         <kbd aria-hidden="true">/</kbd>
       </label>
       <a class="home-link" href="index.html">← Home</a>
-      <a class="button button-primary header-quote" id="headerQuote" href="https://wa.me/6598183419" aria-label="Get a quote on WhatsApp">Get a quote <span aria-hidden="true">↗</span></a>
+      <a class="button button-primary header-quote" id="headerQuote" href="https://wa.me/6598183419" aria-label="Get a quote on WhatsApp"><span class="quote-full">Get a quote <span aria-hidden="true">↗</span></span><span class="quote-short">Quote</span></a>
     </div>
   </header>
 
@@ -101,9 +111,12 @@
         <div class="product-grid" id="productGrid"></div>
         <div class="empty-state" id="emptyState" hidden>
           <span class="empty-icon" aria-hidden="true">⌕</span>
-          <h3>No matching products found</h3>
+          <h3 id="emptyTitle">No matching products found</h3>
           <p>Tell us what you need and our team can help source it.</p>
-          <a class="button button-primary" id="sourceRequest" href="https://wa.me/6598183419">Ask our team to source it →</a>
+          <div class="empty-actions">
+            <a class="button button-ghost" id="sourceRequest" href="https://wa.me/6598183419" target="_blank" rel="noopener noreferrer">WhatsApp our team</a>
+            <a class="button button-primary" id="emptyQuote" href="https://wa.me/6598183419" target="_blank" rel="noopener noreferrer">Get quote →</a>
+          </div>
         </div>
       </section>
     </div>

@@ -10,7 +10,8 @@
 | marketplace.html | หน้ารวมสินค้า พร้อมค้นหา กรอง เปรียบเทียบ และส่งคำขอราคา |
 | assets/css/marketplace.css, js/marketplace.js | สไตล์และฟังก์ชันของหน้า Marketplace |
 | data/products.json | ข้อมูลสินค้าและคุณสมบัติของ Marketplace |
-| brands.csv | รายชื่อแบรนด์และลิงก์ทั้งหมด (TODO = ยังไม่มีลิงก์) |
+| brands.csv | รายชื่อแบรนด์และลิงก์ทั้งหมด (TODO = ยังไม่มีลิงก์); `sole_agent=yes` = แสดงปุ่ม Official brand site ใน Marketplace |
+| data/models-template.csv, scripts/import-models.js | ตารางรุ่นสินค้า และสคริปต์นำเข้า `data/products.json` |
 | README.md | ไฟล์นี้ |
 
 ## โครงสร้างหน้า
@@ -22,7 +23,7 @@
   1. About: ซ้ายข้อมูลบริษัท ขวารูป
   2. Robot A1: รูปใหญ่ + รายละเอียด + 2 กล่อง (Cobot 5 แบรนด์ / Lifting 4 แบรนด์)
   3. ERW: โปสเตอร์ Engine Rebuilding Center + รายชื่อ 5 แบรนด์
-  4. On-Site: รูป + รายละเอียด + 2 กล่อง (Insitools / UROmac)
+  4. On-Site: รูป + รายละเอียด + 2 กล่อง (Insitools / Uromac)
   5. Valves: โปสเตอร์วาล์วอุตสาหกรรม + ปุ่มติดต่อสั่งซื้อ
   6. Robocare: Healthcare robotics poster
 
@@ -86,10 +87,19 @@ Google Drive API ใช้ service account แบบอ่านอย่าง�
 
 เพิ่มออบเจ็กต์ใหม่ใน array ของ `data/products.json` โดยกำหนด `id` ที่ไม่ซ้ำ, `name`, `brand`, `group`, `category`, `seller` (`official` หรือ `partner`) และ `rank` ส่วน `description`, `image`, `logo`, `tags`, `specs`, `promo` และ `url` เป็นข้อมูลเสริมได้ รูปสินค้าใช้ path ภายในเว็บ เช่น `images/products/example.webp`; ถ้ายังไม่มีรูป ให้เว้น `image` ว่างและกำหนด `logo` เป็นชื่อไฟล์ใน `images/brands/` โดยไม่ใส่นามสกุล หรือเว้นทั้งสองค่าเพื่อแสดง placeholder หมวดหมู่และโปรโมชันแก้ได้ที่ `CATEGORIES` และ `PROMOS` ตอนต้นไฟล์ `js/marketplace.js`
 
+### นำเข้าหลายรุ่นจาก CSV
+
+เพิ่มแถวใน `data/models-template.csv` แล้วรัน `node scripts/import-models.js` รุ่นที่มีอยู่แล้ว (brand + model ซ้ำ) จะถูกข้าม ดังนั้นแก้รุ่นที่นำเข้าแล้วให้แก้ใน `data/products.json` โดยตรง
+
+- `regions`: รหัสประเทศคั่นด้วย `|` (SG, MY, TH, ID, VN, PH) เว้นว่าง = ขายทุกประเทศ; ใน JSON ใช้ `"regions": ["MY"]` จะขึ้นป้าย Malaysia only
+- `ars`: เปอร์เซ็นต์ค่าแนะนำ เว้นว่าง = ค่าเริ่มต้น
+
+คำพ้องในการค้นหาแก้ที่ `SYNONYMS` ใน `js/marketplace.js` เมื่อย้ายโดเมน ให้แก้ canonical และ og:url / og:image ใน `marketplace.html`
+
 ## งานที่ยังค้าง
 - [ ] รูปสินค้าจริงแทนภาพวาด (6 หมวด)
-- [ ] ลิงก์: LANXIX, Taiyu, Frezer, Averrich, Utratachno, Kwi, UROmac
-- [ ] ตรวจการสะกดชื่อแบรนด์
+- [ ] ลิงก์แบรนด์ที่ยังเป็น TODO ใน `brands.csv`
+- [ ] ยืนยันแบรนด์ LANXIX (ไม่มีบน assurich.com)
 - [ ] เนื้อหาหน้า Valves (ร้านค้า) และ Robocare
 
 ## ประวัติเวอร์ชัน
