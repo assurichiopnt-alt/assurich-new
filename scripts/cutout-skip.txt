@@ -1,0 +1,2 @@
+# One product id per line = keep the white background for that product
+# (id = folder name in assets/products, e.g. crp-rs06a-06z20)

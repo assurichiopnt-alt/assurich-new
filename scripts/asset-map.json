@@ -1,0 +1,3717 @@
+[
+{
+"src": "AGV\\763_Forklift Truck LN2000-MB2035\\Forklift Truck LN2000-MB2035_01.jpg",
+"dst": "assets/products/jaten-ln2000-mb2035/01.webp",
+"thumb": "assets/products/jaten-ln2000-mb2035/thumb.webp"
+},
+{
+"src": "AGV\\763_Forklift Truck LN2000-MB2035\\LN2000-MB2035 Specification.pdf",
+"dst": "assets/datasheets/jaten-ln2000-mb2035/ln2000-mb2035-specification.pdf"
+},
+{
+"src": "AGV\\761_Forward Forklift Track LN2500-MFZ25SQC\\Forward Forklift Track LN2500-MFZ25SQC_01.jpg",
+"dst": "assets/products/jaten-ln2500-mfz25sqc/01.webp",
+"thumb": "assets/products/jaten-ln2500-mfz25sqc/thumb.webp"
+},
+{
+"src": "AGV\\761_Forward Forklift Track LN2500-MFZ25SQC\\LN2500-MFZ25SQC-NDC Specification.pdf",
+"dst": "assets/datasheets/jaten-ln2500-mfz25sqc/ln2500-mfz25sqc-ndc-specification.pdf"
+},
+{
+"src": "AGV\\767_Pallet Stacker LN1400-MB1416-JTS\\Pallet Stacker LN1400-MB1416-JTS_01.jpg",
+"dst": "assets/products/jaten-ln1400-mb1416-jts/01.webp",
+"thumb": "assets/products/jaten-ln1400-mb1416-jts/thumb.webp"
+},
+{
+"src": "AGV\\767_Pallet Stacker LN1400-MB1416-JTS\\LN1400-MB1416-JTS Specification.pdf",
+"dst": "assets/datasheets/jaten-ln1400-mb1416-jts/ln1400-mb1416-jts-specification.pdf"
+},
+{
+"src": "Battery Stacker\\449_Noblelift Electric Stacker PSB12-15\\Noblelift Electric Stacker PSB12-15_01.jpg",
+"dst": "assets/products/noblelift-psb12-15/01.webp",
+"thumb": "assets/products/noblelift-psb12-15/thumb.webp"
+},
+{
+"src": "Battery Stacker\\449_Noblelift Electric Stacker PSB12-15\\Noblelift Electric Stacker PSB12-15_02.jpg",
+"dst": "assets/products/noblelift-psb12-15/02.webp",
+"thumb": ""
+},
+{
+"src": "Cobot\\752_High Efficiency Automation Industrial Palletizing Robot RMD160\\High Efficiency Automation Industrial Palletizing Robot RMD160_01.jpg",
+"dst": "assets/products/gsk-rmd160/01.webp",
+"thumb": "assets/products/gsk-rmd160/thumb.webp"
+},
+{
+"src": "Cobot\\752_High Efficiency Automation Industrial Palletizing Robot RMD160\\RMD160.pdf",
+"dst": "assets/datasheets/gsk-rmd160/rmd160.pdf"
+},
+{
+"src": "Cobot\\748_High Performance Multifunctional Industrial Handling Robot RB165A1-2790\\High Performance Multifunctional Industrial Handling Robot RB165A1-279_01.jpg",
+"dst": "assets/products/gsk-rb165a1/01.webp",
+"thumb": "assets/products/gsk-rb165a1/thumb.webp"
+},
+{
+"src": "Cobot\\748_High Performance Multifunctional Industrial Handling Robot RB165A1-2790\\RB165A1-2790.pdf",
+"dst": "assets/datasheets/gsk-rb165a1/rb165a1-2790.pdf"
+},
+{
+"src": "Cobot\\747_Industrial Handling Robot RB08A3-1700\\Industrial Handling Robot RB08A3-1700_01.jpg",
+"dst": "assets/products/gsk-rb08a3/01.webp",
+"thumb": "assets/products/gsk-rb08a3/thumb.webp"
+},
+{
+"src": "Cobot\\747_Industrial Handling Robot RB08A3-1700\\RB08A3-1700.pdf",
+"dst": "assets/datasheets/gsk-rb08a3/rb08a3-1700.pdf"
+},
+{
+"src": "Cobot\\758_Industrial Robot Manipulator CRP-RA09A-07\\Industrial Robot Manipulator CRP-RA09A-07_01.jpg",
+"dst": "assets/products/crp-ra09a-07/01.webp",
+"thumb": "assets/products/crp-ra09a-07/thumb.webp"
+},
+{
+"src": "Cobot\\758_Industrial Robot Manipulator CRP-RA09A-07\\CRP-RA09A-07.pdf",
+"dst": "assets/datasheets/crp-ra09a-07/crp-ra09a-07.pdf"
+},
+{
+"src": "Cobot\\759_Industrial Robot Manipulator CRP-RP24-130\\Industrial Robot Manipulator CRP-RP24-130_01.jpg",
+"dst": "assets/products/crp-rp24-130/01.webp",
+"thumb": "assets/products/crp-rp24-130/thumb.webp"
+},
+{
+"src": "Cobot\\759_Industrial Robot Manipulator CRP-RP24-130\\CRP-RP24-130.pdf",
+"dst": "assets/datasheets/crp-rp24-130/crp-rp24-130.pdf"
+},
+{
+"src": "Cobot\\754_Industrial Welding Robot CRP-RH14-06-W\\Industrial Welding Robot CRP-RH14-06-W_01.jpg",
+"dst": "assets/products/crp-rh14-06-w/01.webp",
+"thumb": "assets/products/crp-rh14-06-w/thumb.webp"
+},
+{
+"src": "Cobot\\754_Industrial Welding Robot CRP-RH14-06-W\\CRP-RH14-06-W.pdf",
+"dst": "assets/datasheets/crp-rh14-06-w/crp-rh14-06-w.pdf"
+},
+{
+"src": "Cobot\\746_Industrial Welding Robot Motion Radius RH06A2-1490\\Industrial Welding Robot Motion Radius RH06A2-1490_01.jpg",
+"dst": "assets/products/gsk-rh06a2/01.webp",
+"thumb": "assets/products/gsk-rh06a2/thumb.webp"
+},
+{
+"src": "Cobot\\746_Industrial Welding Robot Motion Radius RH06A2-1490\\RH06A2-1490.pdf",
+"dst": "assets/datasheets/gsk-rh06a2/rh06a2-1490.pdf"
+},
+{
+"src": "Cobot\\760_Scara Robot CRP-RS06A-06Z20\\Scara Robot CRP-RS06A-06Z20_01.jpg",
+"dst": "assets/products/crp-rs06a-06z20/01.webp",
+"thumb": "assets/products/crp-rs06a-06z20/thumb.webp"
+},
+{
+"src": "Cobot\\760_Scara Robot CRP-RS06A-06Z20\\CRP-RS06A-06Z20.pdf",
+"dst": "assets/datasheets/crp-rs06a-06z20/crp-rs06a-06z20.pdf"
+},
+{
+"src": "Cobot\\751_SCARA Robot RSP600B22\\SCARA Robot RSP600B22_01.jpg",
+"dst": "assets/products/gsk-rsp600b22/01.webp",
+"thumb": "assets/products/gsk-rsp600b22/thumb.webp"
+},
+{
+"src": "Cobot\\751_SCARA Robot RSP600B22\\RSP600B22.pdf",
+"dst": "assets/datasheets/gsk-rsp600b22/rsp600b22.pdf"
+},
+{
+"src": "Drum Handling\\347_Taiyu Drum Carrier CA-E1\\Taiyu Drum Carrier CA-E1_01.jpg",
+"dst": "assets/products/taiyu-ca-e1/01.webp",
+"thumb": "assets/products/taiyu-ca-e1/thumb.webp"
+},
+{
+"src": "Drum Handling\\347_Taiyu Drum Carrier CA-E1\\Taiyu Drum Carrier CA-E1_02.jpg",
+"dst": "assets/products/taiyu-ca-e1/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\346_Taiyu Drum Carrier CA-E2\\Taiyu Drum Carrier CA-E2_01.jpg",
+"dst": "assets/products/taiyu-ca-e2/01.webp",
+"thumb": "assets/products/taiyu-ca-e2/thumb.webp"
+},
+{
+"src": "Drum Handling\\346_Taiyu Drum Carrier CA-E2\\Taiyu Drum Carrier CA-E2_02.jpg",
+"dst": "assets/products/taiyu-ca-e2/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\348_Taiyu Drum Carrier CA-N1-S\\Taiyu Drum Carrier CA-N1-S_01.jpg",
+"dst": "assets/products/taiyu-ca-n1-s/01.webp",
+"thumb": "assets/products/taiyu-ca-n1-s/thumb.webp"
+},
+{
+"src": "Drum Handling\\348_Taiyu Drum Carrier CA-N1-S\\Taiyu Drum Carrier CA-N1-S_02.jpg",
+"dst": "assets/products/taiyu-ca-n1-s/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\349_Taiyu Drum Carrier CA-N2-S\\Taiyu Drum Carrier CA-N2-S_01.jpg",
+"dst": "assets/products/taiyu-ca-n2-s/01.webp",
+"thumb": "assets/products/taiyu-ca-n2-s/thumb.webp"
+},
+{
+"src": "Drum Handling\\349_Taiyu Drum Carrier CA-N2-S\\Taiyu Drum Carrier CA-N2-S_02.jpg",
+"dst": "assets/products/taiyu-ca-n2-s/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\340_Taiyu Drum Carrier RC-01\\Taiyu Drum Carrier RC-01_01.jpg",
+"dst": "assets/products/taiyu-rc-01/01.webp",
+"thumb": "assets/products/taiyu-rc-01/thumb.webp"
+},
+{
+"src": "Drum Handling\\340_Taiyu Drum Carrier RC-01\\Taiyu Drum Carrier RC-01_02.jpg",
+"dst": "assets/products/taiyu-rc-01/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\341_Taiyu Drum Carrier RC-02\\Taiyu Drum Carrier RC-02_01.jpg",
+"dst": "assets/products/taiyu-rc-02/01.webp",
+"thumb": "assets/products/taiyu-rc-02/thumb.webp"
+},
+{
+"src": "Drum Handling\\341_Taiyu Drum Carrier RC-02\\Taiyu Drum Carrier RC-02_02.jpg",
+"dst": "assets/products/taiyu-rc-02/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\342_Taiyu Drum Carrier RX-5\\Taiyu Drum Carrier RX-5_01.jpg",
+"dst": "assets/products/taiyu-rx-5/01.webp",
+"thumb": "assets/products/taiyu-rx-5/thumb.webp"
+},
+{
+"src": "Drum Handling\\343_Taiyu Drum Carrier RX-K\\Taiyu Drum Carrier RX-K_01.jpg",
+"dst": "assets/products/taiyu-rx-k/01.webp",
+"thumb": "assets/products/taiyu-rx-k/thumb.webp"
+},
+{
+"src": "Drum Handling\\344_Taiyu Drum Dumper DM-1100-S\\Taiyu Drum Dumper DM-1100-S_01.jpg",
+"dst": "assets/products/taiyu-dm-1100-s/01.webp",
+"thumb": "assets/products/taiyu-dm-1100-s/thumb.webp"
+},
+{
+"src": "Drum Handling\\344_Taiyu Drum Dumper DM-1100-S\\Taiyu Drum Dumper DM-1100-S_02.jpg",
+"dst": "assets/products/taiyu-dm-1100-s/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\345_Taiyu Drum Dumper DMD-1100-S\\Taiyu Drum Dumper DMD-1100-S_01.jpg",
+"dst": "assets/products/taiyu-dmd-1100-s/01.webp",
+"thumb": "assets/products/taiyu-dmd-1100-s/thumb.webp"
+},
+{
+"src": "Drum Handling\\345_Taiyu Drum Dumper DMD-1100-S\\Taiyu Drum Dumper DMD-1100-S_02.jpg",
+"dst": "assets/products/taiyu-dmd-1100-s/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\352_Taiyu Drum Dumper DM-H\\Taiyu Drum Dumper DM-H_01.jpg",
+"dst": "assets/products/taiyu-dm-h/01.webp",
+"thumb": "assets/products/taiyu-dm-h/thumb.webp"
+},
+{
+"src": "Drum Handling\\352_Taiyu Drum Dumper DM-H\\Taiyu Drum Dumper DM-H_02.jpg",
+"dst": "assets/products/taiyu-dm-h/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\396_Taiyu Turn Table Luluman SB-100\\Taiyu Turn Table Luluman SB-100_01.jpg",
+"dst": "assets/products/taiyu-sb-100/01.webp",
+"thumb": "assets/products/taiyu-sb-100/thumb.webp"
+},
+{
+"src": "Drum Handling\\396_Taiyu Turn Table Luluman SB-100\\Taiyu Turn Table Luluman SB-100_02.jpg",
+"dst": "assets/products/taiyu-sb-100/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\397_Taiyu Turn Table Luluman SB-120\\Taiyu Turn Table Luluman SB-120_01.jpg",
+"dst": "assets/products/taiyu-sb-120/01.webp",
+"thumb": "assets/products/taiyu-sb-120/thumb.webp"
+},
+{
+"src": "Drum Handling\\397_Taiyu Turn Table Luluman SB-120\\Taiyu Turn Table Luluman SB-120_02.jpg",
+"dst": "assets/products/taiyu-sb-120/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\398_Taiyu Turn Table Luluman SB-140\\Taiyu Turn Table Luluman SB-140_01.jpg",
+"dst": "assets/products/taiyu-sb-140/01.webp",
+"thumb": "assets/products/taiyu-sb-140/thumb.webp"
+},
+{
+"src": "Drum Handling\\398_Taiyu Turn Table Luluman SB-140\\Taiyu Turn Table Luluman SB-140_02.jpg",
+"dst": "assets/products/taiyu-sb-140/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\399_Taiyu Turn Table Luluman SB-160\\Taiyu Turn Table Luluman SB-160_01.jpg",
+"dst": "assets/products/taiyu-sb-160/01.webp",
+"thumb": "assets/products/taiyu-sb-160/thumb.webp"
+},
+{
+"src": "Drum Handling\\399_Taiyu Turn Table Luluman SB-160\\Taiyu Turn Table Luluman SB-160_02.jpg",
+"dst": "assets/products/taiyu-sb-160/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\394_Taiyu Turn Table Luluman SB-60\\Taiyu Turn Table Luluman SB-60_01.jpg",
+"dst": "assets/products/taiyu-sb-60/01.webp",
+"thumb": "assets/products/taiyu-sb-60/thumb.webp"
+},
+{
+"src": "Drum Handling\\394_Taiyu Turn Table Luluman SB-60\\Taiyu Turn Table Luluman SB-60_02.jpg",
+"dst": "assets/products/taiyu-sb-60/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\395_Taiyu Turn Table Luluman SB-80\\Taiyu Turn Table Luluman SB-80_01.jpg",
+"dst": "assets/products/taiyu-sb-80/01.webp",
+"thumb": "assets/products/taiyu-sb-80/thumb.webp"
+},
+{
+"src": "Drum Handling\\395_Taiyu Turn Table Luluman SB-80\\Taiyu Turn Table Luluman SB-80_02.jpg",
+"dst": "assets/products/taiyu-sb-80/02.webp",
+"thumb": ""
+},
+{
+"src": "Drum Handling\\373_Taiyu Turn Table Mawaru Pallet Turn MR-30\\Taiyu Turn Table Mawaru Pallet Turn MR-30_01.jpg",
+"dst": "assets/products/taiyu-mr-30/01.webp",
+"thumb": "assets/products/taiyu-mr-30/thumb.webp"
+},
+{
+"src": "Drum Handling\\375_Taiyu Turn Table Mawaru Pallet Turn MR-45\\Taiyu Turn Table Mawaru Pallet Turn MR-45_01.jpg",
+"dst": "assets/products/taiyu-mr-45/01.webp",
+"thumb": "assets/products/taiyu-mr-45/thumb.webp"
+},
+{
+"src": "Drum Handling\\374_Taiyu Turn Table Mawaru Pallet Turn MR-45P\\Taiyu Turn Table Mawaru Pallet Turn MR-45P_01.jpg",
+"dst": "assets/products/taiyu-mr-45p/01.webp",
+"thumb": "assets/products/taiyu-mr-45p/thumb.webp"
+},
+{
+"src": "Drum Handling\\377_Taiyu Turn Table Mawaru Pallet Turn PTE-100\\Taiyu Turn Table Mawaru Pallet Turn PTE-100_01.jpg",
+"dst": "assets/products/taiyu-pte-100/01.webp",
+"thumb": "assets/products/taiyu-pte-100/thumb.webp"
+},
+{
+"src": "Drum Handling\\390_Taiyu Turn Table Mawaru Pallet Turn PTH-100\\Taiyu Turn Table Mawaru Pallet Turn PTH-100_01.jpg",
+"dst": "assets/products/taiyu-pth-100/01.webp",
+"thumb": "assets/products/taiyu-pth-100/thumb.webp"
+},
+{
+"src": "Drum Handling\\391_Taiyu Turn Table Mawaru Pallet Turn PTH-120\\Taiyu Turn Table Mawaru Pallet Turn PTH-120_01.jpg",
+"dst": "assets/products/taiyu-pth-120/01.webp",
+"thumb": "assets/products/taiyu-pth-120/thumb.webp"
+},
+{
+"src": "Drum Handling\\392_Taiyu Turn Table Mawaru Pallet Turn PTH-135\\Taiyu Turn Table Mawaru Pallet Turn PTH-135_01.jpg",
+"dst": "assets/products/taiyu-pth-135/01.webp",
+"thumb": "assets/products/taiyu-pth-135/thumb.webp"
+},
+{
+"src": "Drum Handling\\393_Taiyu Turn Table Mawaru Pallet Turn PTH-160\\Taiyu Turn Table Mawaru Pallet Turn PTH-160_01.jpg",
+"dst": "assets/products/taiyu-pth-135-393/01.webp",
+"thumb": "assets/products/taiyu-pth-135-393/thumb.webp"
+},
+{
+"src": "Drum Handling\\381_Taiyu Turn Table Mawaru Pallet Turn PTL-100\\Taiyu Turn Table Mawaru Pallet Turn PTL-100_01.jpg",
+"dst": "assets/products/taiyu-ptl-100/01.webp",
+"thumb": "assets/products/taiyu-ptl-100/thumb.webp"
+},
+{
+"src": "Drum Handling\\382_Taiyu Turn Table Mawaru Pallet Turn PTL-120\\Taiyu Turn Table Mawaru Pallet Turn PTL-120_01.jpg",
+"dst": "assets/products/taiyu-ptl-120/01.webp",
+"thumb": "assets/products/taiyu-ptl-120/thumb.webp"
+},
+{
+"src": "Drum Handling\\383_Taiyu Turn Table Mawaru Pallet Turn PTL-135\\Taiyu Turn Table Mawaru Pallet Turn PTL-135_01.jpg",
+"dst": "assets/products/taiyu-ptl-135/01.webp",
+"thumb": "assets/products/taiyu-ptl-135/thumb.webp"
+},
+{
+"src": "Drum Handling\\384_Taiyu Turn Table Mawaru Pallet Turn PTL-160\\Taiyu Turn Table Mawaru Pallet Turn PTL-160_01.jpg",
+"dst": "assets/products/taiyu-ptl-160/01.webp",
+"thumb": "assets/products/taiyu-ptl-160/thumb.webp"
+},
+{
+"src": "Drum Handling\\379_Taiyu Turn Table Mawaru Pallet Turn PTL-60\\Taiyu Turn Table Mawaru Pallet Turn PTL-60_01.jpg",
+"dst": "assets/products/taiyu-ptl-60/01.webp",
+"thumb": "assets/products/taiyu-ptl-60/thumb.webp"
+},
+{
+"src": "Drum Handling\\380_Taiyu Turn Table Mawaru Pallet Turn PTL-80\\Taiyu Turn Table Mawaru Pallet Turn PTL-80_01.jpg",
+"dst": "assets/products/taiyu-ptl-80/01.webp",
+"thumb": "assets/products/taiyu-ptl-80/thumb.webp"
+},
+{
+"src": "Drum Handling\\387_Taiyu Turn Table Mawaru Pallet Turn PTM-100\\Taiyu Turn Table Mawaru Pallet Turn PTM-100_01.jpg",
+"dst": "assets/products/taiyu-ptm-100/01.webp",
+"thumb": "assets/products/taiyu-ptm-100/thumb.webp"
+},
+{
+"src": "Drum Handling\\388_Taiyu Turn Table Mawaru Pallet Turn PTM-120\\Taiyu Turn Table Mawaru Pallet Turn PTM-120_01.jpg",
+"dst": "assets/products/taiyu-ptm-120/01.webp",
+"thumb": "assets/products/taiyu-ptm-120/thumb.webp"
+},
+{
+"src": "Drum Handling\\385_Taiyu Turn Table Mawaru Pallet Turn PTM-60\\Taiyu Turn Table Mawaru Pallet Turn PTM-60_01.jpg",
+"dst": "assets/products/taiyu-ptm-60/01.webp",
+"thumb": "assets/products/taiyu-ptm-60/thumb.webp"
+},
+{
+"src": "Drum Handling\\386_Taiyu Turn Table Mawaru Pallet Turn PTM-80\\Taiyu Turn Table Mawaru Pallet Turn PTM-80_01.jpg",
+"dst": "assets/products/taiyu-ptm-80/01.webp",
+"thumb": "assets/products/taiyu-ptm-80/thumb.webp"
+},
+{
+"src": "Dust Collector\\237_Goyen Blowtube Nozzles & Clones GOCO Series\\Goyen Blowtube Nozzles & Clones GOCO Series_01.jpg",
+"dst": "assets/products/goyen-goco-series/01.webp",
+"thumb": "assets/products/goyen-goco-series/thumb.webp"
+},
+{
+"src": "Dust Collector\\237_Goyen Blowtube Nozzles & Clones GOCO Series\\Goyen Blowtube Nozzles & Clones GOCO Series_02.jpg",
+"dst": "assets/products/goyen-goco-series/02.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\237_Goyen Blowtube Nozzles & Clones GOCO Series\\Goyen Blowtube Nozzles & Clones GOCO Series_03.jpg",
+"dst": "assets/products/goyen-goco-series/03.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\237_Goyen Blowtube Nozzles & Clones GOCO Series\\Goyen Blowtube Nozzles & Clones GOCO Series_04.jpg",
+"dst": "assets/products/goyen-goco-series/04.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\237_Goyen Blowtube Nozzles & Clones GOCO Series\\Goyen Blowtube Nozzles & Clones GOCO Series_05.jpg",
+"dst": "assets/products/goyen-goco-series/05.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\237_Goyen Blowtube Nozzles & Clones GOCO Series\\Goyen Blowtube Nozzles & Clones GOCO Series_06.jpg",
+"dst": "assets/products/goyen-goco-series/06.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\237_Goyen Blowtube Nozzles & Clones GOCO Series\\Goyen GOCO Series.pdf",
+"dst": "assets/datasheets/goyen-goco-series/goyen-goco-series.pdf"
+},
+{
+"src": "Dust Collector\\238_Goyen Bulkhead Connectors BH Series\\Goyen Bulkhead Connectors BH Series_01.jpg",
+"dst": "assets/products/goyen-bh-series/01.webp",
+"thumb": "assets/products/goyen-bh-series/thumb.webp"
+},
+{
+"src": "Dust Collector\\238_Goyen Bulkhead Connectors BH Series\\Goyen Bulkhead Connectors BH Series_02.jpg",
+"dst": "assets/products/goyen-bh-series/02.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\238_Goyen Bulkhead Connectors BH Series\\Goyen Bulkhead Connectors BH Series_03.jpg",
+"dst": "assets/products/goyen-bh-series/03.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\238_Goyen Bulkhead Connectors BH Series\\Goyen Bulkhead Connectors BH Series_04.jpg",
+"dst": "assets/products/goyen-bh-series/04.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\238_Goyen Bulkhead Connectors BH Series\\Goyen Bulkhead Connectors BH Series_05.jpg",
+"dst": "assets/products/goyen-bh-series/05.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\238_Goyen Bulkhead Connectors BH Series\\Goyen BH Series.pdf",
+"dst": "assets/datasheets/goyen-bh-series/goyen-bh-series.pdf"
+},
+{
+"src": "Dust Collector\\243_Goyen Close Pitched Valves CP Series\\Goyen Close Pitched Valves CP Series_01.jpg",
+"dst": "assets/products/goyen-cp-series/01.webp",
+"thumb": "assets/products/goyen-cp-series/thumb.webp"
+},
+{
+"src": "Dust Collector\\243_Goyen Close Pitched Valves CP Series\\Goyen CP Series.pdf",
+"dst": "assets/datasheets/goyen-cp-series/goyen-cp-series.pdf"
+},
+{
+"src": "Dust Collector\\288_Goyen Dresser Nut Valves CA45DD010-300\\Goyen Dresser Nut Valves CA45DD010-300_01.jpg",
+"dst": "assets/products/goyen-ca45dd010-300/01.webp",
+"thumb": "assets/products/goyen-ca45dd010-300/thumb.webp"
+},
+{
+"src": "Dust Collector\\289_Goyen Dresser Nut Valves CA45DD010-305\\Goyen Dresser Nut Valves CA45DD010-305_01.jpg",
+"dst": "assets/products/goyen-ca45dd010-305/01.webp",
+"thumb": "assets/products/goyen-ca45dd010-305/thumb.webp"
+},
+{
+"src": "Dust Collector\\230_Goyen Enclosures For Hazardous Locations 3-6VFD Series\\Goyen Enclosures For Hazardous Locations 3-6VFD Series_01.jpg",
+"dst": "assets/products/goyen-3-6vfd-series/01.webp",
+"thumb": "assets/products/goyen-3-6vfd-series/thumb.webp"
+},
+{
+"src": "Dust Collector\\230_Goyen Enclosures For Hazardous Locations 3-6VFD Series\\Goyen Enclosures For Hazardous Locations 3-6VFD Series_02.jpg",
+"dst": "assets/products/goyen-3-6vfd-series/02.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\230_Goyen Enclosures For Hazardous Locations 3-6VFD Series\\Goyen 3-6VFD Series.pdf",
+"dst": "assets/datasheets/goyen-3-6vfd-series/goyen-3-6vfd-series.pdf"
+},
+{
+"src": "Dust Collector\\231_Goyen Enclosures For Non-Hazardous Locations 5-8-12 Series\\Goyen Enclosures For Non-Hazardous Locations 5-8-12 Series_01.jpg",
+"dst": "assets/products/goyen-5-8-12-series/01.webp",
+"thumb": "assets/products/goyen-5-8-12-series/thumb.webp"
+},
+{
+"src": "Dust Collector\\231_Goyen Enclosures For Non-Hazardous Locations 5-8-12 Series\\Goyen 5-8-12 Series.pdf",
+"dst": "assets/datasheets/goyen-5-8-12-series/goyen-5-8-12-series.pdf"
+},
+{
+"src": "Dust Collector\\234_Goyen Filter Cleaning Controllers DS Series\\Goyen Filter Cleaning Controllers DS Series_01.jpg",
+"dst": "assets/products/goyen-ds-series/01.webp",
+"thumb": "assets/products/goyen-ds-series/thumb.webp"
+},
+{
+"src": "Dust Collector\\234_Goyen Filter Cleaning Controllers DS Series\\Goyen DS Series.pdf",
+"dst": "assets/datasheets/goyen-ds-series/goyen-ds-series.pdf"
+},
+{
+"src": "Dust Collector\\235_Goyen Filter Cleaning Controllers ECS-ECX Series\\Goyen Filter Cleaning Controllers ECS-ECX Series_01.jpg",
+"dst": "assets/products/goyen-ecs-ecx-series/01.webp",
+"thumb": "assets/products/goyen-ecs-ecx-series/thumb.webp"
+},
+{
+"src": "Dust Collector\\235_Goyen Filter Cleaning Controllers ECS-ECX Series\\Goyen Filter Cleaning Controllers ECS-ECX Series_02.jpg",
+"dst": "assets/products/goyen-ecs-ecx-series/02.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\235_Goyen Filter Cleaning Controllers ECS-ECX Series\\Goyen ECS-ECX Series.pdf",
+"dst": "assets/datasheets/goyen-ecs-ecx-series/goyen-ecs-ecx-series.pdf"
+},
+{
+"src": "Dust Collector\\236_Goyen Filter Cleaning Controllers IS-ISP Series\\Goyen Filter Cleaning Controllers IS-ISP Series_01.jpg",
+"dst": "assets/products/goyen-is-isp-series/01.webp",
+"thumb": "assets/products/goyen-is-isp-series/thumb.webp"
+},
+{
+"src": "Dust Collector\\236_Goyen Filter Cleaning Controllers IS-ISP Series\\Goyen Filter Cleaning Controllers IS-ISP Series_02.jpg",
+"dst": "assets/products/goyen-is-isp-series/02.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\236_Goyen Filter Cleaning Controllers IS-ISP Series\\Goyen IS-ISP Series.pdf",
+"dst": "assets/datasheets/goyen-is-isp-series/goyen-is-isp-series.pdf"
+},
+{
+"src": "Dust Collector\\260_Goyen Filter Failure Alarm FFA\\Goyen Filter Failure Alarm FFA_01.jpg",
+"dst": "assets/products/goyen-ffa/01.webp",
+"thumb": "assets/products/goyen-ffa/thumb.webp"
+},
+{
+"src": "Dust Collector\\260_Goyen Filter Failure Alarm FFA\\Goyen Mecair FFA.pdf",
+"dst": "assets/datasheets/goyen-ffa/goyen-mecair-ffa.pdf"
+},
+{
+"src": "Dust Collector\\259_Goyen Filter Failure Detector FFD\\Goyen Filter Failure Detector FFD_01.jpg",
+"dst": "assets/products/goyen-ffd/01.webp",
+"thumb": "assets/products/goyen-ffd/thumb.webp"
+},
+{
+"src": "Dust Collector\\259_Goyen Filter Failure Detector FFD\\Goyen Mecair FFD.pdf",
+"dst": "assets/datasheets/goyen-ffd/goyen-mecair-ffd.pdf"
+},
+{
+"src": "Dust Collector\\226_Goyen Flanged Valves FS Series\\Goyen Flanged Valves FS Series_01.jpg",
+"dst": "assets/products/goyen-fs-series/01.webp",
+"thumb": "assets/products/goyen-fs-series/thumb.webp"
+},
+{
+"src": "Dust Collector\\226_Goyen Flanged Valves FS Series\\Goyen Flanged Valve.pdf",
+"dst": "assets/datasheets/goyen-fs-series/goyen-flanged-valve.pdf"
+},
+{
+"src": "Dust Collector\\248_Goyen Industrial Pneumatic Products\\Goyen Industrial Pneumatic Products_01.jpg",
+"dst": "assets/products/goyen-industrial-pneumatic-prdt/01.webp",
+"thumb": "assets/products/goyen-industrial-pneumatic-prdt/thumb.webp"
+},
+{
+"src": "Dust Collector\\248_Goyen Industrial Pneumatic Products\\Goyen Industrial Pneumatic Products_02.jpg",
+"dst": "assets/products/goyen-industrial-pneumatic-prdt/02.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\248_Goyen Industrial Pneumatic Products\\Goyen Industrial Pneumatic Products_03.jpg",
+"dst": "assets/products/goyen-industrial-pneumatic-prdt/03.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\248_Goyen Industrial Pneumatic Products\\Goyen Industrial Pneumatic Products_04.jpg",
+"dst": "assets/products/goyen-industrial-pneumatic-prdt/04.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\248_Goyen Industrial Pneumatic Products\\Goyen Industrial Pneumatic Products_05.jpg",
+"dst": "assets/products/goyen-industrial-pneumatic-prdt/05.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\248_Goyen Industrial Pneumatic Products\\Goyen Industrial Pneumatic Products_06.jpg",
+"dst": "assets/products/goyen-industrial-pneumatic-prdt/06.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\248_Goyen Industrial Pneumatic Products\\Goyen Industrial Pneumatic Products_07.jpg",
+"dst": "assets/products/goyen-industrial-pneumatic-prdt/07.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\248_Goyen Industrial Pneumatic Products\\Goyen Industrial Pneumatic Products_08.jpg",
+"dst": "assets/products/goyen-industrial-pneumatic-prdt/08.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\248_Goyen Industrial Pneumatic Products\\Goyen Industrial Pneumatic Products_09.jpg",
+"dst": "assets/products/goyen-industrial-pneumatic-prdt/09.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\248_Goyen Industrial Pneumatic Products\\Goyen Industrial Pneumatic Prdt.pdf",
+"dst": "assets/datasheets/goyen-industrial-pneumatic-prdt/goyen-industrial-pneumatic-prdt.pdf"
+},
+{
+"src": "Dust Collector\\328_Goyen Manifold Flat Mount Valves MM & MR Series\\Goyen Manifold Flat Mount Valves MM & MR Series_01.jpg",
+"dst": "assets/products/goyen-mm-mr-series/01.webp",
+"thumb": "assets/products/goyen-mm-mr-series/thumb.webp"
+},
+{
+"src": "Dust Collector\\328_Goyen Manifold Flat Mount Valves MM & MR Series\\Goyen Manifold Flat Mount Valves MM & MR Series_02.jpg",
+"dst": "assets/products/goyen-mm-mr-series/02.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\249_Goyen Particulate Emission Monitor PEM\\Goyen Particulate Emission Monitor PEM_01.jpg",
+"dst": "assets/products/goyen-pem/01.webp",
+"thumb": "assets/products/goyen-pem/thumb.webp"
+},
+{
+"src": "Dust Collector\\249_Goyen Particulate Emission Monitor PEM\\Goyen Mecair PEM.pdf",
+"dst": "assets/datasheets/goyen-pem/goyen-mecair-pem.pdf"
+},
+{
+"src": "Dust Collector\\291_Goyen Pulse Jet Valves CA45T010-300\\Goyen Pulse Jet Valves CA45T010-300_01.jpg",
+"dst": "assets/products/goyen-ca45t010-300/01.webp",
+"thumb": "assets/products/goyen-ca45t010-300/thumb.webp"
+},
+{
+"src": "Dust Collector\\233_Goyen Solenoid Pilot Valves RCA3\\Goyen Solenoid Pilot Valves RCA3_01.jpg",
+"dst": "assets/products/goyen-rca3/01.webp",
+"thumb": "assets/products/goyen-rca3/thumb.webp"
+},
+{
+"src": "Dust Collector\\233_Goyen Solenoid Pilot Valves RCA3\\Goyen Solenoid Pilot Valves RCA3_02.jpg",
+"dst": "assets/products/goyen-rca3/02.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\233_Goyen Solenoid Pilot Valves RCA3\\Goyen Solenoid Pilot Valves RCA3_03.jpg",
+"dst": "assets/products/goyen-rca3/03.webp",
+"thumb": ""
+},
+{
+"src": "Dust Collector\\233_Goyen Solenoid Pilot Valves RCA3\\Goyen RCA3.pdf",
+"dst": "assets/datasheets/goyen-rca3/goyen-rca3.pdf"
+},
+{
+"src": "Engine Rebuilding\\224_Averich Cylinder Head Pressure Tester PT1600L\\Averich Cylinder Head Pressure Tester PT1600L_01.jpg",
+"dst": "assets/products/averich-pt1600l/01.webp",
+"thumb": "assets/products/averich-pt1600l/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\222_Averich Valve Seating Cutting Machine SG120\\Averich Valve Seating Cutting Machine SG120_01.jpg",
+"dst": "assets/products/averich-sg120/01.webp",
+"thumb": "assets/products/averich-sg120/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\222_Averich Valve Seating Cutting Machine SG120\\Averich Valve Seating Cutting Machine SG120_02.jpg",
+"dst": "assets/products/averich-sg120/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\222_Averich Valve Seating Cutting Machine SG120\\Averich Valve Seating Cutting Machine SG120_03.jpg",
+"dst": "assets/products/averich-sg120/03.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\222_Averich Valve Seating Cutting Machine SG120\\Averich Valve Seating Cutting Machine SG120_04.jpg",
+"dst": "assets/products/averich-sg120/04.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\222_Averich Valve Seating Cutting Machine SG120\\Averich SG120.pdf",
+"dst": "assets/datasheets/averich-sg120/averich-sg120.pdf"
+},
+{
+"src": "Engine Rebuilding\\223_Averich Valve Seating Cutting Machine SG60\\Averich Valve Seating Cutting Machine SG60_01.jpg",
+"dst": "assets/products/averich-sg60/01.webp",
+"thumb": "assets/products/averich-sg60/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\223_Averich Valve Seating Cutting Machine SG60\\Averich Valve Seating Cutting Machine SG60_02.jpg",
+"dst": "assets/products/averich-sg60/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\223_Averich Valve Seating Cutting Machine SG60\\Averich Valve Seating Cutting Machine SG60_03.jpg",
+"dst": "assets/products/averich-sg60/03.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\223_Averich Valve Seating Cutting Machine SG60\\Averich SG60.pdf",
+"dst": "assets/datasheets/averich-sg60/averich-sg60.pdf"
+},
+{
+"src": "Engine Rebuilding\\35_Averich Valve Seating Cutting Machine SG90\\Averich Valve Seating Cutting Machine SG90_01.jpg",
+"dst": "assets/products/averich-sg90/01.webp",
+"thumb": "assets/products/averich-sg90/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\35_Averich Valve Seating Cutting Machine SG90\\Averich Valve Seating Cutting Machine SG90_02.jpg",
+"dst": "assets/products/averich-sg90/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\35_Averich Valve Seating Cutting Machine SG90\\Averich Valve Seating Cutting Machine SG90_03.jpg",
+"dst": "assets/products/averich-sg90/03.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\35_Averich Valve Seating Cutting Machine SG90\\Averich Valve Seating Cutting Machine SG90_04.jpg",
+"dst": "assets/products/averich-sg90/04.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\35_Averich Valve Seating Cutting Machine SG90\\Averich SG90.pdf",
+"dst": "assets/datasheets/averich-sg90/averich-sg90.pdf"
+},
+{
+"src": "Engine Rebuilding\\588_AZ Spa Align Boring Machine BAC\\AZ Spa Align Boring Machine BAC_01.jpg",
+"dst": "assets/products/az-spa-bac/01.webp",
+"thumb": "assets/products/az-spa-bac/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\586_AZ Spa CNC Vertical Boring-Milling Machine VBX300\\AZ Spa CNC Vertical Boring-Milling Machine VBX300_01.jpg",
+"dst": "assets/products/az-spa-vbx300/01.webp",
+"thumb": "assets/products/az-spa-vbx300/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\586_AZ Spa CNC Vertical Boring-Milling Machine VBX300\\AZ Spa CNC Vertical Boring-Milling Machine VBX300_02.jpg",
+"dst": "assets/products/az-spa-vbx300/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\587_AZ Spa CNC Vertical Boring-Milling Machine VBX500\\AZ Spa CNC Vertical Boring-Milling Machine VBX500_01.jpg",
+"dst": "assets/products/az-spa-vbx500/01.webp",
+"thumb": "assets/products/az-spa-vbx500/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\595_AZ Spa Conrod Boring Machine BL600\\AZ Spa Conrod Boring Machine BL600_01.jpg",
+"dst": "assets/products/az-spa-bl600/01.webp",
+"thumb": "assets/products/az-spa-bl600/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\594_AZ Spa Conrod Boring-Grinding Machine BR1000\\AZ Spa Conrod Boring-Grinding Machine BR1000_01.jpg",
+"dst": "assets/products/az-spa-br1000/01.webp",
+"thumb": "assets/products/az-spa-br1000/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\593_AZ Spa Conrod Boring-Grinding Machine BR650\\AZ Spa Conrod Boring-Grinding Machine BR650_01.jpg",
+"dst": "assets/products/az-spa-br650/01.webp",
+"thumb": "assets/products/az-spa-br650/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\592_AZ Spa Conventional Universal Grinding Machine RUA3600\\AZ Spa Conventional Universal Grinding Machine RUA3600_01.jpg",
+"dst": "assets/products/az-spa-rua3600/01.webp",
+"thumb": "assets/products/az-spa-rua3600/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\315_AZ Spa Crankshafts & Cylinders Grinding Machine CG260\\AZ Spa Crankshafts & Cylinders Grinding Machine CG260_01.jpg",
+"dst": "assets/products/az-spa-cg260/01.webp",
+"thumb": "assets/products/az-spa-cg260/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\315_AZ Spa Crankshafts & Cylinders Grinding Machine CG260\\AZ Spa Crankshafts & Cylinders Grinding Machine CG260_02.jpg",
+"dst": "assets/products/az-spa-cg260/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\315_AZ Spa Crankshafts & Cylinders Grinding Machine CG260\\AZ Spa Crankshafts & Cylinders Grinding Machine CG260_03.jpg",
+"dst": "assets/products/az-spa-cg260/03.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\315_AZ Spa Crankshafts & Cylinders Grinding Machine CG260\\Az Spa - CG260.pdf",
+"dst": "assets/datasheets/az-spa-cg260/az-spa-cg260.pdf"
+},
+{
+"src": "Engine Rebuilding\\34_AZ Spa Crankshafts & Cylinders Grinding Machine CG270\\AZ Spa Crankshafts & Cylinders Grinding Machine CG270_01.jpg",
+"dst": "assets/products/az-spa-cg270/01.webp",
+"thumb": "assets/products/az-spa-cg270/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\34_AZ Spa Crankshafts & Cylinders Grinding Machine CG270\\AZ Spa Crankshafts & Cylinders Grinding Machine CG270_02.jpg",
+"dst": "assets/products/az-spa-cg270/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\34_AZ Spa Crankshafts & Cylinders Grinding Machine CG270\\AZ Spa Crankshafts & Cylinders Grinding Machine CG270_03.jpg",
+"dst": "assets/products/az-spa-cg270/03.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\34_AZ Spa Crankshafts & Cylinders Grinding Machine CG270\\AZ Machines cg270_300_360.pdf",
+"dst": "assets/datasheets/az-spa-cg270/az-machines-cg270-300-360.pdf"
+},
+{
+"src": "Engine Rebuilding\\316_AZ Spa Crankshafts & Cylinders Grinding Machine CG300\\AZ Spa Crankshafts & Cylinders Grinding Machine CG300_01.jpg",
+"dst": "assets/products/az-spa-cg300/01.webp",
+"thumb": "assets/products/az-spa-cg300/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\316_AZ Spa Crankshafts & Cylinders Grinding Machine CG300\\AZ Spa Crankshafts & Cylinders Grinding Machine CG300_02.jpg",
+"dst": "assets/products/az-spa-cg300/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\316_AZ Spa Crankshafts & Cylinders Grinding Machine CG300\\AZ Spa Crankshafts & Cylinders Grinding Machine CG300_03.jpg",
+"dst": "assets/products/az-spa-cg300/03.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\316_AZ Spa Crankshafts & Cylinders Grinding Machine CG300\\Az Spa - CG300.pdf",
+"dst": "assets/datasheets/az-spa-cg300/az-spa-cg300.pdf"
+},
+{
+"src": "Engine Rebuilding\\317_AZ Spa Crankshafts & Cylinders Grinding Machine CG360\\AZ Spa Crankshafts & Cylinders Grinding Machine CG360_01.jpg",
+"dst": "assets/products/az-spa-cg360/01.webp",
+"thumb": "assets/products/az-spa-cg360/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\317_AZ Spa Crankshafts & Cylinders Grinding Machine CG360\\AZ Spa Crankshafts & Cylinders Grinding Machine CG360_02.jpg",
+"dst": "assets/products/az-spa-cg360/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\317_AZ Spa Crankshafts & Cylinders Grinding Machine CG360\\AZ Spa Crankshafts & Cylinders Grinding Machine CG360_03.jpg",
+"dst": "assets/products/az-spa-cg360/03.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\317_AZ Spa Crankshafts & Cylinders Grinding Machine CG360\\AZ Spa Crankshafts & Cylinders Grinding Machine CG360_04.jpg",
+"dst": "assets/products/az-spa-cg360/04.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\317_AZ Spa Crankshafts & Cylinders Grinding Machine CG360\\Az Spa - CG360.pdf",
+"dst": "assets/datasheets/az-spa-cg360/az-spa-cg360.pdf"
+},
+{
+"src": "Engine Rebuilding\\318_AZ Spa Crankshafts & Cylinders Grinding Machine CG575\\AZ Spa Crankshafts & Cylinders Grinding Machine CG575_01.jpg",
+"dst": "assets/products/az-spa-cg575/01.webp",
+"thumb": "assets/products/az-spa-cg575/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\318_AZ Spa Crankshafts & Cylinders Grinding Machine CG575\\AZ Spa Crankshafts & Cylinders Grinding Machine CG575_02.jpg",
+"dst": "assets/products/az-spa-cg575/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\318_AZ Spa Crankshafts & Cylinders Grinding Machine CG575\\AZ Spa Crankshafts & Cylinders Grinding Machine CG575_03.jpg",
+"dst": "assets/products/az-spa-cg575/03.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\318_AZ Spa Crankshafts & Cylinders Grinding Machine CG575\\AZ Spa Crankshafts & Cylinders Grinding Machine CG575_04.jpg",
+"dst": "assets/products/az-spa-cg575/04.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\318_AZ Spa Crankshafts & Cylinders Grinding Machine CG575\\AZ Spa Crankshafts & Cylinders Grinding Machine CG575_05.jpg",
+"dst": "assets/products/az-spa-cg575/05.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\318_AZ Spa Crankshafts & Cylinders Grinding Machine CG575\\AZ Spa Crankshafts & Cylinders Grinding Machine CG575_06.jpg",
+"dst": "assets/products/az-spa-cg575/06.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\318_AZ Spa Crankshafts & Cylinders Grinding Machine CG575\\Az Spa - CG575.pdf",
+"dst": "assets/datasheets/az-spa-cg575/az-spa-cg575.pdf"
+},
+{
+"src": "Engine Rebuilding\\319_AZ Spa Crankshafts & Cylinders Grinding Machine CG600\\AZ Spa Crankshafts & Cylinders Grinding Machine CG600_01.jpg",
+"dst": "assets/products/az-spa-cg600/01.webp",
+"thumb": "assets/products/az-spa-cg600/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\319_AZ Spa Crankshafts & Cylinders Grinding Machine CG600\\AZ Spa Crankshafts & Cylinders Grinding Machine CG600_02.jpg",
+"dst": "assets/products/az-spa-cg600/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\319_AZ Spa Crankshafts & Cylinders Grinding Machine CG600\\AZ Spa Crankshafts & Cylinders Grinding Machine CG600_03.jpg",
+"dst": "assets/products/az-spa-cg600/03.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\319_AZ Spa Crankshafts & Cylinders Grinding Machine CG600\\AZ Spa Crankshafts & Cylinders Grinding Machine CG600_04.jpg",
+"dst": "assets/products/az-spa-cg600/04.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\319_AZ Spa Crankshafts & Cylinders Grinding Machine CG600\\AZ Spa Crankshafts & Cylinders Grinding Machine CG600_05.jpg",
+"dst": "assets/products/az-spa-cg600/05.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\319_AZ Spa Crankshafts & Cylinders Grinding Machine CG600\\Az Spa - CG600.pdf",
+"dst": "assets/datasheets/az-spa-cg600/az-spa-cg600.pdf"
+},
+{
+"src": "Engine Rebuilding\\321_AZ Spa Crankshafts & Cylinders Grinding Machine CG650\\AZ Spa Crankshafts & Cylinders Grinding Machine CG650_01.jpg",
+"dst": "assets/products/az-spa-cg650/01.webp",
+"thumb": "assets/products/az-spa-cg650/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\321_AZ Spa Crankshafts & Cylinders Grinding Machine CG650\\AZ Spa Crankshafts & Cylinders Grinding Machine CG650_02.jpg",
+"dst": "assets/products/az-spa-cg650/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\321_AZ Spa Crankshafts & Cylinders Grinding Machine CG650\\AZ Spa Crankshafts & Cylinders Grinding Machine CG650_03.jpg",
+"dst": "assets/products/az-spa-cg650/03.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\321_AZ Spa Crankshafts & Cylinders Grinding Machine CG650\\AZ Spa Crankshafts & Cylinders Grinding Machine CG650_04.jpg",
+"dst": "assets/products/az-spa-cg650/04.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\321_AZ Spa Crankshafts & Cylinders Grinding Machine CG650\\Az Spa - CG650.pdf",
+"dst": "assets/datasheets/az-spa-cg650/az-spa-cg650.pdf"
+},
+{
+"src": "Engine Rebuilding\\563_AZ Spa Crankshafts Grinding Machine CGA270\\AZ Spa Crankshafts Grinding Machine CGA270_01.jpg",
+"dst": "assets/products/az-spa-cga270/01.webp",
+"thumb": "assets/products/az-spa-cga270/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\564_AZ Spa Crankshafts Grinding Machine CGA360\\AZ Spa Crankshafts Grinding Machine CGA360_01.jpg",
+"dst": "assets/products/az-spa-cga360/01.webp",
+"thumb": "assets/products/az-spa-cga360/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\561_AZ Spa Crankshafts Grinding Machine CGX270-1600\\AZ Spa Crankshafts Grinding Machine CGX270-1600_01.jpg",
+"dst": "assets/products/az-spa-cgx270-1600/01.webp",
+"thumb": "assets/products/az-spa-cgx270-1600/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\560_AZ Spa Crankshafts Grinding Machine CGX270-600\\AZ Spa Crankshafts Grinding Machine CGX270-600_01.jpg",
+"dst": "assets/products/az-spa-cgx270-600/01.webp",
+"thumb": "assets/products/az-spa-cgx270-600/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\562_AZ Spa Crankshafts Grinding Machine CGX360\\AZ Spa Crankshafts Grinding Machine CGX360_01.jpg",
+"dst": "assets/products/az-spa-cgx360/01.webp",
+"thumb": "assets/products/az-spa-cgx360/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\576_AZ Spa Grinding Machine RTX1000\\AZ Spa Grinding Machine RTX1000_01.jpg",
+"dst": "assets/products/az-spa-rtx1000/01.webp",
+"thumb": "assets/products/az-spa-rtx1000/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\575_AZ Spa Grinding Machine RTX700\\AZ Spa Grinding Machine RTX700_01.jpg",
+"dst": "assets/products/az-spa-rtx700/01.webp",
+"thumb": "assets/products/az-spa-rtx700/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\568_AZ Spa Grinding-Milling Machine SM10\\AZ Spa Grinding-Milling Machine SM10_01.jpg",
+"dst": "assets/products/az-spa-sm10/01.webp",
+"thumb": "assets/products/az-spa-sm10/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\569_AZ Spa Grinding-Milling Machine SM13\\AZ Spa Grinding-Milling Machine SM13_01.jpg",
+"dst": "assets/products/az-spa-sm13/01.webp",
+"thumb": "assets/products/az-spa-sm13/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\565_AZ Spa Grinding-Milling Machine SP1300\\AZ Spa Grinding-Milling Machine SP1300_01.jpg",
+"dst": "assets/products/az-spa-sp1300/01.webp",
+"thumb": "assets/products/az-spa-sp1300/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\574_AZ Spa Grinding-Milling Machine SP1300Y\\AZ Spa Grinding-Milling Machine SP1300Y_01.jpg",
+"dst": "assets/products/az-spa-sp1300y/01.webp",
+"thumb": "assets/products/az-spa-sp1300y/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\566_AZ Spa Grinding-Milling Machine SP1600\\AZ Spa Grinding-Milling Machine SP1600_01.jpg",
+"dst": "assets/products/az-spa-sp1600/01.webp",
+"thumb": "assets/products/az-spa-sp1600/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\572_AZ Spa Grinding-Milling Machine SP1600Y\\AZ Spa Grinding-Milling Machine SP1600Y_01.jpg",
+"dst": "assets/products/az-spa-sp1600y/01.webp",
+"thumb": "assets/products/az-spa-sp1600y/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\567_AZ Spa Grinding-Milling Machine SP2000\\AZ Spa Grinding-Milling Machine SP2000_01.jpg",
+"dst": "assets/products/az-spa-sp2000/01.webp",
+"thumb": "assets/products/az-spa-sp2000/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\573_AZ Spa Grinding-Milling Machine SP2000Y\\AZ Spa Grinding-Milling Machine SP2000Y_01.jpg",
+"dst": "assets/products/az-spa-sp2000y/01.webp",
+"thumb": "assets/products/az-spa-sp2000y/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\570_AZ Spa Grinding-Milling Machine SPX1600\\AZ Spa Grinding-Milling Machine SPX1600_01.jpg",
+"dst": "assets/products/az-spa-spx1600/01.webp",
+"thumb": "assets/products/az-spa-spx1600/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\571_AZ Spa Grinding-Milling Machine SPX2000\\AZ Spa Grinding-Milling Machine SPX2000_01.jpg",
+"dst": "assets/products/az-spa-spx2000/01.webp",
+"thumb": "assets/products/az-spa-spx2000/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\589_AZ Spa Honing Machine CH150\\AZ Spa Honing Machine CH150_01.jpg",
+"dst": "assets/products/az-spa-ch150/01.webp",
+"thumb": "assets/products/az-spa-ch150/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\590_AZ Spa Honing Machine CH200\\AZ Spa Honing Machine CH200_01.jpg",
+"dst": "assets/products/az-spa-ch200/01.webp",
+"thumb": "assets/products/az-spa-ch200/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\591_AZ Spa Honing Machine CH300\\AZ Spa Honing Machine CH300_01.jpg",
+"dst": "assets/products/az-spa-ch300/01.webp",
+"thumb": "assets/products/az-spa-ch300/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\577_AZ Spa Milling Machine SMX\\AZ Spa Milling Machine SMX_01.jpg",
+"dst": "assets/products/az-spa-smx/01.webp",
+"thumb": "assets/products/az-spa-smx/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\597_AZ Spa Valve Grinding Machine VG28\\AZ Spa Valve Grinding Machine VG28_01.jpg",
+"dst": "assets/products/az-spa-vg28/01.webp",
+"thumb": "assets/products/az-spa-vg28/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\596_AZ Spa Valve Grinding Machine VGX\\AZ Spa Valve Grinding Machine VGX_01.jpg",
+"dst": "assets/products/az-spa-vgx/01.webp",
+"thumb": "assets/products/az-spa-vgx/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\581_AZ Spa Vertical Boring-Milling Machine VB150\\AZ Spa Vertical Boring-Milling Machine VB150_01.jpg",
+"dst": "assets/products/az-spa-vb150/01.webp",
+"thumb": "assets/products/az-spa-vb150/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\582_AZ Spa Vertical Boring-Milling Machine VB182\\AZ Spa Vertical Boring-Milling Machine VB182_01.jpg",
+"dst": "assets/products/az-spa-vb182/01.webp",
+"thumb": "assets/products/az-spa-vb182/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\583_AZ Spa Vertical Boring-Milling Machine VB260\\AZ Spa Vertical Boring-Milling Machine VB260_01.jpg",
+"dst": "assets/products/az-spa-vb260/01.webp",
+"thumb": "assets/products/az-spa-vb260/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\584_AZ Spa Vertical Boring-Milling Machine VB400\\AZ Spa Vertical Boring-Milling Machine VB400_01.jpg",
+"dst": "assets/products/az-spa-vb400/01.webp",
+"thumb": "assets/products/az-spa-vb400/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\585_AZ Spa Vertical Boring-Milling Machine VB500\\AZ Spa Vertical Boring-Milling Machine VB500_01.jpg",
+"dst": "assets/products/az-spa-vb500/01.webp",
+"thumb": "assets/products/az-spa-vb500/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\508_Rottler CNC Automatic Vertical Cylinder Honing Machine H85A\\Rottler CNC Automatic Vertical Cylinder Honing Machine H85A_01.jpg",
+"dst": "assets/products/rottler-h85a/01.webp",
+"thumb": "assets/products/rottler-h85a/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\508_Rottler CNC Automatic Vertical Cylinder Honing Machine H85A\\Rottler - H85A.pdf",
+"dst": "assets/datasheets/rottler-h85a/rottler-h85a.pdf"
+},
+{
+"src": "Engine Rebuilding\\509_Rottler CNC Touch Screen Cylinder Honing Machine H85AX\\Rottler CNC Touch Screen Cylinder Honing Machine H85AX_01.jpg",
+"dst": "assets/products/rottler-h85ax/01.webp",
+"thumb": "assets/products/rottler-h85ax/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\509_Rottler CNC Touch Screen Cylinder Honing Machine H85AX\\Rottler - H85AX.pdf",
+"dst": "assets/datasheets/rottler-h85ax/rottler-h85ax.pdf"
+},
+{
+"src": "Engine Rebuilding\\510_Rottler CNC Vertical Cylinder Honing Machine H85AXY\\Rottler CNC Vertical Cylinder Honing Machine H85AXY_01.jpg",
+"dst": "assets/products/rottler-h85axy/01.webp",
+"thumb": "assets/products/rottler-h85axy/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\505_Rottler Industrial Multi Purpose CNC Machine F9A\\Rottler Industrial Multi Purpose CNC Machine F9A_01.jpg",
+"dst": "assets/products/rottler-f9a/01.webp",
+"thumb": "assets/products/rottler-f9a/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\505_Rottler Industrial Multi Purpose CNC Machine F9A\\Rottler - F9A.pdf",
+"dst": "assets/datasheets/rottler-f9a/rottler-f9a.pdf"
+},
+{
+"src": "Engine Rebuilding\\511_Rottler Large Capacity Cylinder Honing Machine H87AXY\\Rottler Large Capacity Cylinder Honing Machine H87AXY_01.jpg",
+"dst": "assets/products/rottler-h87axy/01.webp",
+"thumb": "assets/products/rottler-h87axy/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\497_Rottler Multi Purpose CNC Machine EM103H\\Rottler Multi Purpose CNC Machine EM103H_01.jpg",
+"dst": "assets/products/rottler-em103h/01.webp",
+"thumb": "assets/products/rottler-em103h/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\497_Rottler Multi Purpose CNC Machine EM103H\\Rottler - EM103H.pdf",
+"dst": "assets/datasheets/rottler-em103h/rottler-em103h.pdf"
+},
+{
+"src": "Engine Rebuilding\\498_Rottler Multi Purpose CNC Machine EM104H\\Rottler Multi Purpose CNC Machine EM104H_01.jpg",
+"dst": "assets/products/rottler-em104h/01.webp",
+"thumb": "assets/products/rottler-em104h/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\498_Rottler Multi Purpose CNC Machine EM104H\\Rottler - EM104H.pdf",
+"dst": "assets/datasheets/rottler-em104h/rottler-em104h.pdf"
+},
+{
+"src": "Engine Rebuilding\\499_Rottler Multi Purpose CNC Machine EM105H\\Rottler Multi Purpose CNC Machine EM105H_01.jpg",
+"dst": "assets/products/rottler-em105h/01.webp",
+"thumb": "assets/products/rottler-em105h/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\499_Rottler Multi Purpose CNC Machine EM105H\\Rottler Multi Purpose CNC Machine EM105H_02.jpg",
+"dst": "assets/products/rottler-em105h/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\499_Rottler Multi Purpose CNC Machine EM105H\\Rottler - EM105H.pdf",
+"dst": "assets/datasheets/rottler-em105h/rottler-em105h.pdf"
+},
+{
+"src": "Engine Rebuilding\\495_Rottler Multi Purpose CNC Machine EM107H\\Rottler Multi Purpose CNC Machine EM107H_01.jpg",
+"dst": "assets/products/rottler-em107h/01.webp",
+"thumb": "assets/products/rottler-em107h/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\495_Rottler Multi Purpose CNC Machine EM107H\\Rottler - EM107H.pdf",
+"dst": "assets/datasheets/rottler-em107h/rottler-em107h.pdf"
+},
+{
+"src": "Engine Rebuilding\\494_Rottler Multi Purpose CNC Machine EM109H\\Rottler Multi Purpose CNC Machine EM109H_01.jpg",
+"dst": "assets/products/rottler-em109h/01.webp",
+"thumb": "assets/products/rottler-em109h/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\494_Rottler Multi Purpose CNC Machine EM109H\\Rottler - EM109H.pdf",
+"dst": "assets/datasheets/rottler-em109h/rottler-em109h.pdf"
+},
+{
+"src": "Engine Rebuilding\\503_Rottler Multi Purpose CNC Machine EM69ATC\\Rottler Multi Purpose CNC Machine EM69ATC_01.jpg",
+"dst": "assets/products/rottler-em69atc/01.webp",
+"thumb": "assets/products/rottler-em69atc/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\503_Rottler Multi Purpose CNC Machine EM69ATC\\Rottler - EM69ATC.pdf",
+"dst": "assets/datasheets/rottler-em69atc/rottler-em69atc.pdf"
+},
+{
+"src": "Engine Rebuilding\\502_Rottler Multi Purpose CNC Machine EM69HP\\Rottler Multi Purpose CNC Machine EM69HP_01.jpg",
+"dst": "assets/products/rottler-em69hp/01.webp",
+"thumb": "assets/products/rottler-em69hp/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\502_Rottler Multi Purpose CNC Machine EM69HP\\Rottler Multi Purpose CNC Machine EM69HP_02.jpg",
+"dst": "assets/products/rottler-em69hp/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\500_Rottler Multi Purpose CNC Machine EM79\\Rottler Multi Purpose CNC Machine EM79_01.jpg",
+"dst": "assets/products/rottler-em79/01.webp",
+"thumb": "assets/products/rottler-em79/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\500_Rottler Multi Purpose CNC Machine EM79\\Rottler EM79.pdf",
+"dst": "assets/datasheets/rottler-em79/rottler-em79.pdf"
+},
+{
+"src": "Engine Rebuilding\\501_Rottler Multi Purpose CNC Machine EM79ATC\\Rottler Multi Purpose CNC Machine EM79ATC_01.jpg",
+"dst": "assets/products/rottler-em79atc/01.webp",
+"thumb": "assets/products/rottler-em79atc/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\506_Rottler Multi Purpose CNC Machine F10A\\Rottler Multi Purpose CNC Machine F10A_01.jpg",
+"dst": "assets/products/rottler-f10a/01.webp",
+"thumb": "assets/products/rottler-f10a/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\506_Rottler Multi Purpose CNC Machine F10A\\Rottler Multi Purpose CNC Machine F10A_02.jpg",
+"dst": "assets/products/rottler-f10a/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\506_Rottler Multi Purpose CNC Machine F10A\\Rottler Multi Purpose CNC Machine F10A_03.jpg",
+"dst": "assets/products/rottler-f10a/03.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\506_Rottler Multi Purpose CNC Machine F10A\\Rottler - F10A.pdf",
+"dst": "assets/datasheets/rottler-f10a/rottler-f10a.pdf"
+},
+{
+"src": "Engine Rebuilding\\504_Rottler Multi Purpose CNC Machine F10X\\Rottler Multi Purpose CNC Machine F10X_01.jpg",
+"dst": "assets/products/rottler-f10x/01.webp",
+"thumb": "assets/products/rottler-f10x/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\507_Rottler Multi Purpose CNC Machine F69A\\Rottler Multi Purpose CNC Machine F69A_01.jpg",
+"dst": "assets/products/rottler-f69a/01.webp",
+"thumb": "assets/products/rottler-f69a/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\507_Rottler Multi Purpose CNC Machine F69A\\Rottler Multi Purpose CNC Machine F69A_02.jpg",
+"dst": "assets/products/rottler-f69a/02.webp",
+"thumb": ""
+},
+{
+"src": "Engine Rebuilding\\438_Ultratecno Industrial Washing Machine ACM 1000E\\Ultratecno Industrial Washing Machine ACM 1000E_01.jpg",
+"dst": "assets/products/ultratecno-acm-1000e/01.webp",
+"thumb": "assets/products/ultratecno-acm-1000e/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\438_Ultratecno Industrial Washing Machine ACM 1000E\\Ultra Techno - ACM1000E.pdf",
+"dst": "assets/datasheets/ultratecno-acm-1000e/ultra-techno-acm1000e.pdf"
+},
+{
+"src": "Engine Rebuilding\\439_Ultratecno Industrial Washing Machine ACM 3000E\\Ultratecno Industrial Washing Machine ACM 3000E_01.jpg",
+"dst": "assets/products/ultratecno-acm-3000e/01.webp",
+"thumb": "assets/products/ultratecno-acm-3000e/thumb.webp"
+},
+{
+"src": "Engine Rebuilding\\439_Ultratecno Industrial Washing Machine ACM 3000E\\Ultra Techno - ACM3000E.pdf",
+"dst": "assets/datasheets/ultratecno-acm-3000e/ultra-techno-acm3000e.pdf"
+},
+{
+"src": "Engine Rebuilding Equipment\\27_KWIK-WAY SVS II DELUXE VALVE REFACER\\KWIK-WAY SVS II DELUXE VALVE REFACER_01.jpg",
+"dst": "assets/products/kwik-way-svs-ii/01.webp",
+"thumb": "assets/products/kwik-way-svs-ii/thumb.webp"
+},
+{
+"src": "Engine Rebuilding Equipment\\27_KWIK-WAY SVS II DELUXE VALVE REFACER\\lit_svs-valverefacer.pdf",
+"dst": "assets/datasheets/kwik-way-svs-ii/lit-svs-valverefacer.pdf"
+},
+{
+"src": "Machine Tools\\411_Uromac Bandsawing Machine MJ344B\\Uromac Bandsawing Machine MJ344B_01.jpg",
+"dst": "assets/products/uromac-mj344b/01.webp",
+"thumb": "assets/products/uromac-mj344b/thumb.webp"
+},
+{
+"src": "Machine Tools\\411_Uromac Bandsawing Machine MJ344B\\Uromac Bandsawing Machine MJ344B_02.jpg",
+"dst": "assets/products/uromac-mj344b/02.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\411_Uromac Bandsawing Machine MJ344B\\Uromac Bandsawing Machine MJ344B_03.jpg",
+"dst": "assets/products/uromac-mj344b/03.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\411_Uromac Bandsawing Machine MJ344B\\Uromac Bandsawing Machine MJ344B_04.jpg",
+"dst": "assets/products/uromac-mj344b/04.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\411_Uromac Bandsawing Machine MJ344B\\Uromac - MJ344B.pdf",
+"dst": "assets/datasheets/uromac-mj344b/uromac-mj344b.pdf"
+},
+{
+"src": "Machine Tools\\665_Uromac Bandsawing Machine S210G\\Uromac Bandsawing Machine S210G_01.jpg",
+"dst": "assets/products/uromac-s210g/01.webp",
+"thumb": "assets/products/uromac-s210g/thumb.webp"
+},
+{
+"src": "Machine Tools\\666_Uromac Bandsawing Machine S275G\\Uromac Bandsawing Machine S275G_01.jpg",
+"dst": "assets/products/uromac-s275g/01.webp",
+"thumb": "assets/products/uromac-s275g/thumb.webp"
+},
+{
+"src": "Machine Tools\\667_Uromac Bandsawing Machine S290G\\Uromac Bandsawing Machine S290G_01.jpg",
+"dst": "assets/products/uromac-s290g/01.webp",
+"thumb": "assets/products/uromac-s290g/thumb.webp"
+},
+{
+"src": "Machine Tools\\668_Uromac Bandsawing Machine S350G-S350GA\\Uromac Bandsawing Machine S350G-S350GA_01.jpg",
+"dst": "assets/products/uromac-s350g-s350ga/01.webp",
+"thumb": "assets/products/uromac-s350g-s350ga/thumb.webp"
+},
+{
+"src": "Machine Tools\\663_Uromac Bandsawing Machine UABS300-UABS400-UABS500\\Uromac Bandsawing Machine UABS300-UABS400-UABS500_01.jpg",
+"dst": "assets/products/uromac-uabs300-uabs400-uabs500/01.webp",
+"thumb": "assets/products/uromac-uabs300-uabs400-uabs500/thumb.webp"
+},
+{
+"src": "Machine Tools\\662_Uromac Bandsawing Machine UDBS300-UDBS400-UDBS500\\Uromac Bandsawing Machine UDBS300-UDBS400-UDBS500_01.jpg",
+"dst": "assets/products/uromac-udbs300-udbs400-udbs500/01.webp",
+"thumb": "assets/products/uromac-udbs300-udbs400-udbs500/thumb.webp"
+},
+{
+"src": "Machine Tools\\664_Uromac Bandsawing Machine UDBS300NC-UDBS400NC-UDBS500NC\\Uromac Bandsawing Machine UDBS300NC-UDBS400NC-UDBS500NC_01.jpg",
+"dst": "assets/products/uromac-udbs300nc-udbs400nc-udbs500nc/01.webp",
+"thumb": "assets/products/uromac-udbs300nc-udbs400nc-udbs500nc/thumb.webp"
+},
+{
+"src": "Machine Tools\\420_Uromac Bench Grinder MD150-200FG\\Uromac Bench Grinder MD150-200FG_01.jpg",
+"dst": "assets/products/uromac-md150-200fg/01.webp",
+"thumb": "assets/products/uromac-md150-200fg/thumb.webp"
+},
+{
+"src": "Machine Tools\\417_Uromac Bench Grinder MD3212F\\Uromac Bench Grinder MD3212F_01.jpg",
+"dst": "assets/products/uromac-md3212f/01.webp",
+"thumb": "assets/products/uromac-md3212f/thumb.webp"
+},
+{
+"src": "Machine Tools\\418_Uromac Bench Grinder MD3215F\\Uromac Bench Grinder MD3215F_01.jpg",
+"dst": "assets/products/uromac-md3215f/01.webp",
+"thumb": "assets/products/uromac-md3215f/thumb.webp"
+},
+{
+"src": "Machine Tools\\419_Uromac Bench Grinder MD3220F\\Uromac Bench Grinder MD3220F_01.jpg",
+"dst": "assets/products/uromac-md3220f/01.webp",
+"thumb": "assets/products/uromac-md3220f/thumb.webp"
+},
+{
+"src": "Machine Tools\\419_Uromac Bench Grinder MD3220F\\Uromac Bench Grinder MD3220F_02.jpg",
+"dst": "assets/products/uromac-md3220f/02.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\633_Uromac CNC Milling Machine F4 TC CNC\\Uromac CNC Milling Machine F4 TC CNC_01.jpg",
+"dst": "assets/products/uromac-f4-tc-cnc/01.webp",
+"thumb": "assets/products/uromac-f4-tc-cnc/thumb.webp"
+},
+{
+"src": "Machine Tools\\634_Uromac CNC Milling Machine F80 TC CNC\\Uromac CNC Milling Machine F80 TC CNC_01.jpg",
+"dst": "assets/products/uromac-f80-tc-cnc/01.webp",
+"thumb": "assets/products/uromac-f80-tc-cnc/thumb.webp"
+},
+{
+"src": "Machine Tools\\627_Uromac CNC Milling Machine M2 CNC\\Uromac CNC Milling Machine M2 CNC_01.jpg",
+"dst": "assets/products/uromac-m2-cnc/01.webp",
+"thumb": "assets/products/uromac-m2-cnc/thumb.webp"
+},
+{
+"src": "Machine Tools\\628_Uromac CNC Milling Machine M2L CNC\\Uromac CNC Milling Machine M2L CNC_01.jpg",
+"dst": "assets/products/uromac-m2l-cnc/01.webp",
+"thumb": "assets/products/uromac-m2l-cnc/thumb.webp"
+},
+{
+"src": "Machine Tools\\631_Uromac CNC Milling Machine M3 CNC\\Uromac CNC Milling Machine M3 CNC_01.jpg",
+"dst": "assets/products/uromac-m3-cnc/01.webp",
+"thumb": "assets/products/uromac-m3-cnc/thumb.webp"
+},
+{
+"src": "Machine Tools\\629_Uromac CNC Milling Machine M3 HS CNC\\Uromac CNC Milling Machine M3 HS CNC_01.jpg",
+"dst": "assets/products/uromac-m3-hs-cnc/01.webp",
+"thumb": "assets/products/uromac-m3-hs-cnc/thumb.webp"
+},
+{
+"src": "Machine Tools\\632_Uromac CNC Milling Machine M4 CNC\\Uromac CNC Milling Machine M4 CNC_01.jpg",
+"dst": "assets/products/uromac-m4-cnc/01.webp",
+"thumb": "assets/products/uromac-m4-cnc/thumb.webp"
+},
+{
+"src": "Machine Tools\\630_Uromac CNC Milling Machine M4 HS CNC\\Uromac CNC Milling Machine M4 HS CNC_01.jpg",
+"dst": "assets/products/uromac-m4-hs-cnc/01.webp",
+"thumb": "assets/products/uromac-m4-hs-cnc/thumb.webp"
+},
+{
+"src": "Machine Tools\\422_Uromac Drilling & Milling Machine DM40\\Uromac Drilling & Milling Machine DM40_01.jpg",
+"dst": "assets/products/uromac-dm40/01.webp",
+"thumb": "assets/products/uromac-dm40/thumb.webp"
+},
+{
+"src": "Machine Tools\\422_Uromac Drilling & Milling Machine DM40\\Uromac - DM40.pdf",
+"dst": "assets/datasheets/uromac-dm40/uromac-dm40.pdf"
+},
+{
+"src": "Machine Tools\\423_Uromac Drilling & Milling Machine DM45\\Uromac Drilling & Milling Machine DM45_01.jpg",
+"dst": "assets/products/uromac-dm45/01.webp",
+"thumb": "assets/products/uromac-dm45/thumb.webp"
+},
+{
+"src": "Machine Tools\\423_Uromac Drilling & Milling Machine DM45\\Uromac - DM45.pdf",
+"dst": "assets/datasheets/uromac-dm45/uromac-dm45.pdf"
+},
+{
+"src": "Machine Tools\\642_Uromac Drilling & Milling Machine UZX30\\Uromac Drilling & Milling Machine UZX30_01.jpg",
+"dst": "assets/products/uromac-uzx30/01.webp",
+"thumb": "assets/products/uromac-uzx30/thumb.webp"
+},
+{
+"src": "Machine Tools\\643_Uromac Drilling & Milling Machine UZX40\\Uromac Drilling & Milling Machine UZX40_01.jpg",
+"dst": "assets/products/uromac-uzx40/01.webp",
+"thumb": "assets/products/uromac-uzx40/thumb.webp"
+},
+{
+"src": "Machine Tools\\644_Uromac Drilling & Milling Machine UZX40H\\Uromac Drilling & Milling Machine UZX40H_01.jpg",
+"dst": "assets/products/uromac-uzx40h/01.webp",
+"thumb": "assets/products/uromac-uzx40h/thumb.webp"
+},
+{
+"src": "Machine Tools\\645_Uromac Drilling & Milling Machine UZX45-UZX45L\\Uromac Drilling & Milling Machine UZX45-UZX45L_01.jpg",
+"dst": "assets/products/uromac-uzx45-uzx45l/01.webp",
+"thumb": "assets/products/uromac-uzx45-uzx45l/thumb.webp"
+},
+{
+"src": "Machine Tools\\646_Uromac Drilling & Milling Machine UZX5015-UZX5025\\Uromac Drilling & Milling Machine UZX5015-UZX5025_01.jpg",
+"dst": "assets/products/uromac-uzx5015-uzx5025/01.webp",
+"thumb": "assets/products/uromac-uzx5015-uzx5025/thumb.webp"
+},
+{
+"src": "Machine Tools\\647_Uromac Drilling & Milling Machine UZX6350Z\\Uromac Drilling & Milling Machine UZX6350Z_01.jpg",
+"dst": "assets/products/uromac-uzx6350z/01.webp",
+"thumb": "assets/products/uromac-uzx6350z/thumb.webp"
+},
+{
+"src": "Machine Tools\\648_Uromac Drilling & Milling Machine UZX7045\\Uromac Drilling & Milling Machine UZX7045_01.jpg",
+"dst": "assets/products/uromac-uzx7045/01.webp",
+"thumb": "assets/products/uromac-uzx7045/thumb.webp"
+},
+{
+"src": "Machine Tools\\624_Uromac Drilling Machine 30H-36HF-45-45E\\Uromac Drilling Machine 30H-36HF-45-45E_01.jpg",
+"dst": "assets/products/uromac-30h-36hf-45-45e/01.webp",
+"thumb": "assets/products/uromac-30h-36hf-45-45e/thumb.webp"
+},
+{
+"src": "Machine Tools\\625_Uromac Drilling Machine 55F-DMF55\\Uromac Drilling Machine 55F-DMF55_01.jpg",
+"dst": "assets/products/uromac-55f-dmf55/01.webp",
+"thumb": "assets/products/uromac-55f-dmf55/thumb.webp"
+},
+{
+"src": "Machine Tools\\619_Uromac Drilling Machine B24H-B28H-B34H\\Uromac Drilling Machine B24H-B28H-B34H_01.jpg",
+"dst": "assets/products/uromac-b24h-b28h-b34h/01.webp",
+"thumb": "assets/products/uromac-b24h-b28h-b34h/thumb.webp"
+},
+{
+"src": "Machine Tools\\621_Uromac Drilling Machine B30BS-B30VGM\\Uromac Drilling Machine B30BS-B30VGM_01.jpg",
+"dst": "assets/products/uromac-b30bs-b30vgm/01.webp",
+"thumb": "assets/products/uromac-b30bs-b30vgm/thumb.webp"
+},
+{
+"src": "Machine Tools\\622_Uromac Drilling Machine B40E-B40PTE\\Uromac Drilling Machine B40E-B40PTE_01.jpg",
+"dst": "assets/products/uromac-b40e-b40pte/01.webp",
+"thumb": "assets/products/uromac-b40e-b40pte/thumb.webp"
+},
+{
+"src": "Machine Tools\\623_Uromac Drilling Machine B50GSM\\Uromac Drilling Machine B50GSM_01.jpg",
+"dst": "assets/products/uromac-b50gsm/01.webp",
+"thumb": "assets/products/uromac-b50gsm/thumb.webp"
+},
+{
+"src": "Machine Tools\\620_Uromac Drilling Machine DH26GT-DH28GS-DH32GS\\Uromac Drilling Machine DH26GT-DH28GS-DH32GS_01.jpg",
+"dst": "assets/products/uromac-dh26gt-dh28gs-dh32gs/01.webp",
+"thumb": "assets/products/uromac-dh26gt-dh28gs-dh32gs/thumb.webp"
+},
+{
+"src": "Machine Tools\\653_Uromac Drilling Machine UZ5040\\Uromac Drilling Machine UZ5040_01.jpg",
+"dst": "assets/products/uromac-uz5040/01.webp",
+"thumb": "assets/products/uromac-uz5040/thumb.webp"
+},
+{
+"src": "Machine Tools\\654_Uromac Drilling Machine UZ5050\\Uromac Drilling Machine UZ5050_01.jpg",
+"dst": "assets/products/uromac-uz5050/01.webp",
+"thumb": "assets/products/uromac-uz5050/thumb.webp"
+},
+{
+"src": "Machine Tools\\651_Uromac Drilling Machine UZS30H\\Uromac Drilling Machine UZS30H_01.jpg",
+"dst": "assets/products/uromac-uzs30h/01.webp",
+"thumb": "assets/products/uromac-uzs30h/thumb.webp"
+},
+{
+"src": "Machine Tools\\652_Uromac Drilling Machine UZS40H\\Uromac Drilling Machine UZS40H_01.jpg",
+"dst": "assets/products/uromac-uzs40h/01.webp",
+"thumb": "assets/products/uromac-uzs40h/thumb.webp"
+},
+{
+"src": "Machine Tools\\618_Uromac Hydraulic Swing Beam Shear QC12Y\\Uromac Hydraulic Swing Beam Shear QC12Y_01.jpg",
+"dst": "assets/products/uromac-uvmc850-uvmc1000-uvmc1100-uvmc1300-uvmc1600-uvmc2100/01.webp",
+"thumb": "assets/products/uromac-uvmc850-uvmc1000-uvmc1100-uvmc1300-uvmc1600-uvmc2100/thumb.webp"
+},
+{
+"src": "Machine Tools\\655_Uromac Lathe Machine UC06230A-UC06230B\\Uromac Lathe Machine UC06230A-UC06230B_01.jpg",
+"dst": "assets/products/uromac-uc06230a-uc06230b/01.webp",
+"thumb": "assets/products/uromac-uc06230a-uc06230b/thumb.webp"
+},
+{
+"src": "Machine Tools\\657_Uromac Lathe Machine UC0632A-UC0636A-UC0636V\\Uromac Lathe Machine UC0632A-UC0636A-UC0636V_01.jpg",
+"dst": "assets/products/uromac-uc0632a-uc0636a-uc0636v/01.webp",
+"thumb": "assets/products/uromac-uc0632a-uc0636a-uc0636v/thumb.webp"
+},
+{
+"src": "Machine Tools\\656_Uromac Lathe Machine UC0632D-UC0636D\\Uromac Lathe Machine UC0632D-UC0636D_01.jpg",
+"dst": "assets/products/uromac-uc0632d-uc0636d/01.webp",
+"thumb": "assets/products/uromac-uc0632d-uc0636d/thumb.webp"
+},
+{
+"src": "Machine Tools\\424_Uromac Lathe Machine URO360\\Uromac Lathe Machine URO360_01.jpg",
+"dst": "assets/products/uromac-uro360/01.webp",
+"thumb": "assets/products/uromac-uro360/thumb.webp"
+},
+{
+"src": "Machine Tools\\425_Uromac Lathe Machine URO460\\Uromac Lathe Machine URO460_01.jpg",
+"dst": "assets/products/uromac-uro460/01.webp",
+"thumb": "assets/products/uromac-uro460/thumb.webp"
+},
+{
+"src": "Machine Tools\\426_Uromac Lathe Machine URO660\\Uromac Lathe Machine URO660_01.jpg",
+"dst": "assets/products/uromac-uro660/01.webp",
+"thumb": "assets/products/uromac-uro660/thumb.webp"
+},
+{
+"src": "Machine Tools\\427_Uromac Lathe Machine URO800\\Uromac Lathe Machine URO800_01.jpg",
+"dst": "assets/products/uromac-uro800/01.webp",
+"thumb": "assets/products/uromac-uro800/thumb.webp"
+},
+{
+"src": "Machine Tools\\416_Uromac Pipe Threading Machine SQ100F\\Uromac Pipe Threading Machine SQ100F_01.jpg",
+"dst": "assets/products/uromac-sq100f/01.webp",
+"thumb": "assets/products/uromac-sq100f/thumb.webp"
+},
+{
+"src": "Machine Tools\\416_Uromac Pipe Threading Machine SQ100F\\Uromac Pipe Threading Machine SQ100F_02.jpg",
+"dst": "assets/products/uromac-sq100f/02.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\416_Uromac Pipe Threading Machine SQ100F\\Uromac Pipe Threading Machine SQ100F_03.jpg",
+"dst": "assets/products/uromac-sq100f/03.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\416_Uromac Pipe Threading Machine SQ100F\\Uromac - SQ100F.pdf",
+"dst": "assets/datasheets/uromac-sq100f/uromac-sq100f.pdf"
+},
+{
+"src": "Machine Tools\\412_Uromac Power Operated Hydraulic Press MDY 30-25\\Uromac Power Operated Hydraulic Press MDY 30-25_01.jpg",
+"dst": "assets/products/uromac-mdy-30-25/01.webp",
+"thumb": "assets/products/uromac-mdy-30-25/thumb.webp"
+},
+{
+"src": "Machine Tools\\412_Uromac Power Operated Hydraulic Press MDY 30-25\\Uromac Power Operated Hydraulic Press MDY 30-25_02.jpg",
+"dst": "assets/products/uromac-mdy-30-25/02.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\412_Uromac Power Operated Hydraulic Press MDY 30-25\\Uromac Power Operated Hydraulic Press MDY 30-25_03.jpg",
+"dst": "assets/products/uromac-mdy-30-25/03.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\413_Uromac Power Operated Hydraulic Press MDY 50-25\\Uromac Power Operated Hydraulic Press MDY 50-25_01.jpg",
+"dst": "assets/products/uromac-mdy-50-25/01.webp",
+"thumb": "assets/products/uromac-mdy-50-25/thumb.webp"
+},
+{
+"src": "Machine Tools\\413_Uromac Power Operated Hydraulic Press MDY 50-25\\Uromac Power Operated Hydraulic Press MDY 50-25_02.jpg",
+"dst": "assets/products/uromac-mdy-50-25/02.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\413_Uromac Power Operated Hydraulic Press MDY 50-25\\Uromac Power Operated Hydraulic Press MDY 50-25_03.jpg",
+"dst": "assets/products/uromac-mdy-50-25/03.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\414_Uromac Power Operated Hydraulic Press MDY 63-30\\Uromac Power Operated Hydraulic Press MDY 63-30_01.jpg",
+"dst": "assets/products/uromac-mdy-63-30/01.webp",
+"thumb": "assets/products/uromac-mdy-63-30/thumb.webp"
+},
+{
+"src": "Machine Tools\\414_Uromac Power Operated Hydraulic Press MDY 63-30\\Uromac Power Operated Hydraulic Press MDY 63-30_02.jpg",
+"dst": "assets/products/uromac-mdy-63-30/02.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\414_Uromac Power Operated Hydraulic Press MDY 63-30\\Uromac Power Operated Hydraulic Press MDY 63-30_03.jpg",
+"dst": "assets/products/uromac-mdy-63-30/03.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\415_Uromac Power Operated Hydraulic Press MDY 80-30\\Uromac Power Operated Hydraulic Press MDY 80-30_01.jpg",
+"dst": "assets/products/uromac-mdy-80-30/01.webp",
+"thumb": "assets/products/uromac-mdy-80-30/thumb.webp"
+},
+{
+"src": "Machine Tools\\415_Uromac Power Operated Hydraulic Press MDY 80-30\\Uromac Power Operated Hydraulic Press MDY 80-30_02.jpg",
+"dst": "assets/products/uromac-mdy-80-30/02.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\415_Uromac Power Operated Hydraulic Press MDY 80-30\\Uromac Power Operated Hydraulic Press MDY 80-30_03.jpg",
+"dst": "assets/products/uromac-mdy-80-30/03.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\658_Uromac Shaper Machine UB635A\\Uromac Shaper Machine UB635A_01.jpg",
+"dst": "assets/products/uromac-ub635a/01.webp",
+"thumb": "assets/products/uromac-ub635a/thumb.webp"
+},
+{
+"src": "Machine Tools\\661_Uromac Shaper Machine UBC60100-UBY60100\\Uromac Shaper Machine UBC60100-UBY60100_01.jpg",
+"dst": "assets/products/uromac-ubc60100-uby60100/01.webp",
+"thumb": "assets/products/uromac-ubc60100-uby60100/thumb.webp"
+},
+{
+"src": "Machine Tools\\659_Uromac Shaper Machine UBC6050-UBC6063-UBC6066\\Uromac Shaper Machine UBC6050-UBC6063-UBC6066_01.jpg",
+"dst": "assets/products/uromac-ubc6050-ubc6063-ubc6066/01.webp",
+"thumb": "assets/products/uromac-ubc6050-ubc6063-ubc6066/thumb.webp"
+},
+{
+"src": "Machine Tools\\660_Uromac Shaper Machine UBC6085\\Uromac Shaper Machine UBC6085_01.jpg",
+"dst": "assets/products/uromac-ubc6085/01.webp",
+"thumb": "assets/products/uromac-ubc6085/thumb.webp"
+},
+{
+"src": "Machine Tools\\641_Uromac Turret Milling Machine MT2BV\\Uromac Turret Milling Machine MT2BV_01.jpg",
+"dst": "assets/products/uromac-mt2bv/01.webp",
+"thumb": "assets/products/uromac-mt2bv/thumb.webp"
+},
+{
+"src": "Machine Tools\\640_Uromac Turret Milling Machine TMM100-TMM100V\\Uromac Turret Milling Machine TMM100-TMM100V_01.jpg",
+"dst": "assets/products/uromac-tmm100-tmm100v/01.webp",
+"thumb": "assets/products/uromac-tmm100-tmm100v/thumb.webp"
+},
+{
+"src": "Machine Tools\\430_Uromac Universal Lathe Machine CW62100E\\Uromac Universal Lathe Machine CW62100E_01.jpg",
+"dst": "assets/products/uromac-cw62100e/01.webp",
+"thumb": "assets/products/uromac-cw62100e/thumb.webp"
+},
+{
+"src": "Machine Tools\\431_Uromac Universal Lathe Machine CW62120E\\Uromac Universal Lathe Machine CW62120E_01.jpg",
+"dst": "assets/products/uromac-cw62120e/01.webp",
+"thumb": "assets/products/uromac-cw62120e/thumb.webp"
+},
+{
+"src": "Machine Tools\\428_Uromac Universal Lathe Machine CW6263E\\Uromac Universal Lathe Machine CW6263E_01.jpg",
+"dst": "assets/products/uromac-cw6263e/01.webp",
+"thumb": "assets/products/uromac-cw6263e/thumb.webp"
+},
+{
+"src": "Machine Tools\\429_Uromac Universal Lathe Machine CW6280E\\Uromac Universal Lathe Machine CW6280E_01.jpg",
+"dst": "assets/products/uromac-cw6280e/01.webp",
+"thumb": "assets/products/uromac-cw6280e/thumb.webp"
+},
+{
+"src": "Machine Tools\\432_Uromac Universal Lathe Machine CWA61100\\Uromac Universal Lathe Machine CWA61100_01.jpg",
+"dst": "assets/products/uromac-cwa61100/01.webp",
+"thumb": "assets/products/uromac-cwa61100/thumb.webp"
+},
+{
+"src": "Machine Tools\\433_Uromac Universal Lathe Machine CWA61125\\Uromac Universal Lathe Machine CWA61125_01.jpg",
+"dst": "assets/products/uromac-cwa61125/01.webp",
+"thumb": "assets/products/uromac-cwa61125/thumb.webp"
+},
+{
+"src": "Machine Tools\\434_Uromac Universal Lathe Machine CWA61140\\Uromac Universal Lathe Machine CWA61140_01.jpg",
+"dst": "assets/products/uromac-cwa61140/01.webp",
+"thumb": "assets/products/uromac-cwa61140/thumb.webp"
+},
+{
+"src": "Machine Tools\\435_Uromac Universal Lathe Machine CWA61160\\Uromac Universal Lathe Machine CWA61160_01.jpg",
+"dst": "assets/products/uromac-cwa61160/01.webp",
+"thumb": "assets/products/uromac-cwa61160/thumb.webp"
+},
+{
+"src": "Machine Tools\\638_Uromac Universal Milling Machine MT100\\Uromac Universal Milling Machine MT100_01.jpg",
+"dst": "assets/products/uromac-mt100/01.webp",
+"thumb": "assets/products/uromac-mt100/thumb.webp"
+},
+{
+"src": "Machine Tools\\639_Uromac Universal Milling Machine MT200\\Uromac Universal Milling Machine MT200_01.jpg",
+"dst": "assets/products/uromac-mt200/01.webp",
+"thumb": "assets/products/uromac-mt200/thumb.webp"
+},
+{
+"src": "Machine Tools\\635_Uromac Universal Milling Machine MX2\\Uromac Universal Milling Machine MX2_01.jpg",
+"dst": "assets/products/uromac-mx2/01.webp",
+"thumb": "assets/products/uromac-mx2/thumb.webp"
+},
+{
+"src": "Machine Tools\\636_Uromac Universal Milling Machine MX3\\Uromac Universal Milling Machine MX3_01.jpg",
+"dst": "assets/products/uromac-mx3/01.webp",
+"thumb": "assets/products/uromac-mx3/thumb.webp"
+},
+{
+"src": "Machine Tools\\637_Uromac Universal Milling Machine MX4\\Uromac Universal Milling Machine MX4_01.jpg",
+"dst": "assets/products/uromac-mx4/01.webp",
+"thumb": "assets/products/uromac-mx4/thumb.webp"
+},
+{
+"src": "Machine Tools\\650_Uromac Variable Frequency Drilling & Milling Machine UZX45V\\Uromac Variable Frequency Drilling & Milling Machine UZX45V_01.jpg",
+"dst": "assets/products/uromac-uzx45v/01.webp",
+"thumb": "assets/products/uromac-uzx45v/thumb.webp"
+},
+{
+"src": "Machine Tools\\649_Uromac Variable Frequency Drilling & Milling Machine UZX5015V\\Uromac Variable Frequency Drilling & Milling Machine UZX5015V_01.jpg",
+"dst": "assets/products/uromac-uzx5015v/01.webp",
+"thumb": "assets/products/uromac-uzx5015v/thumb.webp"
+},
+{
+"src": "Machine Tools\\617_Uromac Vertical Machine Center (Basic) UVMC1000E+-UVMC1000F+-UVMC1000B+\\Uromac Vertical Machine Center (Basic) UVMC1000E+-UVMC1000F+-UVMC1000B_01.jpg",
+"dst": "assets/products/uromac-uvmc850-uvmc1000-uvmc1100-uvmc1300-uvmc1600-uvmc2100-617/01.webp",
+"thumb": "assets/products/uromac-uvmc850-uvmc1000-uvmc1100-uvmc1300-uvmc1600-uvmc2100-617/thumb.webp"
+},
+{
+"src": "Machine Tools\\617_Uromac Vertical Machine Center (Basic) UVMC1000E+-UVMC1000F+-UVMC1000B+\\Uromac Vertical Machine Center (Basic) UVMC1000E+-UVMC1000F+-UVMC1000B_02.jpg",
+"dst": "assets/products/uromac-uvmc850-uvmc1000-uvmc1100-uvmc1300-uvmc1600-uvmc2100-617/02.webp",
+"thumb": ""
+},
+{
+"src": "Machine Tools\\616_Uromac Vertical Machine Center (Basic) UVMC850-UVMC1000-UVMC1100-UVMC1300-UVMC1600-UVMC210\\Uromac Vertical Machine Center (Basic) UVMC850-UVMC1000-UVMC1100-UVMC1_01.jpg",
+"dst": "assets/products/uromac-uvmc850-uvmc1000-uvmc1100-uvmc1300-uvmc1600-uvmc2100-616/01.webp",
+"thumb": "assets/products/uromac-uvmc850-uvmc1000-uvmc1100-uvmc1300-uvmc1600-uvmc2100-616/thumb.webp"
+},
+{
+"src": "Machine Tools\\615_Uromac Vertical Machine Center (Economical) UVMC650E-UVMC850E-UVMC1000E\\Uromac Vertical Machine Center (Economical) UVMC650E-UVMC850E-UVMC1000_01.jpg",
+"dst": "assets/products/uromac-uvmc650e-uvmc850e-uvmc1000e/01.webp",
+"thumb": "assets/products/uromac-uvmc650e-uvmc850e-uvmc1000e/thumb.webp"
+},
+{
+"src": "Machine Tools\\615_Uromac Vertical Machine Center (Economical) UVMC650E-UVMC850E-UVMC1000E\\Uromac Vertical Machine Center (Economical) UVMC650E-UVMC850E-UVMC1000_02.jpg",
+"dst": "assets/products/uromac-uvmc650e-uvmc850e-uvmc1000e/02.webp",
+"thumb": ""
+},
+{
+"src": "Magnet Lifter\\490_Tecnomagnete Light Lifting Magent MaxX2000\\Tecnomagnete Light Lifting Magent MaxX2000_01.jpg",
+"dst": "assets/products/tecnomagnete-maxx2000/01.webp",
+"thumb": "assets/products/tecnomagnete-maxx2000/thumb.webp"
+},
+{
+"src": "Magnet Lifter\\491_Tecnomagnete Light Lifting Magnet MaxX1000\\Tecnomagnete Light Lifting Magnet MaxX1000_01.jpg",
+"dst": "assets/products/tecnomagnete-maxx1000/01.webp",
+"thumb": "assets/products/tecnomagnete-maxx1000/thumb.webp"
+},
+{
+"src": "Magnet Lifter\\492_Tecnomagnete Light Lifting Magnet MaxX1500\\Tecnomagnete Light Lifting Magnet MaxX1500_01.jpg",
+"dst": "assets/products/tecnomagnete-maxx1500/01.webp",
+"thumb": "assets/products/tecnomagnete-maxx1500/thumb.webp"
+},
+{
+"src": "Manipulator\\674_THEMA S.r.l. Manipulator MC Series\\THEMA S.r.l. Manipulator MC Series_01.jpg",
+"dst": "assets/products/thema-mc-series/01.webp",
+"thumb": "assets/products/thema-mc-series/thumb.webp"
+},
+{
+"src": "Manipulator\\674_THEMA S.r.l. Manipulator MC Series\\THEMA S.r.l. Manipulator MC Series_02.jpg",
+"dst": "assets/products/thema-mc-series/02.webp",
+"thumb": ""
+},
+{
+"src": "Manipulator\\674_THEMA S.r.l. Manipulator MC Series\\THEMA S.r.l. Manipulator MC Series_03.jpg",
+"dst": "assets/products/thema-mc-series/03.webp",
+"thumb": ""
+},
+{
+"src": "Manipulator\\674_THEMA S.r.l. Manipulator MC Series\\THEMA S.r.l. Manipulator MC Series_04.jpg",
+"dst": "assets/products/thema-mc-series/04.webp",
+"thumb": ""
+},
+{
+"src": "Manipulator\\675_THEMA S.r.l. Manipulator MCF Series\\THEMA S.r.l. Manipulator MCF Series_01.jpg",
+"dst": "assets/products/thema-mcf-series/01.webp",
+"thumb": "assets/products/thema-mcf-series/thumb.webp"
+},
+{
+"src": "Manipulator\\675_THEMA S.r.l. Manipulator MCF Series\\THEMA S.r.l. Manipulator MCF Series_02.jpg",
+"dst": "assets/products/thema-mcf-series/02.webp",
+"thumb": ""
+},
+{
+"src": "Manipulator\\675_THEMA S.r.l. Manipulator MCF Series\\THEMA S.r.l. Manipulator MCF Series_03.jpg",
+"dst": "assets/products/thema-mcf-series/03.webp",
+"thumb": ""
+},
+{
+"src": "Manipulator\\675_THEMA S.r.l. Manipulator MCF Series\\THEMA S.r.l. Manipulator MCF Series_04.jpg",
+"dst": "assets/products/thema-mcf-series/04.webp",
+"thumb": ""
+},
+{
+"src": "Manipulator\\676_THEMA S.r.l. Manipulator MPS Series\\THEMA S.r.l. Manipulator MPS Series_01.jpg",
+"dst": "assets/products/thema-mps-series/01.webp",
+"thumb": "assets/products/thema-mps-series/thumb.webp"
+},
+{
+"src": "Manipulator\\676_THEMA S.r.l. Manipulator MPS Series\\THEMA S.r.l. Manipulator MPS Series_02.jpg",
+"dst": "assets/products/thema-mps-series/02.webp",
+"thumb": ""
+},
+{
+"src": "Manipulator\\676_THEMA S.r.l. Manipulator MPS Series\\THEMA S.r.l. Manipulator MPS Series_03.jpg",
+"dst": "assets/products/thema-mps-series/03.webp",
+"thumb": ""
+},
+{
+"src": "Manipulator\\676_THEMA S.r.l. Manipulator MPS Series\\THEMA S.r.l. Manipulator MPS Series_04.jpg",
+"dst": "assets/products/thema-mps-series/04.webp",
+"thumb": ""
+},
+{
+"src": "Material Handling Equipment\\677_Urolift Equipment Mover FMA50\\Urolift Equipment Mover FMA50_01.jpg",
+"dst": "assets/products/urolift-fma50/01.webp",
+"thumb": "assets/products/urolift-fma50/thumb.webp"
+},
+{
+"src": "Material Handling Equipment\\677_Urolift Equipment Mover FMA50\\FMA50.pdf",
+"dst": "assets/datasheets/urolift-fma50/fma50.pdf"
+},
+{
+"src": "Material Handling Equipment\\678_Urolift Forklift Karrier HK285A\\Urolift Forklift Karrier HK285A_01.jpg",
+"dst": "assets/products/urolift-hk285a/01.webp",
+"thumb": "assets/products/urolift-hk285a/thumb.webp"
+},
+{
+"src": "Material Handling Equipment\\678_Urolift Forklift Karrier HK285A\\HK285A.pdf",
+"dst": "assets/datasheets/urolift-hk285a/hk285a.pdf"
+},
+{
+"src": "Material Handling Equipment\\681_Urolift Full Electric High Lift Scissor Truck JEF Series\\Urolift Full Electric High Lift Scissor Truck JEF Series_01.jpg",
+"dst": "assets/products/urolift-jef-series/01.webp",
+"thumb": "assets/products/urolift-jef-series/thumb.webp"
+},
+{
+"src": "Material Handling Equipment\\681_Urolift Full Electric High Lift Scissor Truck JEF Series\\JEF Series.pdf",
+"dst": "assets/datasheets/urolift-jef-series/jef-series.pdf"
+},
+{
+"src": "Material Handling Equipment\\680_Urolift Hand Pallet Truck HT Series\\Urolift Hand Pallet Truck HT Series_01.jpg",
+"dst": "assets/products/urolift-ht-series/01.webp",
+"thumb": "assets/products/urolift-ht-series/thumb.webp"
+},
+{
+"src": "Material Handling Equipment\\680_Urolift Hand Pallet Truck HT Series\\HT Series.pdf",
+"dst": "assets/datasheets/urolift-ht-series/ht-series.pdf"
+},
+{
+"src": "Material Handling Equipment\\679_Urolift Pump-Up Manual Straddle Truck GT1016F\\Urolift Pump-Up Manual Straddle Truck GT1016F_01.jpg",
+"dst": "assets/products/urolift-gt1016f/01.webp",
+"thumb": "assets/products/urolift-gt1016f/thumb.webp"
+},
+{
+"src": "Material Handling Equipment\\679_Urolift Pump-Up Manual Straddle Truck GT1016F\\Urolift Pump-Up Manual Straddle Truck GT1016F_02.jpg",
+"dst": "assets/products/urolift-gt1016f/02.webp",
+"thumb": ""
+},
+{
+"src": "Material Handling Equipment\\679_Urolift Pump-Up Manual Straddle Truck GT1016F\\GT1016F.pdf",
+"dst": "assets/datasheets/urolift-gt1016f/gt1016f.pdf"
+},
+{
+"src": "On-site Machine Tools\\549_Efficient PB 800-90 Boring Machine by Insitools - Quality and Reliability\\Efficient PB 800-90 Boring Machine by Insitools - Quality and Reliabil_01.jpg",
+"dst": "assets/products/insitools-pb-800-90/01.webp",
+"thumb": "assets/products/insitools-pb-800-90/thumb.webp"
+},
+{
+"src": "On-site Machine Tools\\549_Efficient PB 800-90 Boring Machine by Insitools - Quality and Reliability\\Efficient PB 800-90 Boring Machine by Insitools - Quality and Reliabil_02.jpg",
+"dst": "assets/products/insitools-pb-800-90/02.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\549_Efficient PB 800-90 Boring Machine by Insitools - Quality and Reliability\\Efficient PB 800-90 Boring Machine by Insitools - Quality and Reliabil_03.jpg",
+"dst": "assets/products/insitools-pb-800-90/03.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\554_Efficiently Face Large Pipes with the Insitools PFF1000 Facing Machine\\Efficiently Face Large Pipes with the Insitools PFF1000 Facing Machine_01.jpg",
+"dst": "assets/products/insitools-pff1000/01.webp",
+"thumb": "assets/products/insitools-pff1000/thumb.webp"
+},
+{
+"src": "On-site Machine Tools\\554_Efficiently Face Large Pipes with the Insitools PFF1000 Facing Machine\\Efficiently Face Large Pipes with the Insitools PFF1000 Facing Machine_02.jpg",
+"dst": "assets/products/insitools-pff1000/02.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\554_Efficiently Face Large Pipes with the Insitools PFF1000 Facing Machine\\Efficiently Face Large Pipes with the Insitools PFF1000 Facing Machine_03.jpg",
+"dst": "assets/products/insitools-pff1000/03.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\551_Experience Precision with the Insitools PFM 350 Facing Machine\\Experience Precision with the Insitools PFM 350 Facing Machine_01.jpg",
+"dst": "assets/products/insitools-pfm-350/01.webp",
+"thumb": "assets/products/insitools-pfm-350/thumb.webp"
+},
+{
+"src": "On-site Machine Tools\\550_High-Precision Bore Welders - Insitools BW350-BW360\\High-Precision Bore Welders - Insitools BW350-BW360_01.jpg",
+"dst": "assets/products/insitools-bw350-bw360/01.webp",
+"thumb": "assets/products/insitools-bw350-bw360/thumb.webp"
+},
+{
+"src": "On-site Machine Tools\\550_High-Precision Bore Welders - Insitools BW350-BW360\\High-Precision Bore Welders - Insitools BW350-BW360_02.jpg",
+"dst": "assets/products/insitools-bw350-bw360/02.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\550_High-Precision Bore Welders - Insitools BW350-BW360\\High-Precision Bore Welders - Insitools BW350-BW360_03.jpg",
+"dst": "assets/products/insitools-bw350-bw360/03.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\550_High-Precision Bore Welders - Insitools BW350-BW360\\High-Precision Bore Welders - Insitools BW350-BW360_04.jpg",
+"dst": "assets/products/insitools-bw350-bw360/04.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\548_Insitools PB600 Boring Machine- Powerful and Durable Industrial Equipment\\Insitools PB600 Boring Machine- Powerful and Durable Industrial Equipm_01.jpg",
+"dst": "assets/products/insitools-pb-600/01.webp",
+"thumb": "assets/products/insitools-pb-600/thumb.webp"
+},
+{
+"src": "On-site Machine Tools\\548_Insitools PB600 Boring Machine- Powerful and Durable Industrial Equipment\\Insitools PB600 Boring Machine- Powerful and Durable Industrial Equipm_02.jpg",
+"dst": "assets/products/insitools-pb-600/02.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\548_Insitools PB600 Boring Machine- Powerful and Durable Industrial Equipment\\Insitools PB600 Boring Machine- Powerful and Durable Industrial Equipm_03.jpg",
+"dst": "assets/products/insitools-pb-600/03.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\556_Insitools PFF2000 Facing Machine - Precision Tool for Perfectly Flat Surface Finishing\\Insitools PFF2000 Facing Machine - Precision Tool for Perfectly Flat S_01.jpg",
+"dst": "assets/products/insitools-pff2000/01.webp",
+"thumb": "assets/products/insitools-pff2000/thumb.webp"
+},
+{
+"src": "On-site Machine Tools\\547_Introducing the Insitools PB 400 Boring Machine - Revolutionizing Precision Drilling\\Introducing the Insitools PB 400 Boring Machine - Revolutionizing Prec_01.jpg",
+"dst": "assets/products/insitools-pb-400/01.webp",
+"thumb": "assets/products/insitools-pb-400/thumb.webp"
+},
+{
+"src": "On-site Machine Tools\\547_Introducing the Insitools PB 400 Boring Machine - Revolutionizing Precision Drilling\\Introducing the Insitools PB 400 Boring Machine - Revolutionizing Prec_02.jpg",
+"dst": "assets/products/insitools-pb-400/02.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\547_Introducing the Insitools PB 400 Boring Machine - Revolutionizing Precision Drilling\\Introducing the Insitools PB 400 Boring Machine - Revolutionizing Prec_03.jpg",
+"dst": "assets/products/insitools-pb-400/03.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\60_Powerful Boring Machine PB 350 for Efficient Drilling - Insitools\\Powerful Boring Machine PB 350 for Efficient Drilling - Insitools_01.jpg",
+"dst": "assets/products/insitools-pb-350/01.webp",
+"thumb": "assets/products/insitools-pb-350/thumb.webp"
+},
+{
+"src": "On-site Machine Tools\\60_Powerful Boring Machine PB 350 for Efficient Drilling - Insitools\\Powerful Boring Machine PB 350 for Efficient Drilling - Insitools_02.jpg",
+"dst": "assets/products/insitools-pb-350/02.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\60_Powerful Boring Machine PB 350 for Efficient Drilling - Insitools\\Powerful Boring Machine PB 350 for Efficient Drilling - Insitools_03.jpg",
+"dst": "assets/products/insitools-pb-350/03.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\60_Powerful Boring Machine PB 350 for Efficient Drilling - Insitools\\Powerful Boring Machine PB 350 for Efficient Drilling - Insitools_04.jpg",
+"dst": "assets/products/insitools-pb-350/04.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\60_Powerful Boring Machine PB 350 for Efficient Drilling - Insitools\\Powerful Boring Machine PB 350 for Efficient Drilling - Insitools_05.jpg",
+"dst": "assets/products/insitools-pb-350/05.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\552_Powerful Insitools PFF 610 Facing Machine for Precise and Efficient Facing Operations\\Powerful Insitools PFF 610 Facing Machine for Precise and Efficient Fa_01.jpg",
+"dst": "assets/products/insitools-pff-610/01.webp",
+"thumb": "assets/products/insitools-pff-610/thumb.webp"
+},
+{
+"src": "On-site Machine Tools\\552_Powerful Insitools PFF 610 Facing Machine for Precise and Efficient Facing Operations\\Powerful Insitools PFF 610 Facing Machine for Precise and Efficient Fa_02.jpg",
+"dst": "assets/products/insitools-pff-610/02.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\552_Powerful Insitools PFF 610 Facing Machine for Precise and Efficient Facing Operations\\Powerful Insitools PFF 610 Facing Machine for Precise and Efficient Fa_03.jpg",
+"dst": "assets/products/insitools-pff-610/03.webp",
+"thumb": ""
+},
+{
+"src": "On-site Machine Tools\\552_Powerful Insitools PFF 610 Facing Machine for Precise and Efficient Facing Operations\\Insitools - PFF610.pdf",
+"dst": "assets/datasheets/insitools-pff-610/insitools-pff610.pdf"
+},
+{
+"src": "Portable (Insitu) Machines\\724_Axis 3 Axis Milling 3AXZ\\Axis 3 Axis Milling 3AXZ_01.jpg",
+"dst": "assets/products/axis-3axz/01.webp",
+"thumb": "assets/products/axis-3axz/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\725_Axis 3 Axis Milling BSK\\Axis 3 Axis Milling BSK_01.jpg",
+"dst": "assets/products/axis-bsk/01.webp",
+"thumb": "assets/products/axis-bsk/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\727_Axis 3 Axis Milling LSK\\Axis 3 Axis Milling LSK_01.jpg",
+"dst": "assets/products/axis-lsk/01.webp",
+"thumb": "assets/products/axis-lsk/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\726_Axis 3 Axis Milling SK\\Axis 3 Axis Milling SK_01.jpg",
+"dst": "assets/products/axis-sk/01.webp",
+"thumb": "assets/products/axis-sk/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\728_Axis Drilling & Tapping KM\\Axis Drilling & Tapping KM_01.jpg",
+"dst": "assets/products/axis-km/01.webp",
+"thumb": "assets/products/axis-km/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\729_Axis Drilling & Tapping WSR\\Axis Drilling & Tapping WSR_01.jpg",
+"dst": "assets/products/axis-wsr/01.webp",
+"thumb": "assets/products/axis-wsr/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\707_Axis Flange Facer AF2884\\Axis Flange Facer AF2884_01.jpg",
+"dst": "assets/products/axis-af2884/01.webp",
+"thumb": "assets/products/axis-af2884/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\704_Axis Flange Facer AF325\\Axis Flange Facer AF325_01.jpg",
+"dst": "assets/products/axis-af325/01.webp",
+"thumb": "assets/products/axis-af325/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\705_Axis Flange Facer AF842\\Axis Flange Facer AF842_01.jpg",
+"dst": "assets/products/axis-af842/01.webp",
+"thumb": "assets/products/axis-af842/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\708_Axis Flange Facer FF48124\\Axis Flange Facer FF48124_01.jpg",
+"dst": "assets/products/axis-ff48124/01.webp",
+"thumb": "assets/products/axis-ff48124/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\710_Axis Flange Facer OD012\\Axis Flange Facer OD012_01.jpg",
+"dst": "assets/products/axis-od012/01.webp",
+"thumb": "assets/products/axis-od012/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\709_Axis Flange Facer OD08\\Axis Flange Facer OD08_01.jpg",
+"dst": "assets/products/axis-od08/01.webp",
+"thumb": "assets/products/axis-od08/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\720_Axis Gantry Mill GM1\\Axis Gantry Mill GM1_01.jpg",
+"dst": "assets/products/axis-gm1/01.webp",
+"thumb": "assets/products/axis-gm1/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\721_Axis Gantry Mill GM1.5\\Axis Gantry Mill GM1.5_01.jpg",
+"dst": "assets/products/axis-gm1-5/01.webp",
+"thumb": "assets/products/axis-gm1-5/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\722_Axis Gantry Mill GM2\\Axis Gantry Mill GM2_01.jpg",
+"dst": "assets/products/axis-gm2/01.webp",
+"thumb": "assets/products/axis-gm2/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\723_Axis Gantry Mill GM3\\Axis Gantry Mill GM3_01.jpg",
+"dst": "assets/products/axis-gm3/01.webp",
+"thumb": "assets/products/axis-gm3/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\716_Axis Milling Beam MB1\\Axis Milling Beam MB1_01.jpg",
+"dst": "assets/products/axis-mb1/01.webp",
+"thumb": "assets/products/axis-mb1/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\717_Axis Milling Beam MB1.5\\Axis Milling Beam MB1.5_01.jpg",
+"dst": "assets/products/axis-mb1-5/01.webp",
+"thumb": "assets/products/axis-mb1-5/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\718_Axis Milling Beam MB2\\Axis Milling Beam MB2_01.jpg",
+"dst": "assets/products/axis-mb2/01.webp",
+"thumb": "assets/products/axis-mb2/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\719_Axis Milling Beam MB3\\Axis Milling Beam MB3_01.jpg",
+"dst": "assets/products/axis-mb3/01.webp",
+"thumb": "assets/products/axis-mb3/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\711_Axis OD Mount Flange Facer UF024\\Axis OD Mount Flange Facer UF024_01.jpg",
+"dst": "assets/products/axis-uf024/01.webp",
+"thumb": "assets/products/axis-uf024/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\712_Axis OD Mount Flange Facer UF036\\Axis OD Mount Flange Facer UF036_01.jpg",
+"dst": "assets/products/axis-uf036/01.webp",
+"thumb": "assets/products/axis-uf036/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\713_Axis OD Mount Flange Facer UF048\\Axis OD Mount Flange Facer UF048_01.jpg",
+"dst": "assets/products/axis-uf048/01.webp",
+"thumb": "assets/products/axis-uf048/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\714_Axis OD Mount Flange Facer UF060\\Axis OD Mount Flange Facer UF060_01.jpg",
+"dst": "assets/products/axis-uf060/01.webp",
+"thumb": "assets/products/axis-uf060/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\715_Axis OD Mount Flange Facer UF080\\Axis OD Mount Flange Facer UF080_01.jpg",
+"dst": "assets/products/axis-uf080/01.webp",
+"thumb": "assets/products/axis-uf080/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\464_LarsLap® Grinding Materials\\LarsLap® Grinding Materials_01.jpg",
+"dst": "assets/products/larslap-grinding-materials/01.webp",
+"thumb": "assets/products/larslap-grinding-materials/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\464_LarsLap® Grinding Materials\\LarsLap® Grinding Materials_02.jpg",
+"dst": "assets/products/larslap-grinding-materials/02.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\464_LarsLap® Grinding Materials\\LarsLap® Grinding Materials_03.jpg",
+"dst": "assets/products/larslap-grinding-materials/03.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\464_LarsLap® Grinding Materials\\LarsLap® Grinding Materials_04.jpg",
+"dst": "assets/products/larslap-grinding-materials/04.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\464_LarsLap® Grinding Materials\\LarsLap® Grinding Materials_05.jpg",
+"dst": "assets/products/larslap-grinding-materials/05.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\458_LarsLap® Valve Grinding Equipment Model C\\LarsLap® Valve Grinding Equipment Model C_01.jpg",
+"dst": "assets/products/larslap-model-c/01.webp",
+"thumb": "assets/products/larslap-model-c/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\684_LarsLap® Valve Grinding Equipment Model D\\LarsLap® Valve Grinding Equipment Model D_01.jpg",
+"dst": "assets/products/larslap-model-d/01.webp",
+"thumb": "assets/products/larslap-model-d/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\459_LarsLap® Valve Grinding Equipment Model DF\\LarsLap® Valve Grinding Equipment Model DF_01.jpg",
+"dst": "assets/products/larslap-model-df/01.webp",
+"thumb": "assets/products/larslap-model-df/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\459_LarsLap® Valve Grinding Equipment Model DF\\LarsLap® Valve Grinding Equipment Model DF_02.jpg",
+"dst": "assets/products/larslap-model-df/02.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\459_LarsLap® Valve Grinding Equipment Model DF\\LarsLap® Valve Grinding Equipment Model DF_03.jpg",
+"dst": "assets/products/larslap-model-df/03.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\459_LarsLap® Valve Grinding Equipment Model DF\\LarsLap® Valve Grinding Equipment Model DF_04.jpg",
+"dst": "assets/products/larslap-model-df/04.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\460_LarsLap® Valve Grinding Equipment Model FL\\LarsLap® Valve Grinding Equipment Model FL_01.jpg",
+"dst": "assets/products/larslap-model-fl/01.webp",
+"thumb": "assets/products/larslap-model-fl/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\460_LarsLap® Valve Grinding Equipment Model FL\\LarsLap® Valve Grinding Equipment Model FL_02.jpg",
+"dst": "assets/products/larslap-model-fl/02.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\460_LarsLap® Valve Grinding Equipment Model FL\\LarsLap® Valve Grinding Equipment Model FL_03.jpg",
+"dst": "assets/products/larslap-model-fl/03.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\460_LarsLap® Valve Grinding Equipment Model FL\\LarsLap® Valve Grinding Equipment Model FL_04.jpg",
+"dst": "assets/products/larslap-model-fl/04.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\682_LarsLap® Valve Grinding Equipment Model FL-H\\LarsLap® Valve Grinding Equipment Model FL-H_01.jpg",
+"dst": "assets/products/larslap-model-fl-h/01.webp",
+"thumb": "assets/products/larslap-model-fl-h/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\461_LarsLap® Valve Grinding Equipment Model G\\LarsLap® Valve Grinding Equipment Model G_01.jpg",
+"dst": "assets/products/larslap-model-g/01.webp",
+"thumb": "assets/products/larslap-model-g/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\461_LarsLap® Valve Grinding Equipment Model G\\LarsLap® Valve Grinding Equipment Model G_02.jpg",
+"dst": "assets/products/larslap-model-g/02.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\461_LarsLap® Valve Grinding Equipment Model G\\LarsLap® Valve Grinding Equipment Model G_03.jpg",
+"dst": "assets/products/larslap-model-g/03.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\461_LarsLap® Valve Grinding Equipment Model G\\LarsLap® Valve Grinding Equipment Model G_04.jpg",
+"dst": "assets/products/larslap-model-g/04.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\462_LarsLap® Valve Grinding Equipment Model K\\LarsLap® Valve Grinding Equipment Model K_01.jpg",
+"dst": "assets/products/larslap-model-k/01.webp",
+"thumb": "assets/products/larslap-model-k/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\462_LarsLap® Valve Grinding Equipment Model K\\LarsLap® Valve Grinding Equipment Model K_02.jpg",
+"dst": "assets/products/larslap-model-k/02.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\462_LarsLap® Valve Grinding Equipment Model K\\LarsLap® Valve Grinding Equipment Model K_03.jpg",
+"dst": "assets/products/larslap-model-k/03.webp",
+"thumb": ""
+},
+{
+"src": "Portable (Insitu) Machines\\683_LarsLap® Valve Grinding Equipment Model S\\LarsLap® Valve Grinding Equipment Model S_01.jpg",
+"dst": "assets/products/larslap-model-s/01.webp",
+"thumb": "assets/products/larslap-model-s/thumb.webp"
+},
+{
+"src": "Portable (Insitu) Machines\\685_LarsLap® Valve Grinding Equipment Model STC\\LarsLap® Valve Grinding Equipment Model STC_01.jpg",
+"dst": "assets/products/larslap-model-stc/01.webp",
+"thumb": "assets/products/larslap-model-stc/thumb.webp"
+},
+{
+"src": "Promotion\\471_Armani (Italy) Evo Battery Pallet Truck TPE 200-200\\Armani (Italy) Evo Battery Pallet Truck TPE 200-200_01.jpg",
+"dst": "assets/products/armanni-tpe-200-200/01.webp",
+"thumb": "assets/products/armanni-tpe-200-200/thumb.webp"
+},
+{
+"src": "Promotion\\472_Armanni (Italy) Alfa Drum Dumper SL-M-G\\Armanni (Italy) Alfa Drum Dumper SL-M-G_01.jpg",
+"dst": "assets/products/armanni-sl-m-g/01.webp",
+"thumb": "assets/products/armanni-sl-m-g/thumb.webp"
+},
+{
+"src": "Promotion\\480_Berco Boring Machine APM 100\\Berco Boring Machine APM 100_01.jpg",
+"dst": "assets/products/berco-apm-100/01.webp",
+"thumb": "assets/products/berco-apm-100/thumb.webp"
+},
+{
+"src": "Promotion\\481_Berco Honing Machine SR 100\\Berco Honing Machine SR 100_01.jpg",
+"dst": "assets/products/berco-sr-100/01.webp",
+"thumb": "assets/products/berco-sr-100/thumb.webp"
+},
+{
+"src": "Promotion\\474_Noblelift Electric Scissor Lift Pallet Truck EX10\\Noblelift Electric Scissor Lift Pallet Truck EX10_01.jpg",
+"dst": "assets/products/noblelift-ex10/01.webp",
+"thumb": "assets/products/noblelift-ex10/thumb.webp"
+},
+{
+"src": "Promotion\\473_Noblelift Hand Stacker WFH-277\\Noblelift Hand Stacker WFH-277_01.jpg",
+"dst": "assets/products/noblelift-wfh-277/01.webp",
+"thumb": "assets/products/noblelift-wfh-277/thumb.webp"
+},
+{
+"src": "Promotion\\485_Sunnen USA Honing Machine CV 616\\Sunnen USA Honing Machine CV 616_01.jpg",
+"dst": "assets/products/sunnen-cv-616/01.webp",
+"thumb": "assets/products/sunnen-cv-616/thumb.webp"
+},
+{
+"src": "Promotion\\485_Sunnen USA Honing Machine CV 616\\Sunnen USA Honing Machine CV 616_02.jpg",
+"dst": "assets/products/sunnen-cv-616/02.webp",
+"thumb": ""
+},
+{
+"src": "Promotion\\485_Sunnen USA Honing Machine CV 616\\Sunnen USA Honing Machine CV 616_03.jpg",
+"dst": "assets/products/sunnen-cv-616/03.webp",
+"thumb": ""
+},
+{
+"src": "Promotion\\485_Sunnen USA Honing Machine CV 616\\Sunnen USA Honing Machine CV 616_04.jpg",
+"dst": "assets/products/sunnen-cv-616/04.webp",
+"thumb": ""
+},
+{
+"src": "Promotion\\485_Sunnen USA Honing Machine CV 616\\Sunnen USA Honing Machine CV 616_05.jpg",
+"dst": "assets/products/sunnen-cv-616/05.webp",
+"thumb": ""
+},
+{
+"src": "Promotion\\475_Urolift Electric High Lift Scissor Truck HL 680E\\Urolift Electric High Lift Scissor Truck HL 680E_01.jpg",
+"dst": "assets/products/urolift-hl-680e/01.webp",
+"thumb": "assets/products/urolift-hl-680e/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\273_Edmolift Arm Lift ALT 1500\\Edmolift Arm Lift ALT 1500_01.jpg",
+"dst": "assets/products/edmolift-alt-1500/01.webp",
+"thumb": "assets/products/edmolift-alt-1500/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\273_Edmolift Arm Lift ALT 1500\\Edmolift Arm Lift ALT 1500_02.jpg",
+"dst": "assets/products/edmolift-alt-1500/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\273_Edmolift Arm Lift ALT 1500\\ALT_1500_2018-06-13.pdf",
+"dst": "assets/datasheets/edmolift-alt-1500/alt-1500-2018-06-13.pdf"
+},
+{
+"src": "Scissor Lifts\\274_Edmolift Arm Lift ALT 1500U\\Edmolift Arm Lift ALT 1500U_01.jpg",
+"dst": "assets/products/edmolift-alt-1500u/01.webp",
+"thumb": "assets/products/edmolift-alt-1500u/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\274_Edmolift Arm Lift ALT 1500U\\Edmolift Arm Lift ALT 1500U_02.jpg",
+"dst": "assets/products/edmolift-alt-1500u/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\274_Edmolift Arm Lift ALT 1500U\\Edmolift Arm Lift ALT 1500U_03.jpg",
+"dst": "assets/products/edmolift-alt-1500u/03.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\274_Edmolift Arm Lift ALT 1500U\\Edmolift Arm Lift ALT 1500U_04.jpg",
+"dst": "assets/products/edmolift-alt-1500u/04.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\274_Edmolift Arm Lift ALT 1500U\\ALT_1500U_2018-06-13.pdf",
+"dst": "assets/datasheets/edmolift-alt-1500u/alt-1500u-2018-06-13.pdf"
+},
+{
+"src": "Scissor Lifts\\275_Edmolift Arm Lift ALT 1500UE\\Edmolift Arm Lift ALT 1500UE_01.jpg",
+"dst": "assets/products/edmolift-alt-1500ue/01.webp",
+"thumb": "assets/products/edmolift-alt-1500ue/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\275_Edmolift Arm Lift ALT 1500UE\\Edmolift Arm Lift ALT 1500UE_02.jpg",
+"dst": "assets/products/edmolift-alt-1500ue/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\275_Edmolift Arm Lift ALT 1500UE\\Edmolift Arm Lift ALT 1500UE_03.jpg",
+"dst": "assets/products/edmolift-alt-1500ue/03.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\271_Edmolift Arm Lift ALT 750\\Edmolift Arm Lift ALT 750_01.jpg",
+"dst": "assets/products/edmolift-alt-750/01.webp",
+"thumb": "assets/products/edmolift-alt-750/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\271_Edmolift Arm Lift ALT 750\\ALT_750_2020-3-30.pdf",
+"dst": "assets/datasheets/edmolift-alt-750/alt-750-2020-3-30.pdf"
+},
+{
+"src": "Scissor Lifts\\272_Edmolift Arm Lift ART 1500\\Edmolift Arm Lift ART 1500_01.jpg",
+"dst": "assets/products/edmolift-art-1500/01.webp",
+"thumb": "assets/products/edmolift-art-1500/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\272_Edmolift Arm Lift ART 1500\\Edmolift Arm Lift ART 1500_02.jpg",
+"dst": "assets/products/edmolift-art-1500/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\272_Edmolift Arm Lift ART 1500\\Edmolift Arm Lift ART 1500_03.jpg",
+"dst": "assets/products/edmolift-art-1500/03.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\272_Edmolift Arm Lift ART 1500\\Edmolift Arm Lift ART 1500_04.jpg",
+"dst": "assets/products/edmolift-art-1500/04.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\272_Edmolift Arm Lift ART 1500\\ART_1500_2018-06-13.pdf",
+"dst": "assets/datasheets/edmolift-art-1500/art-1500-2018-06-13.pdf"
+},
+{
+"src": "Scissor Lifts\\277_Edmolift Arm Lift ART 1500GV\\Edmolift Arm Lift ART 1500GV_01.jpg",
+"dst": "assets/products/edmolift-art-1500gv/01.webp",
+"thumb": "assets/products/edmolift-art-1500gv/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\277_Edmolift Arm Lift ART 1500GV\\Edmolift Arm Lift ART 1500GV_02.jpg",
+"dst": "assets/products/edmolift-art-1500gv/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\277_Edmolift Arm Lift ART 1500GV\\Edmolift Arm Lift ART 1500GV_03.jpg",
+"dst": "assets/products/edmolift-art-1500gv/03.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\277_Edmolift Arm Lift ART 1500GV\\Edmolift Arm Lift ART 1500GV_04.jpg",
+"dst": "assets/products/edmolift-art-1500gv/04.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\277_Edmolift Arm Lift ART 1500GV\\ART_1500GV_2018-06-13.pdf",
+"dst": "assets/datasheets/edmolift-art-1500gv/art-1500gv-2018-06-13.pdf"
+},
+{
+"src": "Scissor Lifts\\268_Edmolift Arm Lift ART 750\\Edmolift Arm Lift ART 750_01.jpg",
+"dst": "assets/products/edmolift-art-750/01.webp",
+"thumb": "assets/products/edmolift-art-750/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\268_Edmolift Arm Lift ART 750\\Edmolift Arm Lift ART 750_02.jpg",
+"dst": "assets/products/edmolift-art-750/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\268_Edmolift Arm Lift ART 750\\Edmolift Arm Lift ART 750_03.jpg",
+"dst": "assets/products/edmolift-art-750/03.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\268_Edmolift Arm Lift ART 750\\Edmolift Arm Lift ART 750_04.jpg",
+"dst": "assets/products/edmolift-art-750/04.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\268_Edmolift Arm Lift ART 750\\Edmolift Arm Lift ART 750_05.jpg",
+"dst": "assets/products/edmolift-art-750/05.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\268_Edmolift Arm Lift ART 750\\Edmolift Arm Lift ART 750_06.jpg",
+"dst": "assets/products/edmolift-art-750/06.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\268_Edmolift Arm Lift ART 750\\ART_750_2018-06-13.pdf",
+"dst": "assets/datasheets/edmolift-art-750/art-750-2018-06-13.pdf"
+},
+{
+"src": "Scissor Lifts\\278_Edmolift Arm Lift For Milkrun Train ARZ 1200\\Edmolift Arm Lift For Milkrun Train ARZ 1200_01.jpg",
+"dst": "assets/products/edmolift-arz-1200/01.webp",
+"thumb": "assets/products/edmolift-arz-1200/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\278_Edmolift Arm Lift For Milkrun Train ARZ 1200\\ARZ_1200_2018-06-13.pdf",
+"dst": "assets/datasheets/edmolift-arz-1200/arz-1200-2018-06-13.pdf"
+},
+{
+"src": "Scissor Lifts\\269_Edmolift Arm Lift For Milkrun Train ARZ 750\\ARZ 750.jpg",
+"dst": "assets/products/edmolift-arz-750/01.webp",
+"thumb": "assets/products/edmolift-arz-750/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\269_Edmolift Arm Lift For Milkrun Train ARZ 750\\Edmolift Arm Lift For Milkrun Train ARZ 750_01.jpg",
+"dst": "assets/products/edmolift-arz-750/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\195_Edmolift Control unit UC60\\Edmolift Control unit UC60_01.jpg",
+"dst": "assets/products/edmolift-38112/01.webp",
+"thumb": "assets/products/edmolift-38112/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\258_Edmolift Horizontal Double Scissor Lift Table TLH 2000\\Edmolift Horizontal Double Scissor Lift Table TLH 2000_01.jpg",
+"dst": "assets/products/edmolift-tlh-2000/01.webp",
+"thumb": "assets/products/edmolift-tlh-2000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\258_Edmolift Horizontal Double Scissor Lift Table TLH 2000\\TLH_2000_2018-06-06.pdf",
+"dst": "assets/datasheets/edmolift-tlh-2000/tlh-2000-2018-06-06.pdf"
+},
+{
+"src": "Scissor Lifts\\263_Edmolift Horizontal Double Scissor Lift Table TLH 4000\\Edmolift Horizontal Double Scissor Lift Table TLH 4000_01.jpg",
+"dst": "assets/products/edmolift-tlh-4000/01.webp",
+"thumb": "assets/products/edmolift-tlh-4000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\263_Edmolift Horizontal Double Scissor Lift Table TLH 4000\\TLH_4000_2018-06-06.pdf",
+"dst": "assets/datasheets/edmolift-tlh-4000/tlh-4000-2018-06-06.pdf"
+},
+{
+"src": "Scissor Lifts\\267_Edmolift Horizontal Double Scissor Lift Table TMH 10000\\Edmolift Horizontal Double Scissor Lift Table TMH 10000_01.jpg",
+"dst": "assets/products/edmolift-tmh-10000/01.webp",
+"thumb": "assets/products/edmolift-tmh-10000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\267_Edmolift Horizontal Double Scissor Lift Table TMH 10000\\TMH 10000.pdf",
+"dst": "assets/datasheets/edmolift-tmh-10000/tmh-10000.pdf"
+},
+{
+"src": "Scissor Lifts\\264_Edmolift Horizontal Double Scissor Lift Table TMH 3000\\Edmolift Horizontal Double Scissor Lift Table TMH 3000_01.jpg",
+"dst": "assets/products/edmolift-tbh-4000/01.webp",
+"thumb": "assets/products/edmolift-tbh-4000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\264_Edmolift Horizontal Double Scissor Lift Table TMH 3000\\TMH_3000_2018-06-06.pdf",
+"dst": "assets/datasheets/edmolift-tbh-4000/tmh-3000-2018-06-06.pdf"
+},
+{
+"src": "Scissor Lifts\\266_Edmolift Horizontal Double Scissor Lift Table TMH 6000\\Edmolift Horizontal Double Scissor Lift Table TMH 6000_01.jpg",
+"dst": "assets/products/edmolift-tmh-6000/01.webp",
+"thumb": "assets/products/edmolift-tmh-6000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\266_Edmolift Horizontal Double Scissor Lift Table TMH 6000\\TMH_6000_2018-06-06.pdf",
+"dst": "assets/datasheets/edmolift-tmh-6000/tmh-6000-2018-06-06.pdf"
+},
+{
+"src": "Scissor Lifts\\284_Edmolift Lift Trolley TZD 203\\Edmolift Lift Trolley TZD 203_01.jpg",
+"dst": "assets/products/edmolift-tzd-203/01.webp",
+"thumb": "assets/products/edmolift-tzd-203/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\284_Edmolift Lift Trolley TZD 203\\Edmolift Lift Trolley TZD 203_02.jpg",
+"dst": "assets/products/edmolift-tzd-203/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\284_Edmolift Lift Trolley TZD 203\\Edmolift Lift Trolley TZD 203_03.jpg",
+"dst": "assets/products/edmolift-tzd-203/03.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\284_Edmolift Lift Trolley TZD 203\\Edmolift Lift Trolley TZD 203_04.jpg",
+"dst": "assets/products/edmolift-tzd-203/04.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\284_Edmolift Lift Trolley TZD 203\\Edmolift Lift Trolley TZD 203_05.jpg",
+"dst": "assets/products/edmolift-tzd-203/05.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\284_Edmolift Lift Trolley TZD 203\\Edmolift Lift Trolley TZD 203_06.jpg",
+"dst": "assets/products/edmolift-tzd-203/06.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\284_Edmolift Lift Trolley TZD 203\\TZD_203_2018-07-05.pdf",
+"dst": "assets/datasheets/edmolift-tzd-203/tzd-203-2018-07-05.pdf"
+},
+{
+"src": "Scissor Lifts\\286_Edmolift Lift Trolley TZD 203B\\Edmolift Lift Trolley TZD 203B_01.jpg",
+"dst": "assets/products/edmolift-tzd-203b/01.webp",
+"thumb": "assets/products/edmolift-tzd-203b/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\286_Edmolift Lift Trolley TZD 203B\\TZD_203B_2018-07-05.pdf",
+"dst": "assets/datasheets/edmolift-tzd-203b/tzd-203b-2018-07-05.pdf"
+},
+{
+"src": "Scissor Lifts\\282_Edmolift Low Profile Lift Table TCL 1000\\Edmolift Low Profile Lift Table TCL 1000_01.jpg",
+"dst": "assets/products/edmolift-tcl-1000/01.webp",
+"thumb": "assets/products/edmolift-tcl-1000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\282_Edmolift Low Profile Lift Table TCL 1000\\Edmolift Low Profile Lift Table TCL 1000_02.jpg",
+"dst": "assets/products/edmolift-tcl-1000/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\282_Edmolift Low Profile Lift Table TCL 1000\\Edmolift Low Profile Lift Table TCL 1000_03.jpg",
+"dst": "assets/products/edmolift-tcl-1000/03.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\282_Edmolift Low Profile Lift Table TCL 1000\\Edmolift Low Profile Lift Table TCL 1000_04.jpg",
+"dst": "assets/products/edmolift-tcl-1000/04.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\282_Edmolift Low Profile Lift Table TCL 1000\\Edmolift Low Profile Lift Table TCL 1000_05.jpg",
+"dst": "assets/products/edmolift-tcl-1000/05.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\282_Edmolift Low Profile Lift Table TCL 1000\\Edmolift Low Profile Lift Table TCL 1000_06.jpg",
+"dst": "assets/products/edmolift-tcl-1000/06.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\282_Edmolift Low Profile Lift Table TCL 1000\\Edmolift Low Profile Lift Table TCL 1000_07.jpg",
+"dst": "assets/products/edmolift-tcl-1000/07.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\282_Edmolift Low Profile Lift Table TCL 1000\\TCL_1000_2018-06-13.pdf",
+"dst": "assets/datasheets/edmolift-tcl-1000/tcl-1000-2018-06-13.pdf"
+},
+{
+"src": "Scissor Lifts\\281_Edmolift Low Profile Lift Table TCR 500\\Edmolift Low Profile Lift Table TCR 500_01.jpg",
+"dst": "assets/products/edmolift-tcr-500/01.webp",
+"thumb": "assets/products/edmolift-tcr-500/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\281_Edmolift Low Profile Lift Table TCR 500\\Edmolift Low Profile Lift Table TCR 500_02.jpg",
+"dst": "assets/products/edmolift-tcr-500/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\281_Edmolift Low Profile Lift Table TCR 500\\Edmolift Low Profile Lift Table TCR 500_03.jpg",
+"dst": "assets/products/edmolift-tcr-500/03.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\281_Edmolift Low Profile Lift Table TCR 500\\Edmolift Low Profile Lift Table TCR 500_04.jpg",
+"dst": "assets/products/edmolift-tcr-500/04.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\281_Edmolift Low Profile Lift Table TCR 500\\Edmolift Low Profile Lift Table TCR 500_05.jpg",
+"dst": "assets/products/edmolift-tcr-500/05.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\281_Edmolift Low Profile Lift Table TCR 500\\Edmolift Low Profile Lift Table TCR 500_06.jpg",
+"dst": "assets/products/edmolift-tcr-500/06.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\285_Edmolift Scissor Lift Trolley CZ 203\\Edmolift Scissor Lift Trolley CZ 203_01.jpg",
+"dst": "assets/products/edmolift-cz-203/01.webp",
+"thumb": "assets/products/edmolift-cz-203/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\285_Edmolift Scissor Lift Trolley CZ 203\\CZ_203_2018-07-05.pdf",
+"dst": "assets/datasheets/edmolift-cz-203/cz-203-2018-07-05.pdf"
+},
+{
+"src": "Scissor Lifts\\206_Edmolift Single Scissor Car Lift Table TF 3000\\Edmolift Single Scissor Car Lift Table TF 3000_01.jpg",
+"dst": "assets/products/edmolift-tf-3000/01.webp",
+"thumb": "assets/products/edmolift-tf-3000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\206_Edmolift Single Scissor Car Lift Table TF 3000\\TF_3000_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-tf-3000/tf-3000-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\115_Edmolift Single Scissor Lift Table CB 1200\\Edmolift Single Scissor Lift Table CB 1200_01.jpg",
+"dst": "assets/products/edmolift-cb-1200/01.webp",
+"thumb": "assets/products/edmolift-cb-1200/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\115_Edmolift Single Scissor Lift Table CB 1200\\CB_1200_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-cb-1200/cb-1200-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\113_Edmolift Single Scissor Lift Table CB 1500\\Edmolift Single Scissor Lift Table CB 1500_01.jpg",
+"dst": "assets/products/edmolift-cb-1500/01.webp",
+"thumb": "assets/products/edmolift-cb-1500/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\113_Edmolift Single Scissor Lift Table CB 1500\\CB_1500_2020-3-23.pdf",
+"dst": "assets/datasheets/edmolift-cb-1500/cb-1500-2020-3-23.pdf"
+},
+{
+"src": "Scissor Lifts\\74_Edmolift Single Scissor Lift Table CL 2000\\Edmolift Single Scissor Lift Table CL 2000_01.jpg",
+"dst": "assets/products/edmolift-cl-2000/01.webp",
+"thumb": "assets/products/edmolift-cl-2000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\74_Edmolift Single Scissor Lift Table CL 2000\\CL_2000_2020-3-23.pdf",
+"dst": "assets/datasheets/edmolift-cl-2000/cl-2000-2020-3-23.pdf"
+},
+{
+"src": "Scissor Lifts\\112_Edmolift Single Scissor Lift Table CL 2000B\\Edmolift Single Scissor Lift Table CL 2000B_01.jpg",
+"dst": "assets/products/edmolift-cl-200b/01.webp",
+"thumb": "assets/products/edmolift-cl-200b/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\112_Edmolift Single Scissor Lift Table CL 2000B\\CL_2000B_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-cl-200b/cl-2000b-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\124_Edmolift Single Scissor Lift Table CR 1000\\Edmolift Single Scissor Lift Table CR 1000_01.jpg",
+"dst": "assets/products/edmolift-cr-1000/01.webp",
+"thumb": "assets/products/edmolift-cr-1000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\117_Edmolift Single Scissor Lift Table CR 500\\Edmolift Single Scissor Lift Table CR 500_01.jpg",
+"dst": "assets/products/edmolift-cr-500/01.webp",
+"thumb": "assets/products/edmolift-cr-500/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\117_Edmolift Single Scissor Lift Table CR 500\\CR_500_2018-01-05.pdf",
+"dst": "assets/datasheets/edmolift-cr-500/cr-500-2018-01-05.pdf"
+},
+{
+"src": "Scissor Lifts\\83_Edmolift Single Scissor Lift Table TA 1000\\Edmolift Single Scissor Lift Table TA 1000_01.jpg",
+"dst": "assets/products/edmolift-ta-1000/01.webp",
+"thumb": "assets/products/edmolift-ta-1000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\83_Edmolift Single Scissor Lift Table TA 1000\\TA_1000_2020-3-23.pdf",
+"dst": "assets/datasheets/edmolift-ta-1000/ta-1000-2020-3-23.pdf"
+},
+{
+"src": "Scissor Lifts\\95_Edmolift Single Scissor Lift Table TA 2000\\Edmolift Single Scissor Lift Table TA 2000_01.jpg",
+"dst": "assets/products/edmolift-ta-2000/01.webp",
+"thumb": "assets/products/edmolift-ta-2000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\95_Edmolift Single Scissor Lift Table TA 2000\\TA_2000_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-ta-2000/ta-2000-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\100_Edmolift Single Scissor Lift Table TA 4000\\Edmolift Single Scissor Lift Table TA 4000_01.jpg",
+"dst": "assets/products/edmolift-ta-4000/01.webp",
+"thumb": "assets/products/edmolift-ta-4000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\100_Edmolift Single Scissor Lift Table TA 4000\\TA_4000_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-ta-4000/ta-4000-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\110_Edmolift Single Scissor Lift Table TB 2000\\Edmolift Single Scissor Lift Table TB 2000_01.jpg",
+"dst": "assets/products/edmolift-tb-2000/01.webp",
+"thumb": "assets/products/edmolift-tb-2000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\110_Edmolift Single Scissor Lift Table TB 2000\\TB_2000_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-tb-2000/tb-2000-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\111_Edmolift Single Scissor Lift Table TB 2000B\\Edmolift Single Scissor Lift Table TB 2000B_01.jpg",
+"dst": "assets/products/edmolift-tb-2000b/01.webp",
+"thumb": "assets/products/edmolift-tb-2000b/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\111_Edmolift Single Scissor Lift Table TB 2000B\\TB_2000B_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-tb-2000b/tb-2000b-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\116_Edmolift Single Scissor Lift Table TL 1000\\Edmolift Single Scissor Lift Table TL 1000_01.jpg",
+"dst": "assets/products/edmolift-tl-1000/01.webp",
+"thumb": "assets/products/edmolift-tl-1000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\116_Edmolift Single Scissor Lift Table TL 1000\\TL_1000_2018-01-05.pdf",
+"dst": "assets/datasheets/edmolift-tl-1000/tl-1000-2018-01-05.pdf"
+},
+{
+"src": "Scissor Lifts\\94_Edmolift Single Scissor Lift Table TL 1000B\\Edmolift Single Scissor Lift Table TL 1000B_01.jpg",
+"dst": "assets/products/edmolift-tl-1000b/01.webp",
+"thumb": "assets/products/edmolift-tl-1000b/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\94_Edmolift Single Scissor Lift Table TL 1000B\\TL_1001B_2018-01-05.pdf",
+"dst": "assets/datasheets/edmolift-tl-1000b/tl-1001b-2018-01-05.pdf"
+},
+{
+"src": "Scissor Lifts\\81_Edmolift Single Scissor Lift Table TL 1000H\\Edmolift Single Scissor Lift Table TL 1000H_01.jpg",
+"dst": "assets/products/edmolift-tl-1001h/01.webp",
+"thumb": "assets/products/edmolift-tl-1001h/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\81_Edmolift Single Scissor Lift Table TL 1000H\\TL_1000H_2020-3-23.pdf",
+"dst": "assets/datasheets/edmolift-tl-1001h/tl-1000h-2020-3-23.pdf"
+},
+{
+"src": "Scissor Lifts\\120_Edmolift Single Scissor Lift Table TL 1000XB\\Edmolift Single Scissor Lift Table TL 1000XB_01.jpg",
+"dst": "assets/products/edmolift-tl-1000xb/01.webp",
+"thumb": "assets/products/edmolift-tl-1000xb/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\80_Edmolift Single Scissor Lift Table TL 1001B\\Edmolift Single Scissor Lift Table TL 1001B_01.jpg",
+"dst": "assets/products/edmolift-tl-1001b/01.webp",
+"thumb": "assets/products/edmolift-tl-1001b/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\80_Edmolift Single Scissor Lift Table TL 1001B\\Edmolift Single Scissor Lift Table TL 1001B_02.jpg",
+"dst": "assets/products/edmolift-tl-1001b/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\80_Edmolift Single Scissor Lift Table TL 1001B\\TL_1001B_2020-3-23.pdf",
+"dst": "assets/datasheets/edmolift-tl-1001b/tl-1001b-2020-3-23.pdf"
+},
+{
+"src": "Scissor Lifts\\127_Edmolift Single Scissor Lift Table TL 2000\\Edmolift Single Scissor Lift Table TL 2000_01.jpg",
+"dst": "assets/products/edmolift-tl-2000/01.webp",
+"thumb": "assets/products/edmolift-tl-2000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\127_Edmolift Single Scissor Lift Table TL 2000\\TL_2000_2018-01-05.pdf",
+"dst": "assets/datasheets/edmolift-tl-2000/tl-2000-2018-01-05.pdf"
+},
+{
+"src": "Scissor Lifts\\166_Edmolift Single Scissor Lift Table TL 2000XB\\Edmolift Single Scissor Lift Table TL 2000XB_01.jpg",
+"dst": "assets/products/edmolift-tl-2000xb/01.webp",
+"thumb": "assets/products/edmolift-tl-2000xb/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\128_Edmolift Single Scissor Lift Table TL 3000\\Edmolift Single Scissor Lift Table TL 3000_01.jpg",
+"dst": "assets/products/edmolift-tl-3000/01.webp",
+"thumb": "assets/products/edmolift-tl-3000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\128_Edmolift Single Scissor Lift Table TL 3000\\TL_3000_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-tl-3000/tl-3000-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\87_Edmolift Single Scissor Lift Table TM 1000\\Edmolift Single Scissor Lift Table TM 1000_01.jpg",
+"dst": "assets/products/edmolift-tm-1000/01.webp",
+"thumb": "assets/products/edmolift-tm-1000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\90_Edmolift Single Scissor Lift Table TM 1500\\Edmolift Single Scissor Lift Table TM 1500_01.jpg",
+"dst": "assets/products/edmolift-tm-1500/01.webp",
+"thumb": "assets/products/edmolift-tm-1500/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\90_Edmolift Single Scissor Lift Table TM 1500\\TM_1500_2020-3-23.pdf",
+"dst": "assets/datasheets/edmolift-tm-1500/tm-1500-2020-3-23.pdf"
+},
+{
+"src": "Scissor Lifts\\211_Edmolift Single Scissor Lift Table TM 1500B\\Edmolift Single Scissor Lift Table TM 1500B_01.jpg",
+"dst": "assets/products/edmolift-tm-1500b/01.webp",
+"thumb": "assets/products/edmolift-tm-1500b/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\211_Edmolift Single Scissor Lift Table TM 1500B\\TM_1500B_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-tm-1500b/tm-1500b-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\129_Edmolift Single Scissor Lift Table TM 3000\\Edmolift Single Scissor Lift Table TM 3000_01.jpg",
+"dst": "assets/products/edmolift-tm-3000/01.webp",
+"thumb": "assets/products/edmolift-tm-3000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\129_Edmolift Single Scissor Lift Table TM 3000\\TM_3000_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-tm-3000/tm-3000-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\140_Edmolift Single Scissor Lift Table TM 6000\\Edmolift Single Scissor Lift Table TM 6000_01.jpg",
+"dst": "assets/products/edmolift-tm-6000/01.webp",
+"thumb": "assets/products/edmolift-tm-6000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\140_Edmolift Single Scissor Lift Table TM 6000\\TM_6000_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-tm-6000/tm-6000-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\204_Edmolift Single Scissor Lift Table TO 4000\\Edmolift Single Scissor Lift Table TO 4000_01.jpg",
+"dst": "assets/products/edmolift-to-4000/01.webp",
+"thumb": "assets/products/edmolift-to-4000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\204_Edmolift Single Scissor Lift Table TO 4000\\Edmolift Single Scissor Lift Table TO 4000_02.jpg",
+"dst": "assets/products/edmolift-to-4000/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\204_Edmolift Single Scissor Lift Table TO 4000\\Edmolift Single Scissor Lift Table TO 4000_03.jpg",
+"dst": "assets/products/edmolift-to-4000/03.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\204_Edmolift Single Scissor Lift Table TO 4000\\TO_4000_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-to-4000/to-4000-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\208_Edmolift Single Scissor Lift Table TP 3000\\Edmolift Single Scissor Lift Table TP 3000_01.jpg",
+"dst": "assets/products/edmolift-tp-3000/01.webp",
+"thumb": "assets/products/edmolift-tp-3000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\208_Edmolift Single Scissor Lift Table TP 3000\\TP 3000.pdf",
+"dst": "assets/datasheets/edmolift-tp-3000/tp-3000.pdf"
+},
+{
+"src": "Scissor Lifts\\93_Edmolift Single Scissor Lift Table TP 6000\\Edmolift Single Scissor Lift Table TP 6000_01.jpg",
+"dst": "assets/products/edmolift-tp-6000/01.webp",
+"thumb": "assets/products/edmolift-tp-6000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\93_Edmolift Single Scissor Lift Table TP 6000\\TP_6000_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-tp-6000/tp-6000-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\118_Edmolift Single Scissor Lift Table TR 1002\\Edmolift Single Scissor Lift Table TR 1002_01.jpg",
+"dst": "assets/products/edmolift-tr-1002/01.webp",
+"thumb": "assets/products/edmolift-tr-1002/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\118_Edmolift Single Scissor Lift Table TR 1002\\Edmolift Single Scissor Lift Table TR 1002_02.jpg",
+"dst": "assets/products/edmolift-tr-1002/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\118_Edmolift Single Scissor Lift Table TR 1002\\TR_1002_2018-01-05.pdf",
+"dst": "assets/datasheets/edmolift-tr-1002/tr-1002-2018-01-05.pdf"
+},
+{
+"src": "Scissor Lifts\\121_Edmolift Single Scissor Lift Table TR 501\\Edmolift Single Scissor Lift Table TR 501_01.jpg",
+"dst": "assets/products/edmolift-tr-501/01.webp",
+"thumb": "assets/products/edmolift-tr-501/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\121_Edmolift Single Scissor Lift Table TR 501\\Edmolift Single Scissor Lift Table TR 501_02.jpg",
+"dst": "assets/products/edmolift-tr-501/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\121_Edmolift Single Scissor Lift Table TR 501\\TR_501_2018-01-05.pdf",
+"dst": "assets/datasheets/edmolift-tr-501/tr-501-2018-01-05.pdf"
+},
+{
+"src": "Scissor Lifts\\97_Edmolift Single Scissor Lift Table TS 2001\\Edmolift Single Scissor Lift Table TS 2001_01.jpg",
+"dst": "assets/products/edmolift-ts-2001/01.webp",
+"thumb": "assets/products/edmolift-ts-2001/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\97_Edmolift Single Scissor Lift Table TS 2001\\Edmolift Single Scissor Lift Table TS 2001_02.jpg",
+"dst": "assets/products/edmolift-ts-2001/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\97_Edmolift Single Scissor Lift Table TS 2001\\Edmolift Single Scissor Lift Table TS 2001_03.jpg",
+"dst": "assets/products/edmolift-ts-2001/03.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\97_Edmolift Single Scissor Lift Table TS 2001\\Edmolift Single Scissor Lift Table TS 2001_04.jpg",
+"dst": "assets/products/edmolift-ts-2001/04.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\97_Edmolift Single Scissor Lift Table TS 2001\\TS_2001_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-ts-2001/ts-2001-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\96_Edmolift Single Scissor Lift Table TS 2001B\\Edmolift Single Scissor Lift Table TS 2001B_01.jpg",
+"dst": "assets/products/edmolift-ts-2001b/01.webp",
+"thumb": "assets/products/edmolift-ts-2001b/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\96_Edmolift Single Scissor Lift Table TS 2001B\\TS_2001B_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-ts-2001b/ts-2001b-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\103_Edmolift Single Scissor Lift Table TS 4000\\Edmolift Single Scissor Lift Table TS 4000_01.jpg",
+"dst": "assets/products/edmolift-ts-4000/01.webp",
+"thumb": "assets/products/edmolift-ts-4000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\103_Edmolift Single Scissor Lift Table TS 4000\\Edmolift Single Scissor Lift Table TS 4000_02.jpg",
+"dst": "assets/products/edmolift-ts-4000/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\103_Edmolift Single Scissor Lift Table TS 4000\\TS_4000_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-ts-4000/ts-4000-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\104_Edmolift Single Scissor Lift Table TS 4000B\\Edmolift Single Scissor Lift Table TS 4000B_01.jpg",
+"dst": "assets/products/edmolift-ts-4000b/01.webp",
+"thumb": "assets/products/edmolift-ts-4000b/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\104_Edmolift Single Scissor Lift Table TS 4000B\\TS_4000B_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-ts-4000b/ts-4000b-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\180_Edmolift Single Scissor Lift Table TT 3000\\Edmolift Single Scissor Lift Table TT 3000_01.jpg",
+"dst": "assets/products/edmolift-tt-3000/01.webp",
+"thumb": "assets/products/edmolift-tt-3000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\180_Edmolift Single Scissor Lift Table TT 3000\\TT_3000_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-tt-3000/tt-3000-2018-01-08.pdf"
+},
+{
+"src": "Scissor Lifts\\130_Edmolift Single Scissor Lift Table TT 6000\\Edmolift Single Scissor Lift Table TT 6000_01.jpg",
+"dst": "assets/products/edmolift-tt-6000/01.webp",
+"thumb": "assets/products/edmolift-tt-6000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\626_Edmolift Single Scissor Lift Table TX 4000\\Edmolift Single Scissor Lift Table TX 4000_01.jpg",
+"dst": "assets/products/edmolift-tx-4000/01.webp",
+"thumb": "assets/products/edmolift-tx-4000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\92_Edmolift Stainless Steel Lift Table TL 1000SS\\Edmolift Stainless Steel Lift Table TL 1000SS_01.jpg",
+"dst": "assets/products/edmolift-tl-1000ss/01.webp",
+"thumb": "assets/products/edmolift-tl-1000ss/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\92_Edmolift Stainless Steel Lift Table TL 1000SS\\TL_1000SS_2018-01-06.pdf",
+"dst": "assets/datasheets/edmolift-tl-1000ss/tl-1000ss-2018-01-06.pdf"
+},
+{
+"src": "Scissor Lifts\\293_Edmolift Stainless Steel Work Positioner WP 70 SS\\Edmolift Stainless Steel Work Positioner WP 70 SS_01.jpg",
+"dst": "assets/products/edmolift-wp-70-ss/01.webp",
+"thumb": "assets/products/edmolift-wp-70-ss/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\293_Edmolift Stainless Steel Work Positioner WP 70 SS\\Edmolift Stainless Steel Work Positioner WP 70 SS_02.jpg",
+"dst": "assets/products/edmolift-wp-70-ss/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\293_Edmolift Stainless Steel Work Positioner WP 70 SS\\Edmolift Stainless Steel Work Positioner WP 70 SS_03.jpg",
+"dst": "assets/products/edmolift-wp-70-ss/03.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\293_Edmolift Stainless Steel Work Positioner WP 70 SS\\WP_70_SS_2018-06-15.pdf",
+"dst": "assets/datasheets/edmolift-wp-70-ss/wp-70-ss-2018-06-15.pdf"
+},
+{
+"src": "Scissor Lifts\\299_Edmolift Stainless Steel Work Positioner WP 70EM SS\\Edmolift Stainless Steel Work Positioner WP 70EM SS_01.jpg",
+"dst": "assets/products/edmolift-wp-70em-ss/01.webp",
+"thumb": "assets/products/edmolift-wp-70em-ss/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\299_Edmolift Stainless Steel Work Positioner WP 70EM SS\\WP_70EM_SS_2018-06-15.pdf",
+"dst": "assets/datasheets/edmolift-wp-70em-ss/wp-70em-ss-2018-06-15.pdf"
+},
+{
+"src": "Scissor Lifts\\292_Edmolift Stainless Steel Work Positioner WP 70S SS\\Edmolift Stainless Steel Work Positioner WP 70S SS_01.jpg",
+"dst": "assets/products/edmolift-wp-70s-ss/01.webp",
+"thumb": "assets/products/edmolift-wp-70s-ss/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\292_Edmolift Stainless Steel Work Positioner WP 70S SS\\WP_70S_SS_2018-06-15.pdf",
+"dst": "assets/datasheets/edmolift-wp-70s-ss/wp-70s-ss-2018-06-15.pdf"
+},
+{
+"src": "Scissor Lifts\\283_Edmolift Truck Loader TTV 2\\Edmolift Truck Loader TTV 2_01.jpg",
+"dst": "assets/products/edmolift-ttv-2/01.webp",
+"thumb": "assets/products/edmolift-ttv-2/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\283_Edmolift Truck Loader TTV 2\\Edmolift Truck Loader TTV 2_02.jpg",
+"dst": "assets/products/edmolift-ttv-2/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\283_Edmolift Truck Loader TTV 2\\TTV_2_2018-06-13.pdf",
+"dst": "assets/datasheets/edmolift-ttv-2/ttv-2-2018-06-13.pdf"
+},
+{
+"src": "Scissor Lifts\\241_Edmolift Vertical Double Scissor Lift Table CLD 1500\\Edmolift Vertical Double Scissor Lift Table CLD 1500_01.jpg",
+"dst": "assets/products/edmolift-cld-1500/01.webp",
+"thumb": "assets/products/edmolift-cld-1500/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\241_Edmolift Vertical Double Scissor Lift Table CLD 1500\\Edmolift Vertical Double Scissor Lift Table CLD 1500_02.jpg",
+"dst": "assets/products/edmolift-cld-1500/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\241_Edmolift Vertical Double Scissor Lift Table CLD 1500\\CLD_1500_2018-01-12.pdf",
+"dst": "assets/datasheets/edmolift-cld-1500/cld-1500-2018-01-12.pdf"
+},
+{
+"src": "Scissor Lifts\\256_Edmolift Vertical Double Scissor Lift Table CRD 200\\Edmolift Vertical Double Scissor Lift Table CRD 200_01.jpg",
+"dst": "assets/products/edmolift-crd-200/01.webp",
+"thumb": "assets/products/edmolift-crd-200/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\256_Edmolift Vertical Double Scissor Lift Table CRD 200\\CRD_200_2018-01-12.pdf",
+"dst": "assets/datasheets/edmolift-crd-200/crd-200-2018-01-12.pdf"
+},
+{
+"src": "Scissor Lifts\\244_Edmolift Vertical Double Scissor Lift Table TAD 2000\\Edmolift Vertical Double Scissor Lift Table TAD 2000_01.jpg",
+"dst": "assets/products/edmolift-tad-2000/01.webp",
+"thumb": "assets/products/edmolift-tad-2000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\242_Edmolift Vertical Double Scissor Lift Table TBD 2000\\Edmolift Vertical Double Scissor Lift Table TBD 2000_01.jpg",
+"dst": "assets/products/edmolift-tbd-2000/01.webp",
+"thumb": "assets/products/edmolift-tbd-2000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\254_Edmolift Vertical Double Scissor Lift Table TFD 4000\\Edmolift Vertical Double Scissor Lift Table TFD 4000_01.jpg",
+"dst": "assets/products/edmolift-tfd-4000/01.webp",
+"thumb": "assets/products/edmolift-tfd-4000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\254_Edmolift Vertical Double Scissor Lift Table TFD 4000\\TFD_4000_2018-06-06.pdf",
+"dst": "assets/datasheets/edmolift-tfd-4000/tfd-4000-2018-06-06.pdf"
+},
+{
+"src": "Scissor Lifts\\240_Edmolift Vertical Double Scissor Lift Table TLD 1000\\Edmolift Vertical Double Scissor Lift Table TLD 1000_01.jpg",
+"dst": "assets/products/edmolift-tld-1000/01.webp",
+"thumb": "assets/products/edmolift-tld-1000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\214_Edmolift Vertical Double Scissor Lift Table TLD 1000XB\\Edmolift Vertical Double Scissor Lift Table TLD 1000XB_01.jpg",
+"dst": "assets/products/edmolift-tld-1000xb/01.webp",
+"thumb": "assets/products/edmolift-tld-1000xb/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\214_Edmolift Vertical Double Scissor Lift Table TLD 1000XB\\TLD_1000XB_2018-01-12.pdf",
+"dst": "assets/datasheets/edmolift-tld-1000xb/tld-1000xb-2018-01-12.pdf"
+},
+{
+"src": "Scissor Lifts\\212_Edmolift Vertical Double Scissor Lift Table TLD 2000\\Edmolift Vertical Double Scissor Lift Table TLD 2000_01.jpg",
+"dst": "assets/products/edmolift-tld-2000/01.webp",
+"thumb": "assets/products/edmolift-tld-2000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\212_Edmolift Vertical Double Scissor Lift Table TLD 2000\\TLD_2000_2020-3-24.pdf",
+"dst": "assets/datasheets/edmolift-tld-2000/tld-2000-2020-3-24.pdf"
+},
+{
+"src": "Scissor Lifts\\246_Edmolift Vertical Double Scissor Lift Table TMD 1500\\Edmolift Vertical Double Scissor Lift Table TMD 1500_01.jpg",
+"dst": "assets/products/edmolift-tmd-1500/01.webp",
+"thumb": "assets/products/edmolift-tmd-1500/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\247_Edmolift Vertical Double Scissor Lift Table TMD 3000\\Edmolift Vertical Double Scissor Lift Table TMD 3000_01.jpg",
+"dst": "assets/products/edmolift-tmd-3000/01.webp",
+"thumb": "assets/products/edmolift-tmd-3000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\247_Edmolift Vertical Double Scissor Lift Table TMD 3000\\TMD_3000_2018-06-05.pdf",
+"dst": "assets/datasheets/edmolift-tmd-3000/tmd-3000-2018-06-05.pdf"
+},
+{
+"src": "Scissor Lifts\\251_Edmolift Vertical Double Scissor Lift Table TPD 3000\\Edmolift Vertical Double Scissor Lift Table TPD 3000_01.jpg",
+"dst": "assets/products/edmolift-tpd-3000/01.webp",
+"thumb": "assets/products/edmolift-tpd-3000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\251_Edmolift Vertical Double Scissor Lift Table TPD 3000\\TPD_3000_2018-06-06.pdf",
+"dst": "assets/datasheets/edmolift-tpd-3000/tpd-3000-2018-06-06.pdf"
+},
+{
+"src": "Scissor Lifts\\257_Edmolift Vertical Double Scissor Lift Table TRD 500\\Edmolift Vertical Double Scissor Lift Table TRD 500_01.jpg",
+"dst": "assets/products/edmolift-trd-500/01.webp",
+"thumb": "assets/products/edmolift-trd-500/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\257_Edmolift Vertical Double Scissor Lift Table TRD 500\\TRD_500_2018-01-12.pdf",
+"dst": "assets/datasheets/edmolift-trd-500/trd-500-2018-01-12.pdf"
+},
+{
+"src": "Scissor Lifts\\239_Edmolift Vertical Double Scissor Lift Table TSD 1500\\Edmolift Vertical Double Scissor Lift Table TSD 1500_01.jpg",
+"dst": "assets/products/edmolift-tsd-1500/01.webp",
+"thumb": "assets/products/edmolift-tsd-1500/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\239_Edmolift Vertical Double Scissor Lift Table TSD 1500\\TSD 1500.pdf",
+"dst": "assets/datasheets/edmolift-tsd-1500/tsd-1500.pdf"
+},
+{
+"src": "Scissor Lifts\\250_Edmolift Vertical Double Scissor Lift Table TTD 3000\\Edmolift Vertical Double Scissor Lift Table TTD 3000_01.jpg",
+"dst": "assets/products/edmolift-ttd-3000/01.webp",
+"thumb": "assets/products/edmolift-ttd-3000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\250_Edmolift Vertical Double Scissor Lift Table TTD 3000\\TTD_3000_2018-06-05 (1).pdf",
+"dst": "assets/datasheets/edmolift-ttd-3000/ttd-3000-2018-06-05-1.pdf"
+},
+{
+"src": "Scissor Lifts\\255_Edmolift Vertical Double Scissor Lift Table TTD 5000\\Edmolift Vertical Double Scissor Lift Table TTD 5000_01.jpg",
+"dst": "assets/products/edmolift-ttd-5000/01.webp",
+"thumb": "assets/products/edmolift-ttd-5000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\255_Edmolift Vertical Double Scissor Lift Table TTD 5000\\TTD_5000_2018-06-05.pdf",
+"dst": "assets/datasheets/edmolift-ttd-5000/ttd-5000-2018-06-05.pdf"
+},
+{
+"src": "Scissor Lifts\\253_Edmolift Vertical Double Scissor Lift Table TXD 4000\\Edmolift Vertical Double Scissor Lift Table TXD 4000_01.jpg",
+"dst": "assets/products/edmolift-txd-4000/01.webp",
+"thumb": "assets/products/edmolift-txd-4000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\253_Edmolift Vertical Double Scissor Lift Table TXD 4000\\Edmolift Vertical Double Scissor Lift Table TXD 4000_02.jpg",
+"dst": "assets/products/edmolift-txd-4000/02.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\253_Edmolift Vertical Double Scissor Lift Table TXD 4000\\Edmolift Vertical Double Scissor Lift Table TXD 4000_03.jpg",
+"dst": "assets/products/edmolift-txd-4000/03.webp",
+"thumb": ""
+},
+{
+"src": "Scissor Lifts\\253_Edmolift Vertical Double Scissor Lift Table TXD 4000\\TXD_4000_2018-06-06.pdf",
+"dst": "assets/datasheets/edmolift-txd-4000/txd-4000-2018-06-06.pdf"
+},
+{
+"src": "Scissor Lifts\\252_Edmolift Vertical Triple Scissor Lift Table TPT 4000\\Edmolift Vertical Triple Scissor Lift Table TPT 4000_01.jpg",
+"dst": "assets/products/edmolift-tpt-4000/01.webp",
+"thumb": "assets/products/edmolift-tpt-4000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\252_Edmolift Vertical Triple Scissor Lift Table TPT 4000\\TPT_4000_2018-06-06.pdf",
+"dst": "assets/datasheets/edmolift-tpt-4000/tpt-4000-2018-06-06.pdf"
+},
+{
+"src": "Scissor Lifts\\215_Edmolift Vertical Triple Scissor Lift Table TSQ 1000\\Edmolift Vertical Triple Scissor Lift Table TSQ 1000_01.jpg",
+"dst": "assets/products/edmolift-tsq-1000/01.webp",
+"thumb": "assets/products/edmolift-tsq-1000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\215_Edmolift Vertical Triple Scissor Lift Table TSQ 1000\\TSQ_1000_2018-06-05.pdf",
+"dst": "assets/datasheets/edmolift-tsq-1000/tsq-1000-2018-06-05.pdf"
+},
+{
+"src": "Scissor Lifts\\245_Edmolift Vertical Triple Scissor Lift Table TST 2000\\Edmolift Vertical Triple Scissor Lift Table TST 2000_01.jpg",
+"dst": "assets/products/edmolift-tst-2000/01.webp",
+"thumb": "assets/products/edmolift-tst-2000/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\245_Edmolift Vertical Triple Scissor Lift Table TST 2000\\TST 2000.pdf",
+"dst": "assets/datasheets/edmolift-tst-2000/tst-2000.pdf"
+},
+{
+"src": "Scissor Lifts\\298_Edmolift Work Positioner WP 70EM\\Edmolift Work Positioner WP 70EM_01.jpg",
+"dst": "assets/products/edmolift-wp-70em/01.webp",
+"thumb": "assets/products/edmolift-wp-70em/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\298_Edmolift Work Positioner WP 70EM\\WP_70EM_2018-06-15.pdf",
+"dst": "assets/datasheets/edmolift-wp-70em/wp-70em-2018-06-15.pdf"
+},
+{
+"src": "Scissor Lifts\\290_Edmolift Work Positioner WP 70S\\Edmolift Work Positioner WP 70S_01.jpg",
+"dst": "assets/products/edmolift-wp-70s/01.webp",
+"thumb": "assets/products/edmolift-wp-70s/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\290_Edmolift Work Positioner WP 70S\\WP_70S_2018-06-14.pdf",
+"dst": "assets/datasheets/edmolift-wp-70s/wp-70s-2018-06-14.pdf"
+},
+{
+"src": "Scissor Lifts\\304_Edmolift Work Positioner WP 90\\Edmolift Work Positioner WP 90_01.jpg",
+"dst": "assets/products/edmolift-wp-90/01.webp",
+"thumb": "assets/products/edmolift-wp-90/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\304_Edmolift Work Positioner WP 90\\WP_90_2018-06-15.pdf",
+"dst": "assets/datasheets/edmolift-wp-90/wp-90-2018-06-15.pdf"
+},
+{
+"src": "Scissor Lifts\\302_Edmolift Work Positioner WP 90EM\\Edmolift Work Positioner WP 90EM_01.jpg",
+"dst": "assets/products/edmolift-wp-90em/01.webp",
+"thumb": "assets/products/edmolift-wp-90em/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\302_Edmolift Work Positioner WP 90EM\\WP_90EM_2018-06-15.pdf",
+"dst": "assets/datasheets/edmolift-wp-90em/wp-90em-2018-06-15.pdf"
+},
+{
+"src": "Scissor Lifts\\300_Edmolift Work Positioner WP 90S\\Edmolift Work Positioner WP 90S_01.jpg",
+"dst": "assets/products/edmolift-wp-90s/01.webp",
+"thumb": "assets/products/edmolift-wp-90s/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\300_Edmolift Work Positioner WP 90S\\WP_90S_2018-06-15.pdf",
+"dst": "assets/datasheets/edmolift-wp-90s/wp-90s-2018-06-15.pdf"
+},
+{
+"src": "Scissor Lifts\\287_Edmolift Work Positioner WP70\\Edmolift Work Positioner WP70_01.jpg",
+"dst": "assets/products/edmolift-wp70/01.webp",
+"thumb": "assets/products/edmolift-wp70/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\287_Edmolift Work Positioner WP70\\WP_70_2018-06-14.pdf",
+"dst": "assets/datasheets/edmolift-wp70/wp-70-2018-06-14.pdf"
+},
+{
+"src": "Scissor Lifts\\48_Single Scissor Lift Table CB 1500B\\Single Scissor Lift Table CB 1500B_01.jpg",
+"dst": "assets/products/edmolift-cb-1500b/01.webp",
+"thumb": "assets/products/edmolift-cb-1500b/thumb.webp"
+},
+{
+"src": "Scissor Lifts\\48_Single Scissor Lift Table CB 1500B\\CB_1500B_2018-01-08.pdf",
+"dst": "assets/datasheets/edmolift-cb-1500b/cb-1500b-2018-01-08.pdf"
+},
+{
+"src": "Shaft Rubber Coupling\\540_Flender Backlash-Free Coupling BIPEX-S Elastomer Coupling\\Flender Backlash-Free Coupling BIPEX-S Elastomer Coupling_01.jpg",
+"dst": "assets/products/flender-bipex-s/01.webp",
+"thumb": "assets/products/flender-bipex-s/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\540_Flender Backlash-Free Coupling BIPEX-S Elastomer Coupling\\Flender Backlash-Free Coupling BIPEX-S Elastomer Coupling_02.jpg",
+"dst": "assets/products/flender-bipex-s/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\541_Flender Backlash-Free Coupling SIPEX Metal Below Coupling\\Flender Backlash-Free Coupling SIPEX Metal Below Coupling_01.jpg",
+"dst": "assets/products/flender-sipex/01.webp",
+"thumb": "assets/products/flender-sipex/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\541_Flender Backlash-Free Coupling SIPEX Metal Below Coupling\\Flender Backlash-Free Coupling SIPEX Metal Below Coupling_02.jpg",
+"dst": "assets/products/flender-sipex/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\531_Flender Flexible Coupling N-BIPEX Craw Coupling\\Flender Flexible Coupling N-BIPEX Craw Coupling_01.jpg",
+"dst": "assets/products/flender-n-bipex/01.webp",
+"thumb": "assets/products/flender-n-bipex/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\531_Flender Flexible Coupling N-BIPEX Craw Coupling\\Flender Flexible Coupling N-BIPEX Craw Coupling_02.jpg",
+"dst": "assets/products/flender-n-bipex/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\531_Flender Flexible Coupling N-BIPEX Craw Coupling\\Flender Flexible Coupling N-BIPEX Craw Coupling_03.jpg",
+"dst": "assets/products/flender-n-bipex/03.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\529_Flender Flexible Coupling N-EUPEX DS Pin Coupling\\Flender Flexible Coupling N-EUPEX DS Pin Coupling_01.jpg",
+"dst": "assets/products/flender-n-eupex-ds/01.webp",
+"thumb": "assets/products/flender-n-eupex-ds/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\529_Flender Flexible Coupling N-EUPEX DS Pin Coupling\\Flender Flexible Coupling N-EUPEX DS Pin Coupling_02.jpg",
+"dst": "assets/products/flender-n-eupex-ds/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\528_Flender Flexible Coupling N-EUPEX Pin Coupling\\Flender Flexible Coupling N-EUPEX Pin Coupling_01.jpg",
+"dst": "assets/products/flender-n-eupex/01.webp",
+"thumb": "assets/products/flender-n-eupex/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\528_Flender Flexible Coupling N-EUPEX Pin Coupling\\Flender Flexible Coupling N-EUPEX Pin Coupling_02.jpg",
+"dst": "assets/products/flender-n-eupex/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\528_Flender Flexible Coupling N-EUPEX Pin Coupling\\Flender Flexible Coupling N-EUPEX Pin Coupling_03.jpg",
+"dst": "assets/products/flender-n-eupex/03.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\530_Flender Flexible Coupling RUPEX Pin & Brush Coupling\\Flender Flexible Coupling RUPEX Pin & Brush Coupling_01.jpg",
+"dst": "assets/products/flender-rupex/01.webp",
+"thumb": "assets/products/flender-rupex/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\530_Flender Flexible Coupling RUPEX Pin & Brush Coupling\\Flender Flexible Coupling RUPEX Pin & Brush Coupling_02.jpg",
+"dst": "assets/products/flender-rupex/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\533_Flender Highly Flexible Coupling ELPEX Elastic Ring Coupling\\Flender Highly Flexible Coupling ELPEX Elastic Ring Coupling_01.jpg",
+"dst": "assets/products/flender-elpex/01.webp",
+"thumb": "assets/products/flender-elpex/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\533_Flender Highly Flexible Coupling ELPEX Elastic Ring Coupling\\Flender Highly Flexible Coupling ELPEX Elastic Ring Coupling_02.jpg",
+"dst": "assets/products/flender-elpex/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\534_Flender Highly Flexible Coupling ELPEX-B Rubber Tire Coupling\\Flender Highly Flexible Coupling ELPEX-B Rubber Tire Coupling_01.jpg",
+"dst": "assets/products/flender-elpex-b/01.webp",
+"thumb": "assets/products/flender-elpex-b/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\534_Flender Highly Flexible Coupling ELPEX-B Rubber Tire Coupling\\Flender Highly Flexible Coupling ELPEX-B Rubber Tire Coupling_02.jpg",
+"dst": "assets/products/flender-elpex-b/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\535_Flender Highly Flexible Coupling ELPEX-S Rubber Disk Coupling\\Flender Highly Flexible Coupling ELPEX-S Rubber Disk Coupling_01.jpg",
+"dst": "assets/products/flender-elpex-s/01.webp",
+"thumb": "assets/products/flender-elpex-s/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\535_Flender Highly Flexible Coupling ELPEX-S Rubber Disk Coupling\\Flender Highly Flexible Coupling ELPEX-S Rubber Disk Coupling_02.jpg",
+"dst": "assets/products/flender-elpex-s/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\542_Flender Hydrodynamic Coupling FLUDEX Fluid Coupling\\Flender Hydrodynamic Coupling FLUDEX Fluid Coupling_01.jpg",
+"dst": "assets/products/flender-fludex/01.webp",
+"thumb": "assets/products/flender-fludex/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\542_Flender Hydrodynamic Coupling FLUDEX Fluid Coupling\\Flender Hydrodynamic Coupling FLUDEX Fluid Coupling_02.jpg",
+"dst": "assets/products/flender-fludex/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\543_Flender Railway Coupling GKG Cardan Joint Coupling\\Flender Railway Coupling GKG Cardan Joint Coupling_01.jpg",
+"dst": "assets/products/flender-gkg/01.webp",
+"thumb": "assets/products/flender-gkg/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\543_Flender Railway Coupling GKG Cardan Joint Coupling\\Flender Railway Coupling GKG Cardan Joint Coupling_02.jpg",
+"dst": "assets/products/flender-gkg/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\544_Flender Railway Coupling LBK Link Coupling\\Flender Railway Coupling LBK Link Coupling_01.jpg",
+"dst": "assets/products/flender-lbk/01.webp",
+"thumb": "assets/products/flender-lbk/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\544_Flender Railway Coupling LBK Link Coupling\\Flender Railway Coupling LBK Link Coupling_02.jpg",
+"dst": "assets/products/flender-lbk/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\545_Flender Railway Coupling MBG Membrane Coupling\\Flender Railway Coupling MBG Membrane Coupling_01.jpg",
+"dst": "assets/products/flender-mbg/01.webp",
+"thumb": "assets/products/flender-mbg/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\545_Flender Railway Coupling MBG Membrane Coupling\\Flender Railway Coupling MBG Membrane Coupling_02.jpg",
+"dst": "assets/products/flender-mbg/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\546_Flender Railway Coupling ZBG Gear Coupling\\Flender Railway Coupling ZBG Gear Coupling_01.jpg",
+"dst": "assets/products/flender-zbg/01.webp",
+"thumb": "assets/products/flender-zbg/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\546_Flender Railway Coupling ZBG Gear Coupling\\Flender Railway Coupling ZBG Gear Coupling_02.jpg",
+"dst": "assets/products/flender-zbg/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\546_Flender Railway Coupling ZBG Gear Coupling\\Flender Railway Coupling ZBG Gear Coupling_03.jpg",
+"dst": "assets/products/flender-zbg/03.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\539_Flender Torsionally Rigid Coupling ARPEX ART Turbo Coupling\\Flender Torsionally Rigid Coupling ARPEX ART Turbo Coupling_01.jpg",
+"dst": "assets/products/flender-arpex-art/01.webp",
+"thumb": "assets/products/flender-arpex-art/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\539_Flender Torsionally Rigid Coupling ARPEX ART Turbo Coupling\\Flender Torsionally Rigid Coupling ARPEX ART Turbo Coupling_02.jpg",
+"dst": "assets/products/flender-arpex-art/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\539_Flender Torsionally Rigid Coupling ARPEX ART Turbo Coupling\\Flender Torsionally Rigid Coupling ARPEX ART Turbo Coupling_03.jpg",
+"dst": "assets/products/flender-arpex-art/03.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\538_Flender Torsionally Rigid Coupling N-ARPEX All-Steel Coupling\\Flender Torsionally Rigid Coupling N-ARPEX All-Steel Coupling_01.jpg",
+"dst": "assets/products/flender-n-arpex/01.webp",
+"thumb": "assets/products/flender-n-arpex/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\538_Flender Torsionally Rigid Coupling N-ARPEX All-Steel Coupling\\Flender Torsionally Rigid Coupling N-ARPEX All-Steel Coupling_02.jpg",
+"dst": "assets/products/flender-n-arpex/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\537_Flender Torsionally Rigid Coupling ZAPEX ZN Gear Coupling\\Flender Torsionally Rigid Coupling ZAPEX ZN Gear Coupling_01.jpg",
+"dst": "assets/products/flender-zapex-zn/01.webp",
+"thumb": "assets/products/flender-zapex-zn/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\537_Flender Torsionally Rigid Coupling ZAPEX ZN Gear Coupling\\Flender Torsionally Rigid Coupling ZAPEX ZN Gear Coupling_02.jpg",
+"dst": "assets/products/flender-zapex-zn/02.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\537_Flender Torsionally Rigid Coupling ZAPEX ZN Gear Coupling\\Flender Torsionally Rigid Coupling ZAPEX ZN Gear Coupling_03.jpg",
+"dst": "assets/products/flender-zapex-zn/03.webp",
+"thumb": ""
+},
+{
+"src": "Shaft Rubber Coupling\\536_Flender Torsionally Rigid Coupling ZAPEX ZW Gear Coupling\\Flender Torsionally Rigid Coupling ZAPEX ZW Gear Coupling_01.jpg",
+"dst": "assets/products/flender-zapex-zw/01.webp",
+"thumb": "assets/products/flender-zapex-zw/thumb.webp"
+},
+{
+"src": "Shaft Rubber Coupling\\536_Flender Torsionally Rigid Coupling ZAPEX ZW Gear Coupling\\Flender Torsionally Rigid Coupling ZAPEX ZW Gear Coupling_02.jpg",
+"dst": "assets/products/flender-zapex-zw/02.webp",
+"thumb": ""
+},
+{
+"src": "Surface Technology & Coating\\669_Makino Additive Manufacturing\\Makino Additive Manufacturing_01.jpg",
+"dst": "assets/products/makino-additive-manufacturing/01.webp",
+"thumb": "assets/products/makino-additive-manufacturing/thumb.webp"
+},
+{
+"src": "Surface Technology & Coating\\669_Makino Additive Manufacturing\\Makino Additive Manufacturing_02.jpg",
+"dst": "assets/products/makino-additive-manufacturing/02.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\358_Sugino Pump\\Sugino Pump_01.jpg",
+"dst": "assets/products/sugino-pump/01.webp",
+"thumb": "assets/products/sugino-pump/thumb.webp"
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\358_Sugino Pump\\Sugino Pump_02.jpg",
+"dst": "assets/products/sugino-pump/02.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\358_Sugino Pump\\Sugino Pump_03.jpg",
+"dst": "assets/products/sugino-pump/03.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\358_Sugino Pump\\Sugino Pump_04.jpg",
+"dst": "assets/products/sugino-pump/04.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\358_Sugino Pump\\Sugino - Pump 1.pdf",
+"dst": "assets/datasheets/sugino-pump/sugino-pump-1.pdf"
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\358_Sugino Pump\\Sugino - Pump 2.pdf",
+"dst": "assets/datasheets/sugino-pump/sugino-pump-2.pdf"
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\369_Sugino Reactor Cleaning Systems\\Sugino Reactor Cleaning Systems_01.jpg",
+"dst": "assets/products/sugino-rcs/01.webp",
+"thumb": "assets/products/sugino-rcs/thumb.webp"
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\369_Sugino Reactor Cleaning Systems\\Sugino Reactor Cleaning Systems_02.jpg",
+"dst": "assets/products/sugino-rcs/02.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\369_Sugino Reactor Cleaning Systems\\Sugino Reactor Cleaning Systems_03.jpg",
+"dst": "assets/products/sugino-rcs/03.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\369_Sugino Reactor Cleaning Systems\\Sugino Reactor Cleaning Systems_04.jpg",
+"dst": "assets/products/sugino-rcs/04.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\369_Sugino Reactor Cleaning Systems\\Sugino Reactor Cleaning Systems_05.jpg",
+"dst": "assets/products/sugino-rcs/05.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\369_Sugino Reactor Cleaning Systems\\Sugino Reactor Cleaning Systems_06.jpg",
+"dst": "assets/products/sugino-rcs/06.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\369_Sugino Reactor Cleaning Systems\\Sugino - Reactor Cleaning Sys.pdf",
+"dst": "assets/datasheets/sugino-rcs/sugino-reactor-cleaning-sys.pdf"
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\357_Sugino Tube Cleaning\\Sugino Tube Cleaning_01.jpg",
+"dst": "assets/products/sugino-tc-bg/01.webp",
+"thumb": "assets/products/sugino-tc-bg/thumb.webp"
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\357_Sugino Tube Cleaning\\Sugino Tube Cleaning_02.jpg",
+"dst": "assets/products/sugino-tc-bg/02.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\357_Sugino Tube Cleaning\\Sugino - Tube Cleaning.pdf",
+"dst": "assets/datasheets/sugino-tc-bg/sugino-tube-cleaning.pdf"
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\355_Sugino Tube Cutting\\Sugino Tube Cutting_01.jpg",
+"dst": "assets/products/sugino-rc-tb-tc/01.webp",
+"thumb": "assets/products/sugino-rc-tb-tc/thumb.webp"
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\355_Sugino Tube Cutting\\Sugino Tube Cutting_02.jpg",
+"dst": "assets/products/sugino-rc-tb-tc/02.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\355_Sugino Tube Cutting\\Sugino - Tube Cutting.pdf",
+"dst": "assets/datasheets/sugino-rc-tb-tc/sugino-tube-cutting.pdf"
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\356_Sugino Tube Pulling\\Sugino Tube Pulling_01.jpg",
+"dst": "assets/products/sugino-pu-spu-qpu/01.webp",
+"thumb": "assets/products/sugino-pu-spu-qpu/thumb.webp"
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\356_Sugino Tube Pulling\\Sugino Tube Pulling_02.jpg",
+"dst": "assets/products/sugino-pu-spu-qpu/02.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\356_Sugino Tube Pulling\\Sugino Tube Pulling_03.jpg",
+"dst": "assets/products/sugino-pu-spu-qpu/03.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\356_Sugino Tube Pulling\\Sugino Tube Pulling_04.jpg",
+"dst": "assets/products/sugino-pu-spu-qpu/04.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\356_Sugino Tube Pulling\\Sugino Tube Pulling_05.jpg",
+"dst": "assets/products/sugino-pu-spu-qpu/05.webp",
+"thumb": ""
+},
+{
+"src": "Tube Expanders & Maintenance Tools\\356_Sugino Tube Pulling\\Sugino - Tube Pulling.pdf",
+"dst": "assets/datasheets/sugino-pu-spu-qpu/sugino-tube-pulling.pdf"
+},
+{
+"src": "Vacuum Lifter\\443_Fezer Vacuum Lifter VacuBoy\\Fezer Vacuum Lifter VacuBoy_01.jpg",
+"dst": "assets/products/fezer-vacuboy/01.webp",
+"thumb": "assets/products/fezer-vacuboy/thumb.webp"
+},
+{
+"src": "Vacuum Lifter\\443_Fezer Vacuum Lifter VacuBoy\\Fezer Vacuum Lifter VacuBoy_02.jpg",
+"dst": "assets/products/fezer-vacuboy/02.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\443_Fezer Vacuum Lifter VacuBoy\\Fezer Vacuum Lifter VacuBoy_03.jpg",
+"dst": "assets/products/fezer-vacuboy/03.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\446_Fezer Vacuum Lifter VacuBoy Mini VBM\\Fezer Vacuum Lifter VacuBoy Mini VBM_01.jpg",
+"dst": "assets/products/fezer-vbm/01.webp",
+"thumb": "assets/products/fezer-vbm/thumb.webp"
+},
+{
+"src": "Vacuum Lifter\\446_Fezer Vacuum Lifter VacuBoy Mini VBM\\Fezer Vacuum Lifter VacuBoy Mini VBM_02.jpg",
+"dst": "assets/products/fezer-vbm/02.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\446_Fezer Vacuum Lifter VacuBoy Mini VBM\\Fezer Vacuum Lifter VacuBoy Mini VBM_03.jpg",
+"dst": "assets/products/fezer-vbm/03.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\447_Fezer Vacuum Lifter VacuBoy Vario VBV\\Fezer Vacuum Lifter VacuBoy Vario VBV_01.jpg",
+"dst": "assets/products/fezer-vbv/01.webp",
+"thumb": "assets/products/fezer-vbv/thumb.webp"
+},
+{
+"src": "Vacuum Lifter\\447_Fezer Vacuum Lifter VacuBoy Vario VBV\\Fezer Vacuum Lifter VacuBoy Vario VBV_02.jpg",
+"dst": "assets/products/fezer-vbv/02.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\447_Fezer Vacuum Lifter VacuBoy Vario VBV\\Fezer Vacuum Lifter VacuBoy Vario VBV_03.jpg",
+"dst": "assets/products/fezer-vbv/03.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\445_Fezer Vacuum Lifter VacuBoy VB-180E\\Fezer Vacuum Lifter VacuBoy VB-180E_01.jpg",
+"dst": "assets/products/fezer-vb-180e/01.webp",
+"thumb": "assets/products/fezer-vb-180e/thumb.webp"
+},
+{
+"src": "Vacuum Lifter\\445_Fezer Vacuum Lifter VacuBoy VB-180E\\Fezer Vacuum Lifter VacuBoy VB-180E_02.jpg",
+"dst": "assets/products/fezer-vb-180e/02.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\444_Fezer Vacuum Lifter VacuBoy VB-90E\\Fezer Vacuum Lifter VacuBoy VB-90E_01.jpg",
+"dst": "assets/products/fezer-vb-90e/01.webp",
+"thumb": "assets/products/fezer-vb-90e/thumb.webp"
+},
+{
+"src": "Vacuum Lifter\\444_Fezer Vacuum Lifter VacuBoy VB-90E\\Fezer Vacuum Lifter VacuBoy VB-90E_02.jpg",
+"dst": "assets/products/fezer-vb-90e/02.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\444_Fezer Vacuum Lifter VacuBoy VB-90E\\Fezer Vacuum Lifter VacuBoy VB-90E_03.jpg",
+"dst": "assets/products/fezer-vb-90e/03.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\448_Fezer Vacuum Lifter VB-Akku\\Fezer Vacuum Lifter VB-Akku_01.jpg",
+"dst": "assets/products/fezer-vb-akku/01.webp",
+"thumb": "assets/products/fezer-vb-akku/thumb.webp"
+},
+{
+"src": "Vacuum Lifter\\448_Fezer Vacuum Lifter VB-Akku\\Fezer Vacuum Lifter VB-Akku_02.jpg",
+"dst": "assets/products/fezer-vb-akku/02.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\448_Fezer Vacuum Lifter VB-Akku\\Fezer Vacuum Lifter VB-Akku_03.jpg",
+"dst": "assets/products/fezer-vb-akku/03.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\442_Fezer Vacuum Tube Lifter VacuPowerlift VPL\\Fezer Vacuum Tube Lifter VacuPowerlift VPL_01.jpg",
+"dst": "assets/products/fezer-vacupowerlift/01.webp",
+"thumb": "assets/products/fezer-vacupowerlift/thumb.webp"
+},
+{
+"src": "Vacuum Lifter\\442_Fezer Vacuum Tube Lifter VacuPowerlift VPL\\Fezer Vacuum Tube Lifter VacuPowerlift VPL_02.jpg",
+"dst": "assets/products/fezer-vacupowerlift/02.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\442_Fezer Vacuum Tube Lifter VacuPowerlift VPL\\Fezer Vacuum Tube Lifter VacuPowerlift VPL_03.jpg",
+"dst": "assets/products/fezer-vacupowerlift/03.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\441_Fezer Vacuum Tube Lifter VacuQuicklift VQL\\Fezer Vacuum Tube Lifter VacuQuicklift VQL_01.jpg",
+"dst": "assets/products/fezer-vacuquicklift/01.webp",
+"thumb": "assets/products/fezer-vacuquicklift/thumb.webp"
+},
+{
+"src": "Vacuum Lifter\\441_Fezer Vacuum Tube Lifter VacuQuicklift VQL\\Fezer Vacuum Tube Lifter VacuQuicklift VQL_02.jpg",
+"dst": "assets/products/fezer-vacuquicklift/02.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\441_Fezer Vacuum Tube Lifter VacuQuicklift VQL\\Fezer Vacuum Tube Lifter VacuQuicklift VQL_03.jpg",
+"dst": "assets/products/fezer-vacuquicklift/03.webp",
+"thumb": ""
+},
+{
+"src": "Vacuum Lifter\\441_Fezer Vacuum Tube Lifter VacuQuicklift VQL\\Fezer Vacuum Tube Lifter VacuQuicklift VQL_04.jpg",
+"dst": "assets/products/fezer-vacuquicklift/04.webp",
+"thumb": ""
+}
+]

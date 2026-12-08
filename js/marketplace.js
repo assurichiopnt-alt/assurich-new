@@ -31,7 +31,7 @@ const PROMOS = [
     short: "Free site survey",
     image: "images/brands/insitools.png",
     accent: "#45b7ff",
-    productId: "insitools-flange-facing"
+    productId: "insitools-pff-610"
   },
   {
     id: "lift-smarter",
@@ -41,7 +41,7 @@ const PROMOS = [
     short: "Extended warranty",
     image: "images/brands/edmolift.png",
     accent: "#e8b53e",
-    productId: "edmolift-scissor-lift"
+    productId: "edmolift-alt-1500"
   },
   {
     id: "engine-workshop",
@@ -51,7 +51,7 @@ const PROMOS = [
     short: "Complimentary ROI study",
     image: "images/assurich-logo.png",
     accent: "#8ab5ff",
-    productId: "rottler-engine-rebuild"
+    productId: "rottler-h85ax"
   }
 ];
 
@@ -73,7 +73,9 @@ const SYNONYMS = [
   ["agv", "amr", "forklift", "stacker"],
   ["scissor", "lift table"],
   ["flange", "facing", "facer"],
-  ["engine", "cylinder", "crankshaft", "honing", "boring", "rebuild"],
+  ["engine", "rebuild", "rebuilding"],
+  ["honing", "hone"],
+  ["boring", "bore"],
   ["magnet", "magnetic"],
   ["vacuum", "suction"],
   ["washing", "cleaning"],
@@ -195,8 +197,9 @@ function visualMarkup(product, detail = false) {
   const image = safeImage(product.image);
   if (image) {
     const remote = image.startsWith("https:");
+    const local = image.startsWith("assets/products/");
     const src = remote && !detail ? image.replace("-large_default/", "-home_default/") : image;
-    return `<img class="${detail ? "detail-photo" : "product-photo"}${remote ? " is-packshot" : ""}" src="${escapeHTML(src)}" alt="${escapeHTML(productAlt(product))}" data-image-of="${escapeHTML(product.id)}" loading="lazy">`;
+    return `<img class="${detail ? "detail-photo" : "product-photo"}${remote || local ? " is-packshot" : ""}" src="${escapeHTML(src)}" alt="${escapeHTML(productAlt(product))}" data-image-of="${escapeHTML(product.id)}" loading="lazy">`;
   }
   return fallbackVisual(product);
 }
@@ -256,7 +259,7 @@ function productIndex(product) {
 /* 0 = no match, 1 = matched through a synonym, 2 = matched what was typed */
 function matchScore(index, query) {
   const startsWith = word => index.some(field => field.starts.some(start => start.startsWith(word)));
-  const contains = word => startsWith(word) || (word.length > 2 && index.some(field => field.joined.includes(word)));
+  const contains = word => startsWith(word);
   if (!query.terms.length || startsWith(query.whole)) return 2;
   let score = 2;
   for (const term of query.terms) {
@@ -368,6 +371,9 @@ function brandCard(item) {
   </article>`;
 }
 
+const PAGE_STEP = 24;
+let pageSize = PAGE_STEP;
+
 function renderProducts() {
   const text = searchText();
   const query = parseQuery(text);
@@ -385,7 +391,20 @@ function renderProducts() {
     document.getElementById("emptyQuote").href = quoteUrl(text ? { name: text } : null);
     return;
   }
-  productGrid.innerHTML = brands.map(brandCard).join("") + visible.map(productCard).join("") + partnerCard();
+  const shown = visible.slice(0, pageSize);
+  const done = shown.length >= visible.length;
+  productGrid.innerHTML = brands.map(brandCard).join("") + shown.map(productCard).join("") + (done ? partnerCard() : "");
+  let more = document.getElementById("loadMore");
+  if (!more) {
+    more = document.createElement("button");
+    more.id = "loadMore";
+    more.type = "button";
+    more.className = "button button-ghost load-more";
+    more.addEventListener("click", () => { pageSize += PAGE_STEP; renderProducts(); });
+    productGrid.insertAdjacentElement("afterend", more);
+  }
+  more.hidden = done;
+  more.textContent = `Load more products (${visible.length - shown.length} more)`;
 }
 
 function renderFilterGroup(title, type, values, counts) {
@@ -442,6 +461,7 @@ function renderCategoryChips() {
 }
 
 function updateResults() {
+  pageSize = PAGE_STEP;
   renderProducts();
   renderCategoryChips();
 }
@@ -541,12 +561,35 @@ function specValue(product, key) {
 
 function specRows(product) {
   const specs = product.specs && typeof product.specs === "object" && !Array.isArray(product.specs) ? product.specs : {};
-  const keys = [...SPEC_FIELDS, ...Object.keys(specs).filter(key => !SPEC_FIELDS.includes(key))];
+  const keys = ["Model", ...Object.keys(specs).filter(key => key !== "Model")].filter(key => String(specValue(product, key) ?? "").trim() !== "");
   return keys.map(key => {
     const value = specValue(product, key);
     const empty = value === undefined || value === null || String(value).trim() === "";
     return `<tr><th scope="row">${escapeHTML(key)}</th><td class="${empty ? "spec-empty" : ""}">${empty ? "—" : escapeHTML(value)}</td></tr>`;
   }).join("");
+}
+
+function detailVisual(product) {
+  const images = Array.isArray(product.images) ? product.images.map(safeAssetPath).filter(Boolean) : [];
+  if (!images.length) return visualMarkup(product, true);
+  const thumbs = images.length > 1
+    ? `<div class="detail-thumbs">${images.map((src, i) => `<button type="button" class="detail-thumb${i ? "" : " is-active"}" data-src="${escapeHTML(src)}" aria-label="Image ${i + 1}"><img src="${escapeHTML(src)}" alt="" loading="lazy"></button>`).join("")}</div>`
+    : "";
+  return `<img class="detail-photo is-gallery" src="${escapeHTML(images[0])}" alt="${escapeHTML(productAlt(product))}" data-image-of="${escapeHTML(product.id)}">${thumbs}`;
+}
+
+function detailExtras(product) {
+  const items = Array.isArray(product.details) ? product.details.filter(Boolean).slice(0, 12) : [];
+  if (!items.length) return "";
+  return items.length === 1 && items[0].length > 120
+    ? `<p class="detail-more">${escapeHTML(items[0])}</p>`
+    : `<ul class="detail-list">${items.map(item => `<li>${escapeHTML(item)}</li>`).join("")}</ul>`;
+}
+
+function datasheetLinks(product) {
+  const sheets = Array.isArray(product.datasheets) ? product.datasheets.filter(sheet => safeAssetPath(sheet.file)) : [];
+  if (!sheets.length) return "";
+  return `<div class="datasheet-row">${sheets.map(sheet => `<a class="datasheet-link" href="${escapeHTML(sheet.file)}" target="_blank" rel="noopener">📄 ${escapeHTML(sheet.label)} (PDF)</a>`).join("")}</div>`;
 }
 
 function openDetails(id) {
@@ -558,20 +601,20 @@ function openDetails(id) {
   const description = String(product.description || "").trim();
   const brand = brandList.find(item => item.brand === product.brand);
   const brandUrl = brand?.sole_agent === "yes" ? safeExternalUrl(brand.website) : "";
-  const sourceUrl = safeExternalUrl(product.source_url);
   const content = document.getElementById("detailContent");
   content.innerHTML = `<div class="detail-layout">
-    <div class="detail-visual">${visualMarkup(product, true)}</div>
+    <div class="detail-visual">${detailVisual(product)}</div>
     <div class="detail-copy">
       <p class="product-meta">${escapeHTML(product.brand)} · ${escapeHTML(product.category)}</p>
       <h2 id="detailTitle">${escapeHTML(product.name)}</h2>
       <p class="${description ? "" : "is-empty"}">${escapeHTML(description || "Description coming soon")}</p>
+      ${detailExtras(product)}
       <h3 class="spec-title">Specifications</h3>
       <table class="spec-table"><tbody>${specRows(product)}</tbody></table>
+      ${datasheetLinks(product)}
       <div class="detail-actions">
         <a class="button button-primary" href="${escapeHTML(quoteUrl(product))}" target="_blank" rel="noopener noreferrer" aria-label="Request a quote and free ROI study for ${escapeHTML(product.name)}">Request quote + free ROI study →</a>
         ${arsChip(product)}
-        ${sourceUrl ? `<a class="button button-ghost" href="${escapeHTML(sourceUrl)}" target="_blank" rel="noopener noreferrer">Full specs on assurich.com ↗</a>` : ""}
         ${brandUrl ? `<a class="button button-ghost" href="${escapeHTML(brandUrl)}" target="_blank" rel="noopener noreferrer">Official brand site ↗</a>` : ""}
       </div>
     </div>
@@ -849,3 +892,11 @@ promoBanner.addEventListener("pointerup", event => {
 promoBanner.addEventListener("pointerleave", () => { promoTouchStart = null; });
 
 loadProducts();
+
+document.addEventListener("click", event => {
+  const thumb = event.target.closest(".detail-thumb");
+  if (!thumb) return;
+  const photo = thumb.closest(".detail-visual")?.querySelector(".detail-photo");
+  if (photo) photo.src = thumb.dataset.src;
+  thumb.parentElement.querySelectorAll(".detail-thumb").forEach(btn => btn.classList.toggle("is-active", btn === thumb));
+});
