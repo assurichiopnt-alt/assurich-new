@@ -14452,6 +14452,7 @@
   ],
   "image": "assets/products/fezer-vbm/thumb.webp",
   "images": [
+   "assets/products/fezer-vbm/01.webp",
    "assets/products/fezer-vbm/02.webp",
    "assets/products/fezer-vbm/03.webp"
   ],
@@ -14563,7 +14564,9 @@
   ],
   "image": "assets/products/fezer-vb-90e/thumb.webp",
   "images": [
-   "assets/products/fezer-vb-90e/02.webp"
+   "assets/products/fezer-vb-90e/01.webp",
+   "assets/products/fezer-vb-90e/02.webp",
+   "assets/products/fezer-vb-90e/03.webp"
   ],
   "logo": "fezer",
   "datasheets": [],

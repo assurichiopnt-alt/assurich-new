@@ -1,2 +1,11 @@
 # One product id per line = keep the white background for that product
 # (id = folder name in assets/products, e.g. crp-rs06a-06z20)
+# Fezer: photos taken in a factory, cutting them breaks the picture
+fezer-vacuboy
+fezer-vbm
+fezer-vbv
+fezer-vb-180e
+fezer-vb-90e
+fezer-vb-akku
+fezer-vacupowerlift
+fezer-vacuquicklift

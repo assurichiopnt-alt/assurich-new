@@ -14,7 +14,7 @@ Products listed in scripts/cutout-skip.txt keep their white background.
 Cut-out needs:  python -m pip install --user numpy scipy
 
 Reads scripts/asset-map.json and writes:
-    assets/products/<id>/thumb.webp   800x500 on white (product cards)
+    assets/products/<id>/thumb.webp   800x500, clear background (product cards)
     assets/products/<id>/NN.webp      max 1400 px (detail gallery)
     assets/datasheets/<id>/<name>.pdf (copied)
 Existing output files are skipped, so it is safe to run again.
@@ -107,12 +107,12 @@ def to_rgb(img):
 
 
 def make_thumb(img, out):
-    clear = img.mode == "RGBA"
-    canvas = Image.new("RGBA" if clear else "RGB", (800, 500), (0, 0, 0, 0) if clear else (255, 255, 255))
-    fit = img.copy()
+    # always a clear canvas: the light card shows around the photo, no white box
+    canvas = Image.new("RGBA", (800, 500), (0, 0, 0, 0))
+    fit = img.convert("RGBA")
     fit.thumbnail((740, 460), Image.LANCZOS)
     pos = ((800 - fit.width) // 2, (500 - fit.height) // 2)
-    canvas.paste(fit, pos, fit if clear else None)
+    canvas.paste(fit, pos, fit)
     canvas.save(out, "WEBP", quality=82, method=4)
 
 
