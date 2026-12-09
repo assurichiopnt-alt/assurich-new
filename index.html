@@ -44,9 +44,9 @@
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="images/intro-poster.jpg" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/header.css">
 <link rel="stylesheet" href="assets/css/homepage.css">
 <style>
@@ -986,7 +986,7 @@ body.of-open .whatsapp-tab{opacity:0;visibility:hidden;pointer-events:none}
     -webkit-mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent)}}
 #intro.still .vid{animation:introStill 2.6s ease-out both}
 @keyframes introStill{from{opacity:0;transform:scale(1.08)}25%{opacity:1}to{opacity:1;transform:scale(1)}}
-#intro .skip,#intro .snd{position:absolute;bottom:20px;z-index:4;font-size:12px;letter-spacing:.2em;color:var(--dim);border:1px solid var(--line);padding:8px 14px;border-radius:99px;background:rgba(0,0,0,.4);transition:color .2s,border-color .2s,opacity .4s}
+#intro .skip,#intro .snd{position:absolute;bottom:20px;z-index:4;font-size:12px;letter-spacing:.2em;color:#e3e7ee;border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:99px;background:rgba(0,0,0,.65);transition:color .2s,border-color .2s,opacity .4s}
 #intro .skip{right:20px}#intro .snd{left:20px}
 #intro .skip:hover,#intro .snd:hover{color:var(--text);border-color:var(--red)}
 #intro.out .skip,#intro.out .snd{opacity:0}
@@ -1326,13 +1326,13 @@ body.intro-done :is(.showroom-carousel,.hero .status){animation:introReveal 1.1s
 /* ---------- ART (inline SVG, swap with real photos later) ---------- */
 const ART = {
 about:`<img src="images/about.jpg" alt="ASSURICH — 43 Years of Trust, Innovation & Industrial Excellence, Since 1983" loading="eager" decoding="async">`,
-onsiteCard:`<img src="images/insitools-card.jpg" alt="INSITOOLS — portable machining & welding solutions by Assurich" decoding="async">`,
-robotCard:`<img src="images/robot-a1-card.jpg" alt="ROBOT A1 — European industrial automation by Assurich Group" decoding="async">`,
-robotFlow:`<img src="images/robot-a1-flow.jpg" alt="ROBOT A1 — One smart factory, one seamless flow: welding, cobot picking, AGV transport, automated storage" decoding="async">`,
+onsiteCard:`<img src="images/insitools-card.webp" alt="INSITOOLS — portable machining & welding solutions by Assurich" decoding="async">`,
+robotCard:`<img src="images/robot-a1-card.webp" alt="ROBOT A1 — European industrial automation by Assurich Group" decoding="async">`,
+robotFlow:`<img src="images/robot-a1-flow.webp" alt="ROBOT A1 — One smart factory, one seamless flow: welding, cobot picking, AGV transport, automated storage" decoding="async">`,
 aboutMap:`<img src="images/about-offices.jpg" alt="ASSURICH Industries Pte Ltd — offices across ASEAN since 1983" decoding="async">`,
-erwPoster:`<img src="images/engine-rebuilding-center.png" alt="ASSURICH Engine Rebuilding Center — restore performance, extend lifespan, reduce cost" decoding="async">`,
-valvesCard:`<img src="images/valves-card.png" alt="ASSURICH Industrial Valve and Flow Control Solutions" decoding="async">`,
-robocareCard:`<img src="images/robocare-card.png" alt="ASSURICH Robocare — smarter care and healthcare robotics" decoding="async">`,
+erwPoster:`<img src="images/engine-rebuilding-center.webp" alt="ASSURICH Engine Rebuilding Center — restore performance, extend lifespan, reduce cost" decoding="async">`,
+valvesCard:`<img src="images/valves-card.webp" alt="ASSURICH Industrial Valve and Flow Control Solutions" decoding="async">`,
+robocareCard:`<img src="images/robocare-card.webp" alt="ASSURICH Robocare — smarter care and healthcare robotics" decoding="async">`,
 robot:`<svg viewBox="0 0 300 470" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d2a33"/><stop offset="1" stop-color="#0c1014"/></linearGradient><linearGradient id="gm" x1="0" x2="1"><stop offset="0" stop-color="#f3f4f6"/><stop offset="1" stop-color="#9aa3ad"/></linearGradient></defs><rect width="300" height="470" fill="url(#gr)"/><g stroke="#2d3d48" stroke-width="1">${Array.from({length:12},(_,i)=>`<line x1="0" y1="${360+i*10}" x2="300" y2="${330+i*14}"/>`).join('')}</g><circle cx="230" cy="90" r="80" fill="#3fa9ff" opacity=".12"/><rect x="95" y="355" width="90" height="26" rx="6" fill="#2a3640"/><rect x="112" y="320" width="56" height="40" rx="10" fill="url(#gm)"/><g stroke-linecap="round"><line x1="140" y1="325" x2="105" y2="210" stroke="url(#gm)" stroke-width="30"/><line x1="105" y1="210" x2="200" y2="150" stroke="url(#gm)" stroke-width="24"/><line x1="200" y1="150" x2="215" y2="205" stroke="url(#gm)" stroke-width="16"/></g><circle cx="140" cy="325" r="20" fill="#e3141f"/><circle cx="105" cy="210" r="18" fill="#e3141f"/><circle cx="200" cy="150" r="14" fill="#e3141f"/><rect x="204" y="205" width="22" height="16" rx="3" fill="#cfd5db"/><path d="M206 221v14M224 221v14" stroke="#cfd5db" stroke-width="4"/><rect x="180" y="248" width="70" height="44" rx="4" fill="#ffb648" opacity=".9"/><rect x="180" y="248" width="70" height="10" fill="#d48a20" opacity=".9"/></svg>`,
 erw:`<svg viewBox="0 0 300 470" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="ge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1a12"/><stop offset="1" stop-color="#0e0907"/></linearGradient><linearGradient id="gc" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e9e2d6"/><stop offset=".5" stop-color="#8b8279"/><stop offset="1" stop-color="#d9d1c4"/></linearGradient></defs><rect width="300" height="470" fill="url(#ge)"/><circle cx="150" cy="235" r="150" fill="#ff7a2a" opacity=".1"/><rect x="10" y="226" width="280" height="18" rx="9" fill="url(#gc)"/>${[40,95,150,205,260].map((x,i)=>`<rect x="${x-14}" y="${i%2?186:214}" width="28" height="60" rx="7" fill="url(#gc)" opacity=".95"/><circle cx="${x}" cy="${i%2?196:274}" r="16" fill="url(#gc)"/>`).join('')}<g fill="#ff8a3a" opacity=".85">${Array.from({length:26},(_,i)=>`<circle cx="${150+Math.cos(i)*((i*9)%90+20)}" cy="${300+Math.sin(i*1.7)*30+i*2}" r="${1+(i%3)}"/>`).join('')}</g></svg>`,
 onsite:`<svg viewBox="0 0 300 470" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="go" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5560"/><stop offset=".6" stop-color="#1f262d"/><stop offset="1" stop-color="#0d1013"/></linearGradient></defs><rect width="300" height="470" fill="url(#go)"/><g stroke="#ffcf3f" stroke-width="10" opacity=".85"><line x1="0" y1="440" x2="60" y2="380"/><line x1="40" y1="470" x2="120" y2="390"/></g><circle cx="150" cy="235" r="110" fill="#2b3338" stroke="#6c777f" stroke-width="10"/>${Array.from({length:12},(_,i)=>{const a=i*Math.PI/6;return `<circle cx="${150+Math.cos(a)*92}" cy="${235+Math.sin(a)*92}" r="7" fill="#8a949b"/>`}).join('')}<circle cx="150" cy="235" r="62" fill="#111" stroke="#bfc6cc" stroke-width="3"/><rect x="142" y="60" width="16" height="190" fill="#d9dee2"/><rect x="118" y="40" width="64" height="38" rx="6" fill="#e3141f"/><rect x="132" y="228" width="36" height="12" rx="3" fill="#ffcf3f"/></svg>`,

@@ -1,0 +1,13 @@
+# Browser cache for static files (Cloudflare Workers static assets)
+/assets/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/images/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/*.mp4
+  Cache-Control: public, max-age=604800
+/css/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=86400
+/js/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=86400
+/data/*
+  Cache-Control: public, max-age=3600
