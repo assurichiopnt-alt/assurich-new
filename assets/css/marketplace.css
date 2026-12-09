@@ -349,9 +349,9 @@ h1, h2, h3 { font-family: Archivo, Inter, sans-serif; letter-spacing: -.025em; }
 .datasheet-link{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:10px;border:1px solid rgba(110,190,255,.35);color:#cfe7ff;text-decoration:none;font-size:12.5px}
 .datasheet-link:hover{border-color:#ffd760;color:#ffd760}
 
-/* Cut-out product photos float on the dark card */
-.product-visual:has(.is-packshot[src^="assets/products/"]){background:radial-gradient(ellipse at 50% 55%,#1d3560 0%,#0b1730 62%,#071022 100%)}
-.product-photo.is-packshot[src^="assets/products/"]{background:transparent;filter:drop-shadow(0 14px 18px rgba(0,0,0,.55));transition:transform .3s ease}
+/* Cut-out product photos sit on a light card (white parts of machines stay visible) */
+.product-visual:has(.is-packshot[src^="assets/products/"]){background:radial-gradient(ellipse at 50% 42%,#ffffff 0%,#f1f4f9 62%,#e2e8f1 100%)}
+.product-photo.is-packshot[src^="assets/products/"]{background:transparent;filter:drop-shadow(0 10px 12px rgba(10,22,45,.22));transition:transform .3s ease}
 .product-card:hover .product-photo.is-packshot[src^="assets/products/"]{transform:scale(1.04)}
-.detail-photo.is-gallery{background:radial-gradient(ellipse at 50% 55%,#1d3560,#071022 75%);filter:drop-shadow(0 16px 22px rgba(0,0,0,.5))}
-.detail-thumb{background:#0f1f3d}
+.detail-photo.is-gallery{background:radial-gradient(ellipse at 50% 45%,#ffffff,#e9eef6 78%);filter:drop-shadow(0 12px 18px rgba(0,0,0,.28))}
+.detail-thumb{background:#fff}
