@@ -7617,7 +7617,7 @@
   "model": "PB 800/90",
   "group": "On-site Machine Tools",
   "category": "Portable (Insitu) Machines",
-  "description": "The Insitools PB 800/90 Boring Machine is the ideal tool for any woodworking shop. This heavy-duty machine features a powerful 800 W motor, adjustable speed control, and a 90 mm boring capacity for tackling tough jobs. With its precision-engineered design and easy-to-use controls, this machine will help you take your projects to the next level.",
+  "description": "Portable line boring machine from Insitools for repairing worn or damaged bores on site, without removing the workpiece. Modular components for quick setup, an aluminium alloy frame that keeps the machine portable, a spherical bearing mount system for rapid deployment, a gearbox for manual and automatic feed, and an optional facing tool. Used for heavy equipment, earthmoving machines, ship and industrial maintenance.",
   "details": [
    "Modular Components Makes setup quick and easy",
    "Flexible and High Quality Design Aluminum alloy frame makes the machine portable",
@@ -7754,7 +7754,7 @@
   "model": "PB 600",
   "group": "On-site Machine Tools",
   "category": "Portable (Insitu) Machines",
-  "description": "• Modular Components Makes setup quick and easy• Flexible and High Quality Design Aluminum alloy frame makes the machine portable• Versatility Optional facing tool available• Spherical Bearing Mount System Allows rapid deployment• Gear box Allows Manual and Automatic Feed• Durability Heavy duty and powerful electric motor",
+  "description": "Portable line boring machine from Insitools with a standard boring capacity up to 600 mm diameter and a 60 mm boring bar, for on-site bore repair without removing the workpiece. Modular components for quick setup, an aluminium alloy frame that keeps the machine portable, a spherical bearing mount system for rapid deployment, a gearbox for manual and automatic feed, and an optional facing tool.",
   "details": [],
   "image": "assets/products/insitools-pb-600/thumb.webp",
   "images": [
@@ -7769,9 +7769,9 @@
   ],
   "specs": {
    "Model": "PB 600",
-   "Capacity": "Boring Capacity 600mm dia standard",
-   "Boring capacity (min. and max. dia.)": "oring bar dia  60mm dia",
-   "Feeding stroke": "Boring stroke  300/600/800 mm"
+   "Boring capacity": "Up to 600 mm dia (standard)",
+   "Boring bar diameter": "60 mm",
+   "Boring stroke": "300 / 600 / 800 mm"
   },
   "promo": "",
   "seller": "official",
@@ -7813,7 +7813,7 @@
   "model": "PB 400",
   "group": "On-site Machine Tools",
   "category": "Portable (Insitu) Machines",
-  "description": "• Modular Components Makes setup quick and easy• Flexible and High Quality Design Aluminum alloy frame makes the machine portable• Versatility Optional facing tool available• Spherical Bearing Mount System Allows rapid deployment• Gear box Allows Manual and Automatic Electric Feed• Durability Heavy duty and powerful electric motor",
+  "description": "Portable line boring machine from Insitools with a boring capacity up to 400 mm diameter, a 50 mm boring bar (30 mm optional) and a 1.8 kW motor with variable speed, for on-site bore repair without removing the workpiece. Modular components for quick setup, an aluminium alloy frame that keeps the machine portable, a spherical bearing mount system for rapid deployment, a gearbox for manual and automatic feed, and an optional facing tool.",
   "details": [],
   "image": "assets/products/insitools-pb-400/thumb.webp",
   "images": [
@@ -7846,7 +7846,7 @@
   "model": "PB 350",
   "group": "On-site Machine Tools",
   "category": "Portable (Insitu) Machines",
-  "description": "• Modular Components Makes setup quick and easy• Flexible and High Quality Design Aluminum alloy frame makes the machine portable• Versatility Optional facing tool available• Spherical Bearing Mount System Allows rapid deployment• Gear box Allows Manual and Automatic Electric Feed• Durability Heavy duty and powerful electric motor",
+  "description": "Compact portable line boring machine from Insitools with a 50 mm boring bar, for on-site bore repair without removing the workpiece. Modular components for quick setup, an aluminium alloy frame that keeps the machine portable, a spherical bearing mount system for rapid deployment, a gearbox for manual and automatic feed, and an optional facing tool.",
   "details": [],
   "image": "assets/products/insitools-pb-350/thumb.webp",
   "images": [
@@ -7863,7 +7863,7 @@
   ],
   "specs": {
    "Model": "PB 350",
-   "Capacity": "Boring bar dia  50mm dia"
+   "Boring bar diameter": "50 mm"
   },
   "promo": "",
   "seller": "official",
