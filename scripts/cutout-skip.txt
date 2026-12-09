@@ -9,3 +9,10 @@ fezer-vb-90e
 fezer-vb-akku
 fezer-vacupowerlift
 fezer-vacuquicklift
+# Cut-out removed parts of the product or left a broken background
+edmolift-to-4000
+edmolift-tmd-1500
+edmolift-txd-4000
+edmolift-wp-70-ss
+edmolift-wp-70s-ss
+az-spa-cg650
