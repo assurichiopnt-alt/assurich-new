@@ -5,6 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ASSURICH Industries | Industrial Solutions in ASEAN</title>
 <meta name="description" content="ASSURICH supplies industrial automation, robotics, engine rebuilding, on-site machining, pumps and valves across ASEAN.">
+<link rel="icon" href="assets/brand/logo.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ASSURICH Industries">
+<meta property="og:title" content="ASSURICH Industries | Industrial Solutions in ASEAN">
+<meta property="og:description" content="Industrial automation, robotics, engine rebuilding, on-site machining, pumps and valves across ASEAN. 43 years of experience since 1983.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ASSURICH Industries Pte Ltd",
+  "alternateName": "ASSURICH",
+  "url": "https://www.assurich.com",
+  "foundingDate": "1983",
+  "description": "ASSURICH supplies industrial automation, robotics, engine rebuilding, on-site machining, pumps and valves across ASEAN, with technical and after-sales teams in six ASEAN countries.",
+  "email": "sales@assurich.com",
+  "address": [
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "9 Tagore Lane #04-28, 9@Tagore",
+      "addressLocality": "Singapore",
+      "postalCode": "787472",
+      "addressCountry": "SG"
+    },
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "69/5 Soi 11/1, Sukhaphiban 2 Road, Prawet",
+      "addressLocality": "Bangkok",
+      "postalCode": "10250",
+      "addressCountry": "TH"
+    }
+  ],
+  "contactPoint": [
+    { "@type": "ContactPoint", "telephone": "+65-6459-1069", "contactType": "sales", "areaServed": "SG" },
+    { "@type": "ContactPoint", "telephone": "+66-2-029-9378", "contactType": "sales", "areaServed": "TH" }
+  ],
+  "areaServed": ["SG", "TH", "MY", "ID", "VN", "PH"]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -368,6 +406,8 @@ footer{display:none}
 .brand-card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#09142b}
 .brand-card-art{height:128px;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,rgba(232,181,62,.14),transparent 48%),#0d1a34}
 .brand-card-art svg{width:92%;height:92%;display:block}
+.brand-card-art{overflow:hidden}
+.brand-card-art img{max-width:92%;max-height:112px;width:auto;height:auto;object-fit:contain;display:block}
 .brand-card-copy{padding:14px}
 .brand-card-copy h3{font-size:17px;margin-bottom:8px}
 .model-list{display:flex;flex-wrap:wrap;gap:6px}
@@ -1127,16 +1167,16 @@ body.intro-done :is(.showroom-carousel,.hero .status){animation:introReveal 1.1s
   <div class="showroom-products" aria-label="Featured products">
     <div class="showroom-products-track">
       <a class="showroom-product" href="#catalog" data-showcase="robot" data-search="cobot welding robot">
-        <img src="assets/products/cobot-welding.webp" alt=""><span>Cobot Welding<br>Robot</span>
+        <img src="assets/products/cobot-welding.webp" alt="Cobot welding robot"><span>Cobot Welding<br>Robot</span>
       </a>
       <a class="showroom-product" href="#catalog" data-showcase="robot" data-search="seam tracking camera">
-        <img src="assets/products/seam-tracking.webp" alt=""><span>Seam Tracking<br>Camera</span>
+        <img src="assets/products/seam-tracking.webp" alt="Seam tracking camera for robot welding"><span>Seam Tracking<br>Camera</span>
       </a>
       <a class="showroom-product" href="#catalog" data-showcase="onsite" data-search="walking track rail">
-        <img src="assets/products/walking-track.webp" alt=""><span>Walking Track<br>Rail</span>
+        <img src="assets/products/walking-track.webp" alt="Walking track rail for welding robot"><span>Walking Track<br>Rail</span>
       </a>
       <a class="showroom-product" href="#catalog" data-showcase="onsite" data-search="axis positioner">
-        <img src="assets/products/axis-positioner.webp" alt=""><span>Axis Positioner</span>
+        <img src="assets/products/axis-positioner.webp" alt="Welding axis positioner"><span>Axis Positioner</span>
       </a>
     </div>
   </div>
@@ -1414,11 +1454,11 @@ const ONSITE_PRODUCTS = [
 ];
 
 const PUMP_VALVE_COUPLING = [
- {name:'Sugino Pump',type:'pump',models:['K-Series High-pressure Pump','JCR Series','Pump Unit with Motor']},
- {name:'LarsLap® Valve Grinding Machine',type:'grinder',models:['Portable Valve Grinding Unit','Valve Seat Grinding Unit','On-site Grinding Kit']},
- {name:'Goyen Dust Collecting Valve',type:'dust',models:['RCAC Series','RCA Series','T Series Remote Pilot']},
+ {name:'Sugino Pump',type:'pump',img:'assets/products/sugino-pump/thumb.webp',models:['K-Series High-pressure Pump','JCR Series','Pump Unit with Motor']},
+ {name:'LarsLap® Valve Grinding Machine',type:'grinder',img:'assets/products/larslap-model-c/thumb.webp',models:['Portable Valve Grinding Unit','Valve Seat Grinding Unit','On-site Grinding Kit']},
+ {name:'Goyen Dust Collecting Valve',type:'dust',img:'assets/products/goyen-rca3/thumb.webp',models:['RCAC Series','RCA Series','T Series Remote Pilot']},
  {name:'Konan Solenoid Valve',type:'solenoid',models:['Direct-acting Series','Pilot-operated Series','Explosion-proof Series']},
- {name:'Flender Coupling',type:'coupling',models:['N-EUPEX','RUPEX','ELPEX']}
+ {name:'Flender Coupling',type:'coupling',img:'assets/products/flender-rupex/thumb.webp',models:['N-EUPEX','RUPEX','ELPEX']}
 ];
 
 /* ---------- helpers ---------- */
@@ -1598,7 +1638,7 @@ valves:()=>`
    <div class="brand-catalog">
     ${PUMP_VALVE_COUPLING.map(b=>`
       <article class="brand-card">
-       <div class="brand-card-art">${brandArt(b.type)}</div>
+       <div class="brand-card-art">${b.img?`<img src="${b.img}" alt="${b.name}" loading="lazy" decoding="async">`:brandArt(b.type)}</div>
        <div class="brand-card-copy">
         <h3>${b.name}</h3>
         <div class="model-list">${b.models.map(m=>`<span>${m}</span>`).join('')}</div>
