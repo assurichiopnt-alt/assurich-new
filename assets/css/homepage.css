@@ -649,8 +649,15 @@ body.viewing .ah-header {
 @media (max-width:1023.98px){
  .hero-h1{left:0;top:0;width:1px;height:1px;max-width:none;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 }
-/* ===== ARS floating button (desktop) ===== */
-.ars-float{display:none}
+/* ===== ARS floating button ===== */
+/* Mobile / tablet: bottom left, in line with the WhatsApp button */
+@media (max-width:1023.98px){
+ .ars-float{position:fixed;z-index:40;left:14px;bottom:16px;display:grid;width:52px;height:52px;place-items:center;border-radius:50%;background:linear-gradient(135deg,#ffd760,#e0a51c);color:#06102b;box-shadow:0 8px 22px rgba(0,0,0,.45),0 0 0 3px rgba(255,215,96,.2)}
+ .ars-float svg{width:24px;height:24px}
+ .ars-float span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .ars-float:focus-visible{outline:2px solid #fff;outline-offset:3px}
+ body.viewing .ars-float,body.of-open .ars-float,body:has(.support-panel.open) .ars-float,body:has(.ah-header.menu-open) .ars-float{visibility:hidden}
+}
 @media (min-width:1024px){
  .ars-float{position:fixed;z-index:40;left:0;top:50%;display:flex;align-items:center;height:52px;width:52px;overflow:hidden;transform:translateY(-50%);border-radius:0 16px 16px 0;background:linear-gradient(135deg,#ffd760,#e0a51c);color:#06102b;box-shadow:0 8px 22px rgba(0,0,0,.45),0 0 0 3px rgba(255,215,96,.2);transition:width .25s ease}
  .ars-float svg{width:26px;height:26px;margin:0 8px 0 13px;flex:none}

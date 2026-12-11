@@ -10,7 +10,7 @@
 | marketplace.html | หน้ารวมสินค้า พร้อมค้นหา กรอง เปรียบเทียบ และส่งคำขอราคา |
 | assets/css/marketplace.css, js/marketplace.js | สไตล์และฟังก์ชันของหน้า Marketplace |
 | data/products.json | ข้อมูลสินค้าและคุณสมบัติของ Marketplace |
-| brands.csv | รายชื่อแบรนด์และลิงก์ทั้งหมด (TODO = ยังไม่มีลิงก์); `sole_agent=yes` = แสดงปุ่ม Official brand site ใน Marketplace |
+| brands.csv | รายชื่อแบรนด์และลิงก์ทั้งหมด (TODO = ยังไม่มีลิงก์); `sole_agent`: `yes` (sole agent) = ปุ่ม Official brand site, `oem` (แบรนด์ OEM ของเรา) = ปุ่ม Official OEM site, `no` = ไม่ลิงก์ออก |
 | data/models-template.csv, scripts/import-models.js | ตารางรุ่นสินค้า และสคริปต์นำเข้า `data/products.json` |
 | README.md | ไฟล์นี้ |
 

@@ -1,4 +1,4 @@
-const ARS_APP_URL = "https://ars.assurich.com";   // ASSURICH Referrer Scheme app
+/* ARS_APP_URL is set in js/ars.js (loaded first). */
 const ARS_DEFAULT_RATE = 5;                         // % used when a product has no "ars" value
 
 /* Edit CATEGORIES and PROMOS here; add or update listings in data/products.json. */
@@ -94,9 +94,11 @@ const filterState = {
   group: new Set(),
   category: new Set(),
   brand: new Set(),
-  seller: new Set(),
-  country: new Set()
+  seller: new Set()
 };
+const COUNTRY_KEY = "assurichCountry";
+let country = "";          // "" = all countries
+let promoList = PROMOS;    // promotions whose product is available in the chosen country
 
 let products = [];
 let brandList = [];
@@ -135,7 +137,36 @@ function productRegions(product) {
 function productAlt(product) {
   const label = product.model ? `${product.brand} ${product.model}` :
     product.name.toLowerCase().startsWith(product.brand.toLowerCase()) ? product.name : `${product.brand} ${product.name}`;
-  return `${label} – ${product.category}`;
+  return `${label} - ${product.category}`;
+}
+
+function inCountry(product) {
+  return !country || productRegions(product).includes(country);
+}
+
+/* Price and video are optional fields in data/products.json */
+const CURRENCIES = ["SGD", "MYR", "THB", "USD"];
+function priceMarkup(product, withNote = false) {
+  if (typeof product.price !== "number" || !(product.price > 0) || !CURRENCIES.includes(product.currency)) return "";
+  const note = withNote && product.price_note ? `<small>${escapeHTML(product.price_note)}</small>` : "";
+  return `<p class="product-price">From ${product.currency} ${product.price.toLocaleString("en-US", { maximumFractionDigits: 2 })}${note}</p>`;
+}
+
+function youtubeId(value) {
+  try {
+    const url = new URL(value);
+    const host = url.hostname.replace(/^(www|m)\./, "");
+    const id = host === "youtu.be" ? url.pathname.slice(1) :
+      host === "youtube.com" || host === "youtube-nocookie.com" ? url.searchParams.get("v") || url.pathname.match(/^\/(?:embed|shorts|live)\/([^/]+)/)?.[1] : "";
+    return /^[\w-]{11}$/.test(id || "") ? id : "";
+  } catch {
+    return "";
+  }
+}
+
+function videoMarkup(product) {
+  const id = youtubeId(product.video);
+  return id ? `<div class="detail-video"><iframe src="https://www.youtube-nocookie.com/embed/${id}" title="${escapeHTML(product.name)} video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>` : "";
 }
 
 function safeExternalUrl(value) {
@@ -284,13 +315,10 @@ function matchingBrands(query) {
 }
 
 function productMatches(product) {
+  if (!inCountry(product)) return false;
   if (promoOnly && !product.promo) return false;
   for (const [key, selected] of Object.entries(filterState)) {
     if (selected.size === 0) continue;
-    if (key === "country") {
-      if (!productRegions(product).some(code => selected.has(code))) return false;
-      continue;
-    }
     const value = key === "seller" ? product.seller : key === "group" ? product.group : key === "category" ? product.category : product.brand;
     if (!selected.has(value)) return false;
   }
@@ -337,6 +365,7 @@ function productCard(product) {
       <p class="product-meta">${escapeHTML(product.brand)} · ${escapeHTML(product.category)}</p>
       <h3 class="product-title">${escapeHTML(product.name)}</h3>
       <p class="product-description${description ? "" : " is-empty"}">${escapeHTML(description || "Description coming soon")}</p>
+      ${priceMarkup(product)}
       <div class="product-tag-row">
         <div class="product-tags">${tags.map(tag => `<span class="product-tag">${escapeHTML(tag)}</span>`).join("")}</div>
         ${arsChip(product)}
@@ -381,7 +410,7 @@ function renderProducts() {
   const brands = matchingBrands(query);
   const count = visible.length;
   const empty = count + brands.length === 0;
-  document.getElementById("resultsCount").textContent = `${count} ${count === 1 ? "product" : "products"} of ${products.length}`;
+  document.getElementById("resultsCount").textContent = `${count} ${count === 1 ? "product" : "products"} of ${products.filter(inCountry).length}`;
   document.getElementById("emptyState").hidden = !empty;
   productGrid.hidden = empty;
   if (empty) {
@@ -420,24 +449,20 @@ function renderFilterGroup(title, type, values, counts) {
 }
 
 function renderFilters() {
+  const available = products.filter(inCountry);
   const counts = (field, values) => new Map(values.map(value => [
     value,
-    products.filter(product => product[field] === value).length
+    available.filter(product => product[field] === value).length
   ]));
   const groups = counts("group", MAIN_GROUPS);
   const categories = counts("category", Object.values(CATEGORIES).flat());
   const brands = counts("brand", [...new Set(products.map(product => product.brand))].sort((a, b) => a.localeCompare(b)));
   const sellers = counts("seller", ["official", "partner"]);
-  const countries = new Map(Object.keys(COUNTRIES).map(code => [code, products.filter(product => productRegions(product).includes(code)).length]));
   filterGroups.innerHTML =
     renderFilterGroup("Main group", "group", MAIN_GROUPS, groups) +
     renderFilterGroup("Category", "category", Object.values(CATEGORIES).flat(), categories) +
     renderFilterGroup("Brand", "brand", [...brands.keys()], brands) +
-    renderFilterGroup("Country", "country", Object.keys(COUNTRIES), countries) +
     renderFilterGroup("Seller", "seller", ["official", "partner"], sellers);
-  filterGroups.querySelectorAll('input[data-filter-type="country"]').forEach(input => {
-    input.closest(".filter-option").querySelector("span").textContent = COUNTRIES[input.value];
-  });
   filterGroups.querySelectorAll('input[data-filter-type="seller"]').forEach(input => {
     const label = input.closest(".filter-option");
     const text = label.querySelector("span");
@@ -467,13 +492,13 @@ function updateResults() {
 }
 
 function renderPromoDots() {
-  document.getElementById("promoDots").innerHTML = PROMOS.map((promo, index) =>
+  document.getElementById("promoDots").innerHTML = promoList.map((promo, index) =>
     `<button class="promo-dot" type="button" data-promo-index="${index}" aria-label="Show promotion ${index + 1}: ${escapeHTML(promo.title)}" aria-current="${index === activePromo}"></button>`
   ).join("");
 }
 
 function renderPromoCards() {
-  document.getElementById("promoCards").innerHTML = PROMOS.map((promo, index) => {
+  document.getElementById("promoCards").innerHTML = promoList.map((promo, index) => {
     const product = products.find(item => item.id === promo.productId);
     if (!product) return "";
     return `<button class="promo-card" type="button" data-promo-index="${index}" aria-label="Show ${escapeHTML(promo.title)} promotion">
@@ -485,9 +510,9 @@ function renderPromoCards() {
 }
 
 function renderPromo(index) {
-  if (!PROMOS.length) return;
-  activePromo = (index + PROMOS.length) % PROMOS.length;
-  const promo = PROMOS[activePromo];
+  if (!promoList.length) return;
+  activePromo = (index + promoList.length) % promoList.length;
+  const promo = promoList[activePromo];
   const product = products.find(item => item.id === promo.productId);
   if (!product) {
     statusMessage.textContent = `Promotion product "${promo.productId}" is missing from data/products.json.`;
@@ -508,6 +533,16 @@ function renderPromo(index) {
   document.getElementById("promoClaim").href = quoteUrl(product, promo.short);
   document.getElementById("promoView").dataset.detail = product.id;
   renderPromoDots();
+}
+
+function refreshPromos() {
+  promoList = PROMOS.filter(promo => {
+    const product = products.find(item => item.id === promo.productId);
+    return !product || inCountry(product);
+  });
+  document.querySelector(".promotions-section").hidden = !promoList.length;
+  renderPromoCards();
+  renderPromo(0);
 }
 
 function schedulePromo() {
@@ -600,22 +635,26 @@ function openDetails(id) {
   }
   const description = String(product.description || "").trim();
   const brand = brandList.find(item => item.brand === product.brand);
-  const brandUrl = brand?.sole_agent === "yes" ? safeExternalUrl(brand.website) : "";
+  /* A brand's own site is linked only for sole agencies ("yes") and our OEM brands ("oem") */
+  const brandUrl = brand && (brand.sole_agent === "yes" || brand.sole_agent === "oem") ? safeExternalUrl(brand.website) : "";
+  const brandLabel = brand?.sole_agent === "oem" ? "Official OEM site ↗" : "Official brand site ↗";
   const content = document.getElementById("detailContent");
   content.innerHTML = `<div class="detail-layout">
     <div class="detail-visual">${detailVisual(product)}</div>
     <div class="detail-copy">
       <p class="product-meta">${escapeHTML(product.brand)} · ${escapeHTML(product.category)}</p>
       <h2 id="detailTitle">${escapeHTML(product.name)}</h2>
+      ${priceMarkup(product, true)}
       <p class="${description ? "" : "is-empty"}">${escapeHTML(description || "Description coming soon")}</p>
       ${detailExtras(product)}
       <h3 class="spec-title">Specifications</h3>
       <table class="spec-table"><tbody>${specRows(product)}</tbody></table>
       ${datasheetLinks(product)}
+      ${videoMarkup(product)}
       <div class="detail-actions">
         <a class="button button-primary" href="${escapeHTML(quoteUrl(product))}" target="_blank" rel="noopener noreferrer" aria-label="Request a quote and free ROI study for ${escapeHTML(product.name)}">Request quote + free ROI study →</a>
         ${arsChip(product)}
-        ${brandUrl ? `<a class="button button-ghost" href="${escapeHTML(brandUrl)}" target="_blank" rel="noopener noreferrer">Official brand site ↗</a>` : ""}
+        ${brandUrl ? `<a class="button button-ghost" href="${escapeHTML(brandUrl)}" target="_blank" rel="noopener noreferrer">${brandLabel}</a>` : ""}
       </div>
     </div>
   </div>`;
@@ -662,6 +701,7 @@ function clearAllFilters() {
   document.getElementById("productSearch").value = "";
   const url = new URL(window.location.href);
   url.searchParams.delete("cat");
+  url.searchParams.delete("brand");
   url.searchParams.delete("q");
   history.replaceState(null, "", url);
   filterGroups.querySelectorAll('input[type="checkbox"]').forEach(input => { input.checked = false; });
@@ -675,6 +715,13 @@ function applyDeepLink() {
   if (category) {
     if (MAIN_GROUPS.includes(category)) filterState.group.add(category);
     else if (Object.values(CATEGORIES).flat().includes(category)) filterState.category.add(category);
+  }
+  const brand = params.get("brand");
+  if (brand) {
+    const wanted = searchWords(brand).join("");
+    const match = products.find(product => searchWords(product.brand).join("") === wanted);
+    if (match) filterState.brand.add(match.brand);
+    else if (!query) document.getElementById("productSearch").value = brand;
   }
   if (query) document.getElementById("productSearch").value = query;
 }
@@ -751,8 +798,7 @@ async function loadProducts() {
     applyDeepLink();
     renderFilters();
     updateResults();
-    renderPromoCards();
-    renderPromo(0);
+    refreshPromos();
     renderStructuredData();
     const linked = new URLSearchParams(window.location.search).get("product");
     if (linked && products.some(product => product.id === linked)) openDetails(linked);
@@ -783,6 +829,20 @@ document.addEventListener("keydown", event => {
   if (event.key === "Escape") {
     if (closeOpenLayers()) event.preventDefault();
   }
+});
+const countrySelect = document.getElementById("countrySelect");
+try {
+  const saved = localStorage.getItem(COUNTRY_KEY);
+  if (COUNTRIES[saved]) country = saved;
+} catch { /* storage blocked: start with all countries */ }
+countrySelect.value = country;
+countrySelect.addEventListener("change", () => {
+  country = countrySelect.value;
+  try { localStorage.setItem(COUNTRY_KEY, country); } catch { /* storage blocked: works for this visit only */ }
+  if (!products.length) return;
+  renderFilters();
+  updateResults();
+  refreshPromos();
 });
 document.getElementById("sortSelect").addEventListener("change", renderProducts);
 document.getElementById("clearFilters").addEventListener("click", clearAllFilters);
@@ -861,6 +921,8 @@ document.querySelectorAll("[data-close-dialog]").forEach(button => {
     if (event.target === dialog) dialog.close();
   });
 });
+
+detailDialog.addEventListener("close", () => detailDialog.querySelector(".detail-video")?.remove()); /* stop the video */
 
 document.getElementById("promoPrev").addEventListener("click", () => { renderPromo(activePromo - 1); schedulePromo(); });
 document.getElementById("promoNext").addEventListener("click", () => { renderPromo(activePromo + 1); schedulePromo(); });

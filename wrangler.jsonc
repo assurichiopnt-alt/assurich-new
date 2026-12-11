@@ -5,9 +5,12 @@
   "name": "assurich-new",
   "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
+  // Unmatched page visits must still reach the Worker (redirects of old links) before 404.html is shown
+  "compatibility_flags": ["assets_navigation_has_no_effect"],
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
+    "not_found_handling": "404-page",
     "run_worker_first": ["/api/*", "/marketplace"]
   },
   "d1_databases": [

@@ -4,12 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ASSURICH Industries | Industrial Solutions in ASEAN</title>
-<meta name="description" content="ASSURICH supplies industrial automation, robotics, engine rebuilding, on-site machining, pumps and valves across ASEAN.">
+<meta name="description" content="Cobots, AGVs, engine rebuilding equipment and on-site machining for Singapore, Malaysia, Thailand, Indonesia, Vietnam and the Philippines since 1983.">
+<link rel="canonical" href="https://www.assurich.com/">
 <link rel="icon" href="assets/brand/logo.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ASSURICH Industries">
 <meta property="og:title" content="ASSURICH Industries | Industrial Solutions in ASEAN">
 <meta property="og:description" content="Industrial automation, robotics, engine rebuilding, on-site machining, pumps and valves across ASEAN. 43 years of experience since 1983.">
+<meta property="og:url" content="https://www.assurich.com/">
+<meta property="og:image" content="https://www.assurich.com/images/intro-poster.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="732">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -18,7 +24,7 @@
   "alternateName": "ASSURICH",
   "url": "https://www.assurich.com",
   "foundingDate": "1983",
-  "description": "ASSURICH supplies industrial automation, robotics, engine rebuilding, on-site machining, pumps and valves across ASEAN, with technical and after-sales teams in six ASEAN countries.",
+  "description": "ASSURICH supplies industrial automation, cobots and collaborative robots, AGVs, engine rebuilding equipment, on-site machining tools for line boring and flange facing, scissor lift tables, vacuum lifters, pumps and valves across ASEAN, with technical and after-sales teams in six ASEAN countries.",
   "email": "sales@assurich.com",
   "address": [
     {
@@ -40,7 +46,12 @@
     { "@type": "ContactPoint", "telephone": "+65-6459-1069", "contactType": "sales", "areaServed": "SG" },
     { "@type": "ContactPoint", "telephone": "+66-2-029-9378", "contactType": "sales", "areaServed": "TH" }
   ],
-  "areaServed": ["SG", "TH", "MY", "ID", "VN", "PH"]
+  "areaServed": ["SG", "TH", "MY", "ID", "VN", "PH"],
+  "subOrganization": {
+    "@type": "Organization",
+    "name": "Averich Engineering Sdn Bhd",
+    "address": { "@type": "PostalAddress", "addressCountry": "MY" }
+  }
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,7 +59,7 @@
 <link rel="preload" as="image" href="images/intro-poster.jpg" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/header.css">
-<link rel="stylesheet" href="assets/css/homepage.css">
+<link rel="stylesheet" href="assets/css/homepage.css?v=20261211">
 <style>
 :root{
   --bg:#030714; --bg2:#081127; --card:#0b1630; --line:#1b2a4a;
@@ -495,8 +506,7 @@ footer b{color:var(--text);font-family:Archivo,'Helvetica Neue',Arial,sans-serif
 .ab-chips{display:flex;flex-wrap:wrap;gap:6px}
 .ab-chips span{font-size:11.5px;border:1px solid #24365c;background:#0b1630;color:#c9d3e6;padding:4px 8px;border-radius:99px}
 .subsidiary-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
-.subsidiary-list a{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border:1px solid #24365c;border-radius:10px;background:#0b1630;color:#dbe5f6;font-size:12px;font-weight:700;transition:.2s}
-.subsidiary-list a:hover{border-color:#e8b53e;box-shadow:0 0 18px -8px #e8b53e;transform:translateY(-1px)}
+.subsidiary-list span{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border:1px solid #24365c;border-radius:10px;background:#0b1630;color:#dbe5f6;font-size:12px;font-weight:700;transition:.2s}
 .tl{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .tl li{padding:11px 13px;border:1px solid var(--line);border-radius:14px;background:rgba(11,22,48,.5);font-size:12.5px;line-height:1.5;color:#aab5cc}
 .tl li b{display:block;font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-size:18px;color:var(--acc,#e8b53e);margin-bottom:4px}
@@ -1244,7 +1254,7 @@ body.intro-done :is(.showroom-carousel,.hero .status){animation:introReveal 1.1s
   <div class="bigword" id="bigword">About</div>
   <a class="brand logo-top" href="#top" aria-label="ASSURICH"><img src="images/assurich-logo.png" alt="ASSURICH Industries Pte Ltd" decoding="async"></a>
   <div class="status"><i class="dot"></i><b>Now serving ASEAN</b> · 43+ years of industrial solutions</div>
-  <a class="ars-badge" href="https://ars.assurich.com" target="_blank" rel="noopener noreferrer" aria-label="ASSURICH Referrer Scheme">
+  <a class="ars-badge" data-ars-link target="_blank" rel="noopener noreferrer" aria-label="ASSURICH Referrer Scheme">
     <svg viewBox="0 0 24 24" fill="none" stroke="#e8b53e" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M8 10l4-3 4 3M8.5 14.5h7"/></svg>
     <span>ASSURICH Referrer Scheme</span><em>(ARS)</em>
   </a>
@@ -1267,8 +1277,8 @@ body.intro-done :is(.showroom-carousel,.hero .status){animation:introReveal 1.1s
 </footer>
 
 <!-- ================= ARS ================= -->
-<!-- ลิงก์เดียวกับ ARS_APP_URL ใน js/marketplace.js (และ .ars-badge ด้านบน) -->
-<a class="ars-float" href="https://ars.assurich.com" target="_blank" rel="noopener noreferrer" aria-label="ARS – ASSURICH Referrer Scheme: refer and earn" title="ARS · Refer &amp; Earn">
+<!-- ลิงก์ ARS ตั้งที่เดียว: ARS_APP_URL ใน js/ars.js -->
+<a class="ars-float" data-ars-link target="_blank" rel="noopener noreferrer" aria-label="ARS – ASSURICH Referrer Scheme: refer and earn" title="ARS · Refer &amp; Earn">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg>
   <span>ARS · Refer &amp; Earn</span>
 </a>
@@ -1413,18 +1423,18 @@ const FEATURE_ICON_PATHS = {
 };
 
 const L = (name, desc, url, logo) => ({name, desc, url, logo});
-const RA1 = b => 'https://robota1.com/#/products?brand='+b; /* เปิดหน้าสินค้า robota1.com กรองเฉพาะแบรนด์นั้น */
+const MK = b => 'marketplace.html?brand='+encodeURIComponent(b); /* เปิด Marketplace ของเรา กรองเฉพาะแบรนด์นั้น */
 const ROBOT_COBOT = [
- L('CRP','Collaborative robot arms',RA1('crp'),'crp'),
- L('IIMT','Cobot arms & automation cells',RA1('iimt'),'iimt'),
- L('GZCR','Industrial robot arms',RA1('gzcr'),'gzcr'),
- L('JATEN','Cobots for welding & handling',RA1('jaten'),'jaten'),
+ L('CRP','Collaborative robot arms',MK('CRP'),'crp'),
+ L('IIMT','Cobot arms & automation cells',MK('IIMT'),'iimt'),
+ L('GZCR','Industrial robot arms',MK('GZCR'),'gzcr'),
+ L('JATEN','Cobots for welding & handling',MK('JATEN'),'jaten'),
  L('LANXIX','Robot solutions','')
 ];
 const ROBOT_LIFT = [
  L('Edmolift','Lift tables · Sweden','https://www.edmolift.com','edmolift'),
  L('Taiyu','Material handling','','taiyu'),
- L('Fezer','Vacuum lifters · Germany',RA1('fezer'),'fezer'),
+ L('Fezer','Vacuum lifters · Germany',MK('Fezer'),'fezer'),
  L('Noblelift','Forklifts & warehouse equipment','','noblelift')
 ];
 const ROBOT_WALL = [...ROBOT_COBOT, ...ROBOT_LIFT].filter(x=>x.logo);
@@ -1452,8 +1462,8 @@ const PUMP_VALVE_COUPLING = [
 ];
 
 /* ---------- helpers ---------- */
-const goBtn = (u,label='Website') => u /* ไม่มีลิงก์ = ไม่แสดงปุ่ม (ลิงก์ตรงไปเว็บแบรนด์ใส่เฉพาะ sole agent) */
-  ? `<a class="go" href="${u}" target="_blank" rel="noopener">${label} ▶</a>`
+const goBtn = (u,label='Website') => u /* ไม่มีลิงก์ = ไม่แสดงปุ่ม (ลิงก์ตรงไปเว็บแบรนด์ใส่เฉพาะ sole agent / OEM) */
+  ? `<a class="go" href="${u}"${/^https?:/.test(u)?' target="_blank" rel="noopener"':''}>${label} ▶</a>`
   : '';
 const rows = (arr, cls='') => `<div class="rows">${arr.map((x,i)=>`
   <div class="row${x.logo?' has-logo':''}"><span class="n">${String(i+1).padStart(2,'0')}</span>
@@ -1499,9 +1509,10 @@ about:()=>`
       <div><h4>Where we are</h4><p>Headquartered in Singapore, with offices in Malaysia, Indonesia, Vietnam, Thailand and the Philippines for closer, more cohesive support.</p></div>
       <div><h4>What we focus on</h4><div class="ab-chips"><span>Robotic Automation</span><span>Engine Rebuilding Equipment</span><span>On-Site Machining</span></div></div>
      </div>
-     <div class="subsidiary-list" aria-label="Malaysian subsidiaries">
-      <a href="https://www.assurich.com" target="_blank" rel="noopener"><span>Average Engineering Sdn Bhd</span><b>↗</b></a>
-      <a href="https://www.assurich.com" target="_blank" rel="noopener"><span>Assurich Robotics</span><b>↗</b></a>
+     <div class="subsidiary-list" aria-label="ASSURICH GROUP companies">
+      <span>Assurich Industries Pte Ltd (Singapore, HQ)</span>
+      <span>Averich Engineering Sdn Bhd (Malaysia)</span>
+      <span>Assurich Robotics</span>
      </div>
     </div>
     <div class="ab-p" data-p="jr">
@@ -1628,7 +1639,7 @@ valves:()=>`
    <div class="brand-catalog">
     ${PUMP_VALVE_COUPLING.map(b=>`
       <article class="brand-card">
-       <div class="brand-card-art">${b.img?`<img src="${b.img}" alt="${b.name}" loading="lazy" decoding="async">`:brandArt(b.type)}</div>
+       <div class="brand-card-art">${b.img?`<img src="${b.img}" alt="${b.name} - Pump / Valve / Coupling" loading="lazy" decoding="async">`:brandArt(b.type)}</div>
        <div class="brand-card-copy">
         <h3>${b.name}</h3>
         <div class="model-list">${b.models.map(m=>`<span>${m}</span>`).join('')}</div>
@@ -1938,6 +1949,7 @@ for(let i=0;i<60;i++){const p=spawn();p.l=Math.random()*p.m;P.push(p);}
   cx.globalAlpha=1;requestAnimationFrame(tick);
 })();
 </script>
+<script src="js/ars.js?v=20261211"></script>
 <script src="js/header.js"></script>
 <script>
 document.querySelectorAll('[data-showcase]').forEach(link=>{

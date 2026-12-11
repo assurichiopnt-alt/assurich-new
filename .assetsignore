@@ -1,5 +1,6 @@
 # Files that must NOT be served as web pages
 .git
+.github
 .gitignore
 .assetsignore
 wrangler.jsonc
@@ -12,7 +13,10 @@ scripts
 schema.sql
 index.backup-*
 assurich_outro_exciting.mp4
-data/models-template.csv
+data/*.csv
+assets/blur.jpg
+assets/ceo.png
+assets/crop-*
 package.json
 package-lock.json
 .wrangler

@@ -36,6 +36,8 @@ h1, h2, h3 { font-family: Archivo, Inter, sans-serif; letter-spacing: -.025em; }
 .search-box input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--text); font-size: 13px; }
 .search-box input::placeholder { color: #8491a8; }
 .search-box kbd { min-width: 22px; padding: 2px 6px; border: 1px solid #2a3a59; border-radius: 6px; color: #9aa8c1; text-align: center; font-size: 11px; }
+.country-select { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; color: var(--muted); font-size: 12px; }
+.country-select select { height: 44px; padding: 0 10px 0 14px; border: 1px solid #253657; border-radius: 999px; background: #0a1429; color: #e2e8f4; font-size: 13px; cursor: pointer; }
 .home-link { flex: 0 0 auto; color: #c5cee0; font-size: 13px; font-weight: 600; white-space: nowrap; }
 .home-link:hover { color: #fff; }
 .button { display: inline-flex; min-height: 40px; align-items: center; justify-content: center; gap: 8px; padding: 9px 16px; border: 1px solid transparent; border-radius: 99px; cursor: pointer; font-size: 12px; font-weight: 700; text-decoration: none; white-space: nowrap; transition: transform .18s, filter .18s, border-color .18s, background .18s; }
@@ -213,7 +215,8 @@ h1, h2, h3 { font-family: Archivo, Inter, sans-serif; letter-spacing: -.025em; }
   .market-label { margin-right: auto; }
   .home-link { font-size: 12px; }
   .header-quote { min-height: 36px; padding: 7px 11px; font-size: 10px; }
-  .search-box { order: 5; width: 100%; flex: 1 0 100%; }
+  .search-box { order: 5; width: auto; flex: 1 1 calc(100% - 150px); }
+  .country-select { order: 6; }
   .category-chips { width: calc(100% - 28px); }
   .page-shell { width: calc(100% - 32px); }
   .promo-banner { min-height: 315px; grid-template-columns: minmax(0,1fr) minmax(180px,.6fr); }
@@ -241,7 +244,9 @@ h1, h2, h3 { font-family: Archivo, Inter, sans-serif; letter-spacing: -.025em; }
   .header-quote { min-height: 34px; padding: 8px 12px; font-size: 12px; }
   .quote-full { display: none; }
   .quote-short { display: inline; }
-  .search-box { height: 40px; }
+  .search-box { height: 40px; flex-basis: calc(100% - 100px); }
+  .country-select span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .country-select select { height: 40px; padding: 0 6px 0 10px; font-size: 12px; }
   .search-box input { font-size: 12px; }
   .category-chips { padding: 9px 0; }
   .category-chip { padding: 7px 11px; font-size: 11px; }
@@ -346,6 +351,11 @@ h1, h2, h3 { font-family: Archivo, Inter, sans-serif; letter-spacing: -.025em; }
 .detail-thumb img{width:100%;height:100%;object-fit:contain}
 .detail-thumb.is-active{border-color:#ffd760;box-shadow:0 0 0 2px rgba(255,215,96,.4)}
 .detail-list{margin:10px 0 4px;padding-left:18px;color:#c4cede;font-size:13px;line-height:1.6}
+.product-price{margin:0 0 8px;color:#ffd760;font-size:15px;font-weight:800}
+.detail-copy>p.product-price{color:#ffd760;font-size:18px}
+.product-price small{display:block;margin-top:3px;color:#aab7cc;font-size:12px;font-weight:500}
+.detail-video{position:relative;aspect-ratio:16/9;margin-top:18px;overflow:hidden;border-radius:14px;background:#000}
+.detail-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .detail-more{color:#c4cede;font-size:13px;line-height:1.6}
 .datasheet-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .datasheet-link{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:10px;border:1px solid rgba(110,190,255,.35);color:#cfe7ff;text-decoration:none;font-size:12.5px}
