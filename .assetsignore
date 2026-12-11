@@ -1,0 +1,19 @@
+# Files that must NOT be served as web pages
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+node_modules
+src
+api
+scripts
+*.md
+*.diff
+schema.sql
+index.backup-*
+assurich_outro_exciting.mp4
+data/models-template.csv
+package.json
+package-lock.json
+.wrangler
+.dev.vars

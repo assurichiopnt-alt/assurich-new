@@ -1,0 +1,17 @@
+// AVISION · Rev3 — Cloudflare Worker config for the ASSURICH website
+// Serves the static site + the AI chat (/api/chat.php) + saves chat leads to D1 "assurich-db".
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "assurich-new",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/marketplace"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "assurich-db", "database_id": "5c498864-fed5-496a-b985-128e34de090c" }
+  ],
+  "observability": { "enabled": true }
+}
