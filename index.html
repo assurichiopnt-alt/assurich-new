@@ -1853,7 +1853,7 @@ async function sendSupportMessage(text){
   addSupportMessage(question,'user');
   spInput.value='';
   const requestMessages=supportHistory.slice();
-  while(requestMessages.length>=10)requestMessages.splice(0,2);
+  while(requestMessages.length>=20)requestMessages.splice(0,2);
   requestMessages.push({role:'user',content:question});
   const waiting=addSupportMessage('Connecting to Claude…','assistant');
   supportSending=true;
