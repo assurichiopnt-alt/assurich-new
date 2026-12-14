@@ -211,7 +211,26 @@ h1,h2,h3,.disp{font-family:Archivo,'Helvetica Neue',Arial,sans-serif;letter-spac
 .sp-messages{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:15px}
 .sp-message{max-width:90%;padding:10px 12px;border:1px solid rgba(255,255,255,.06);border-radius:14px;background:#12213d;color:#e8edf7;font-size:12.5px;line-height:1.55;overflow-wrap:anywhere}
 .sp-message.user{align-self:flex-end;border-color:rgba(67,145,235,.25);border-bottom-right-radius:4px;background:linear-gradient(135deg,#1c5792,#174275)}
-.sp-message.assistant{border-bottom-left-radius:4px}
+.sp-message.assistant{border-bottom-left-radius:4px;white-space:pre-line}
+.sp-message.rich{white-space:normal;padding:12px;display:flex;flex-direction:column;gap:8px;max-width:94%}
+.sp-intro{font-weight:600;color:#fff}
+.sp-sec{border-top:1px solid rgba(255,255,255,.1);padding-top:8px}
+.sp-sec-h{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#8fb4e6;font-weight:700;margin-bottom:5px}
+.sp-sec p{margin:0 0 4px}
+.sp-card{display:flex;flex-direction:column;gap:2px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:8px 10px;margin-bottom:6px}
+.sp-card b{color:#fff;font-size:13px}
+.sp-card span{color:#b9c6dc}
+.sp-message.rich a{color:#ff6b73;font-weight:600;text-decoration:none}
+.sp-message.rich a:hover{text-decoration:underline}
+.sp-promo{border-top-color:rgba(227,20,31,.35)}
+.sp-promo .sp-sec-h{color:#ff8a90}
+.sp-ask{border-top:1px solid rgba(255,255,255,.1);padding-top:8px;font-weight:600;color:#ffd7d9}
+.sp-message.rich .sp-sec-h{display:none}
+.sp-message.rich .sp-sec:first-child,.sp-message.rich .sp-ask:first-child{border-top:0;padding-top:0}
+.sp-message.rich{gap:6px;padding:10px 12px}
+.sp-card{margin-bottom:0;padding:7px 9px}
+.sp-promo p::before{content:'★ ';color:#ff8a90}
+@media (max-width:600px){.sp-message{font-size:13px}.sp-message.rich{max-width:92%}#supPanel.chatting .sp-suggestions{display:none}}
 .sp-suggestions{display:flex;flex-wrap:wrap;gap:7px;padding:0 15px 12px;flex:none}
 .sp-suggestions button{padding:7px 10px;border:1px solid #2a4268;border-radius:999px;color:#cbd8ef;font-size:11px;transition:background .2s,border-color .2s}
 .sp-suggestions button:hover{background:#172a4a;border-color:#4c74aa}
@@ -1839,12 +1858,49 @@ function setSupportOpen(open,focus){
 function openSup(){setSupportOpen(true,true);}
 supBtn.onclick=()=>setSupportOpen(!sp.classList.contains('open'),!sp.classList.contains('open'));
 document.getElementById('supClose').onclick=()=>setSupportOpen(false,true);
+function spLinkify(el,text,th){
+  const parts=String(text).split(/(https?:\/\/[^\s|]+)/g);
+  parts.forEach((part,i)=>{
+    if(i%2){const a=document.createElement('a');a.href=part;a.textContent=/\/marketplace\?product=/.test(part)?(th?'ดูสินค้า →':'View product →'):(th?'เปิดลิงก์ →':'Open link →');
+      if(!part.startsWith(location.origin)){a.target='_blank';a.rel='noopener';}el.appendChild(a);}
+    else if(part)el.appendChild(document.createTextNode(part));
+  });
+}
+function spRichReply(message,text){
+  const lines=String(text).split(/\n+/).map(l=>l.trim()).filter(Boolean);
+  const tagged=lines.filter(l=>/^@(intro|product|answer|promo|ask)\b/i.test(l));
+  if(!tagged.length)return false;
+  const th=/[\u0E00-\u0E7F]/.test(text);
+  const L=th?{product:'แนะนำสินค้า',answer:'คำตอบ',promo:'สิทธิพิเศษ'}:{product:'Recommended',answer:'Answer',promo:'Why ASSURICH'};
+  const groups={intro:[],product:[],answer:[],promo:[],ask:[]};
+  lines.forEach(l=>{const m=l.match(/^@(intro|product|answer|promo|ask)\b\s*:?\s*(.*)$/i);
+    if(m)groups[m[1].toLowerCase()].push(m[2]);else groups.answer.push(l);});
+  const add=(cls,label)=>{const box=document.createElement('div');box.className='sp-sec '+cls;
+    if(label){const h=document.createElement('div');h.className='sp-sec-h';h.textContent=label;box.appendChild(h);}
+    message.appendChild(box);return box;};
+  groups.intro.forEach(t=>{const p=document.createElement('div');p.className='sp-intro';p.textContent=t;message.appendChild(p);});
+  if(groups.answer.length){const box=add('sp-ans',L.answer);groups.answer.forEach(t=>{const p=document.createElement('p');spLinkify(p,t,th);box.appendChild(p);});}
+  if(groups.product.length){const box=add('sp-prod',L.product);
+    groups.product.forEach(t=>{const [name,fact,link]=t.split('|').map(x=>(x||'').trim());
+      const card=document.createElement('div');card.className='sp-card';
+      const b=document.createElement('b');b.textContent=name;card.appendChild(b);
+      if(fact&&!/^https?:/.test(fact)){const f=document.createElement('span');f.textContent=fact;card.appendChild(f);}
+      const url=[link,fact].find(x=>/^https?:/.test(x||''));if(url)spLinkify(card,url,th);
+      box.appendChild(card);});}
+  if(groups.promo.length){const box=add('sp-promo','★ '+L.promo);groups.promo.forEach(t=>{const p=document.createElement('p');p.textContent=t;box.appendChild(p);});}
+  groups.ask.forEach(t=>{const q=document.createElement('div');q.className='sp-ask';q.textContent=t;message.appendChild(q);});
+  message.classList.add('rich');
+  return true;
+}
 function addSupportMessage(text,type){
   const message=document.createElement('div');
   message.className='sp-message '+type;
-  message.textContent=text;
+  if(!(type==='assistant'&&spRichReply(message,text)))message.textContent=text;
+  if(type==='user'){const sp=document.getElementById('supPanel');if(sp)sp.classList.add('chatting');}
   spMessages.appendChild(message);
-  spMessages.scrollTop=spMessages.scrollHeight;
+  spMessages.scrollTop=message.classList.contains('rich')
+    ?Math.max(0,message.getBoundingClientRect().top-spMessages.getBoundingClientRect().top+spMessages.scrollTop-8)
+    :spMessages.scrollHeight;
   return message;
 }
 async function sendSupportMessage(text){
