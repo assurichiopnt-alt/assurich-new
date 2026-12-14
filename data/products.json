@@ -775,7 +775,12 @@
       "assets/products/iimt-ci-03/01.webp"
     ],
     "logo": "",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "IIMT CI Series Datasheet",
+        "file": "https://drive.google.com/file/d/1W5fvlI41TcS7RJVkRYb36Er6NYWNuMsG/view"
+      }
+    ],
     "tags": [
       "Cobot",
       "Collaborative robot",
@@ -818,7 +823,12 @@
       "assets/products/iimt-ci-05/01.webp"
     ],
     "logo": "",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "IIMT CI Series Datasheet",
+        "file": "https://drive.google.com/file/d/1W5fvlI41TcS7RJVkRYb36Er6NYWNuMsG/view"
+      }
+    ],
     "tags": [
       "Cobot",
       "Collaborative robot",
@@ -861,7 +871,12 @@
       "assets/products/iimt-ci-w05/01.webp"
     ],
     "logo": "",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "CI-05Wy Welding Cobot Datasheet",
+        "file": "https://drive.google.com/file/d/1RZwbwrKEm7pIMVNyZiZGU9QzSrS7JUdZ/view"
+      }
+    ],
     "tags": [
       "Cobot",
       "Collaborative robot",
@@ -905,7 +920,12 @@
       "assets/products/iimt-ci-10/01.webp"
     ],
     "logo": "",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "IIMT CI Series Datasheet",
+        "file": "https://drive.google.com/file/d/1W5fvlI41TcS7RJVkRYb36Er6NYWNuMsG/view"
+      }
+    ],
     "tags": [
       "Cobot",
       "Collaborative robot",
@@ -948,7 +968,12 @@
       "assets/products/iimt-ci-16/01.webp"
     ],
     "logo": "",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "IIMT CI Series Datasheet",
+        "file": "https://drive.google.com/file/d/1W5fvlI41TcS7RJVkRYb36Er6NYWNuMsG/view"
+      }
+    ],
     "tags": [
       "Cobot",
       "Collaborative robot",
@@ -991,7 +1016,12 @@
       "assets/products/iimt-ci-20/01.webp"
     ],
     "logo": "",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "IIMT CI Series Datasheet",
+        "file": "https://drive.google.com/file/d/1W5fvlI41TcS7RJVkRYb36Er6NYWNuMsG/view"
+      }
+    ],
     "tags": [
       "Cobot",
       "Collaborative robot",
@@ -1033,7 +1063,12 @@
       "assets/products/insitools-pb300-super/01.webp"
     ],
     "logo": "insitools",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "PB-300 Super Datasheet",
+        "file": "https://drive.google.com/file/d/11RME8nlYFWUgiMc4tXkkpFiAzlKhe14e/view?usp=sharing"
+      }
+    ],
     "tags": [
       "Portable (Insitu) Machines",
       "Line boring",
@@ -15183,7 +15218,12 @@
       "assets/products/fezer-mobilift/01.webp"
     ],
     "logo": "fezer",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "Mobilift Datasheet",
+        "file": "https://drive.google.com/file/d/1wNt3ixLfpxqVgZerqvmW86bpx98WV6nh/view"
+      }
+    ],
     "tags": [
       "Vacuum Lifter",
       "Workstations"
@@ -15596,7 +15636,12 @@
       "assets/products/gzcr-md1750/01.webp"
     ],
     "logo": "gzcr",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "MD1750 Datasheet",
+        "file": "https://drive.google.com/file/d/1eEKtv_q6ReEYgLuxc_ggbzhblv_B09ZH/view"
+      }
+    ],
     "tags": [
       "Manipulator",
       "Palletizing"
@@ -15629,7 +15674,12 @@
       "assets/products/gzcr-md30-series/01.webp"
     ],
     "logo": "gzcr",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "MD30 Series Datasheet",
+        "file": "https://drive.google.com/file/d/1vUmPdD_9iD6oozgfQ8OwKFK4hz6GAPyb/view"
+      }
+    ],
     "tags": [
       "Manipulator",
       "Palletizing"
@@ -15662,7 +15712,12 @@
       "assets/products/gzcr-md32180/01.webp"
     ],
     "logo": "gzcr",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "MD32180 Datasheet",
+        "file": "https://drive.google.com/file/d/1Fe4TtFGHmkayTfznIBMhvV-j4S2cYs__/view"
+      }
+    ],
     "tags": [
       "Manipulator",
       "Palletizing"
@@ -15923,7 +15978,12 @@
       "assets/products/iimt-jizhi-a1-robot/01.webp"
     ],
     "logo": "iimt",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "Jizhi A1 Robot Datasheet",
+        "file": "https://drive.google.com/file/d/1yfug4vcykpoaxQIgzG0DwSA5fJx-3IbX/view"
+      }
+    ],
     "tags": [
       "Service Robot",
       "Service & Cleaning Robots"
@@ -16589,7 +16649,12 @@
       "assets/products/insitools-bb200-industrial-boring-machine/01.webp"
     ],
     "logo": "insitools",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "BB200 Datasheet",
+        "file": "https://drive.google.com/file/d/1qTpcbSCgzA0n2EzOP4RqNm3nwG8OyWb-/view?usp=sharing"
+      }
+    ],
     "tags": [
       "Portable (Insitu) Machines",
       "Boring Machines",
@@ -16624,7 +16689,12 @@
       "assets/products/insitools-bb40-portable-boring-machine/01.webp"
     ],
     "logo": "insitools",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "BB40 Datasheet",
+        "file": "https://drive.google.com/file/d/1OmY7Ix_rNhTnF4bgnlCDHkMDJuDyWGqd/view?usp=sharing"
+      }
+    ],
     "tags": [
       "Portable (Insitu) Machines",
       "Boring Machines",
@@ -16659,7 +16729,12 @@
       "assets/products/insitools-bb50-portable-boring-machine/01.webp"
     ],
     "logo": "insitools",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "BB50 Datasheet",
+        "file": "https://drive.google.com/file/d/1O0LpurEAIh4monwEIxLELt19H5SaNDM9/view?usp=sharing"
+      }
+    ],
     "tags": [
       "Portable (Insitu) Machines",
       "Boring Machines",
@@ -16694,7 +16769,12 @@
       "assets/products/insitools-bb60-portable-boring-machine/01.webp"
     ],
     "logo": "insitools",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "BB60 Datasheet",
+        "file": "https://drive.google.com/file/d/1lMoGQ6lUp9iBfO1w1y4pc3PfTTGpECio/view?usp=sharing"
+      }
+    ],
     "tags": [
       "Portable (Insitu) Machines",
       "Boring Machines",
@@ -16833,7 +16913,12 @@
       "assets/products/insitools-enclosed-wedge-lapping-cabinet-wl-100-400-e/01.webp"
     ],
     "logo": "insitools",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "WL-100/400-E Datasheet",
+        "file": "https://drive.google.com/file/d/1F8Ek0kbvQzOQuhuan1ohlZxdsYcDdwWY/view?usp=sharing"
+      }
+    ],
     "tags": [
       "Portable (Insitu) Machines",
       "Valve Solution",
@@ -17289,7 +17374,12 @@
       "assets/products/insitools-high-flow-electric-hydraulic-power-unit-hp-700/01.webp"
     ],
     "logo": "insitools",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "HP-700 Datasheet",
+        "file": "https://drive.google.com/file/d/1Jryu2YJaAgDy5JE2n56qy2cVvAyKZlwo/view?usp=sharing"
+      }
+    ],
     "tags": [
       "Portable (Insitu) Machines",
       "Hydraulic Tools",
@@ -17475,7 +17565,12 @@
       "assets/products/insitools-portable-boring-machine-pb-200/01.webp"
     ],
     "logo": "insitools",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "PB-200 Datasheet",
+        "file": "https://drive.google.com/file/d/1_Umkc_7Jf3MDbAPUK8XuBd2ZXpUb4dLi/view?usp=sharing"
+      }
+    ],
     "tags": [
       "Portable (Insitu) Machines",
       "Boring Machines",
@@ -17510,7 +17605,12 @@
       "assets/products/insitools-portable-boring-machine-pb-400/01.webp"
     ],
     "logo": "insitools",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "PB-400 Datasheet",
+        "file": "https://drive.google.com/file/d/1H9s9HtA3sV-iWGzouAzP1_0BwhMxCcH-/view?usp=sharing"
+      }
+    ],
     "tags": [
       "Portable (Insitu) Machines",
       "Boring Machines",
@@ -17545,7 +17645,12 @@
       "assets/products/insitools-portable-boring-machine-pb-600/01.webp"
     ],
     "logo": "insitools",
-    "datasheets": [],
+    "datasheets": [
+      {
+        "label": "PB-600 Datasheet",
+        "file": "https://drive.google.com/file/d/1y8NSCIa11NKCaFttFrjaoLEmHBB7tk69/view?usp=sharing"
+      }
+    ],
     "tags": [
       "Portable (Insitu) Machines",
       "Boring Machines",

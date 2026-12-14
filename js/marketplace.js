@@ -621,10 +621,15 @@ function detailExtras(product) {
     : `<ul class="detail-list">${items.map(item => `<li>${escapeHTML(item)}</li>`).join("")}</ul>`;
 }
 
+function safeDatasheet(value) {
+  if (safeAssetPath(value)) return value;
+  return /^https:\/\/(drive\.google\.com|insitools\.com|robota1\.com)\/[^\s"'<>]+$/.test(String(value || "")) ? value : "";
+}
+
 function datasheetLinks(product) {
-  const sheets = Array.isArray(product.datasheets) ? product.datasheets.filter(sheet => safeAssetPath(sheet.file)) : [];
+  const sheets = Array.isArray(product.datasheets) ? product.datasheets.filter(sheet => safeDatasheet(sheet.file)) : [];
   if (!sheets.length) return "";
-  return `<div class="datasheet-row">${sheets.map(sheet => `<a class="datasheet-link" href="${escapeHTML(sheet.file)}" target="_blank" rel="noopener">📄 ${escapeHTML(sheet.label)} (PDF)</a>`).join("")}</div>`;
+  return `<div class="datasheet-row">${sheets.map(sheet => `<a class="datasheet-link" href="${escapeHTML(sheet.file)}" target="_blank" rel="noopener">📄 Download ${escapeHTML(sheet.label)} (PDF)</a>`).join("")}</div>`;
 }
 
 function openDetails(id) {
