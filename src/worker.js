@@ -222,7 +222,7 @@ async function callClaude(env, system, messages) {
     },
     body: JSON.stringify({
       model: env.CLAUDE_MODEL || "claude-haiku-5-5",
-      max_tokens: 220,
+      max_tokens: 700,
       system,
       tools: [SAVE_LEAD_TOOL],
       messages
@@ -265,6 +265,7 @@ async function handleChat(request, env) {
     const toolUses = (result.content || []).filter((b) => b.type === "tool_use");
     const text = (result.content || []).filter((b) => b.type === "text").map((b) => b.text).join("\n").trim();
     if (result.stop_reason !== "tool_use" || !toolUses.length) {
+      if (!text) console.log("Empty reply", result.stop_reason, JSON.stringify(result.content || []).slice(0, 300));
       return json(200, { reply: text || "Sorry, I could not prepare a reply. Please contact our team." });
     }
     const toolResults = [];

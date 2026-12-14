@@ -3,7 +3,7 @@ const ARS_DEFAULT_RATE = 5;                         // % used when a product has
 
 /* Edit CATEGORIES and PROMOS here; add or update listings in data/products.json. */
 const CATEGORIES = {
-  "Robotics / Automation": ["AGV", "Cobot", "Manipulator"],
+  "Robotics / Automation": ["AGV", "Cobot", "Manipulator", "Service Robot"],
   "On-site Machine Tools": ["Portable (Insitu) Machines", "Machine Tools", "Tube Expanders & Maintenance Tools"],
   "Engine Rebuilding": ["Engine Rebuilding Equipment", "Surface Technology & Coating"],
   "Material Handling": ["Scissor Lifts", "Vacuum Lifter", "Magnet Lifter", "Drum Handling", "Battery Stacker", "Material Handling Equipment"],
