@@ -1,5 +1,306 @@
 [
  {
+  "id": "iimt-ci-03",
+  "name": "IIMT Collaborative Robot CI-03",
+  "brand": "IIMT",
+  "model": "CI-03",
+  "group": "Robotics / Automation",
+  "category": "Cobot",
+  "description": "Compact cobot for small parts, screw locking and electronics assembly. Six-axis collaborative robot (cobot) from the IIMT CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
+  "details": [
+   "Applications: welding, CNC machine tending, packing and palletizing, screw locking, assembly, spraying and polishing.",
+   "Landing page: /iimt-cobot"
+  ],
+  "image": "assets/products/iimt-ci-03/thumb.webp",
+  "images": [
+   "assets/products/iimt-ci-03/01.webp"
+  ],
+  "logo": "",
+  "datasheets": [],
+  "tags": [
+   "Cobot",
+   "Collaborative robot",
+   "IIMT",
+   "Robot arm"
+  ],
+  "specs": {
+   "Model": "CI-03",
+   "Payload": "3 kg",
+   "Reach": "600 mm",
+   "Repeatability": "±0.02 mm",
+   "Max TCP speed": "2 m/s",
+   "Robot weight": "13 kg",
+   "Rated power": "200 W",
+   "Axes": "6 rotating joints, ±360°",
+   "Protection": "IP54",
+   "Controller I/O": "16 DI / 16 DO / 4 AI / 4 AO",
+   "Communication": "TCP/IP, Modbus TCP, RS-485"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 5
+ },
+ {
+  "id": "iimt-ci-05",
+  "name": "IIMT Collaborative Robot CI-05",
+  "brand": "IIMT",
+  "model": "CI-05",
+  "group": "Robotics / Automation",
+  "category": "Cobot",
+  "description": "General-purpose cobot for pick and place, machine tending and packing. Six-axis collaborative robot (cobot) from the IIMT CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
+  "details": [
+   "Applications: welding, CNC machine tending, packing and palletizing, screw locking, assembly, spraying and polishing.",
+   "Landing page: /iimt-cobot"
+  ],
+  "image": "assets/products/iimt-ci-05/thumb.webp",
+  "images": [
+   "assets/products/iimt-ci-05/01.webp"
+  ],
+  "logo": "",
+  "datasheets": [],
+  "tags": [
+   "Cobot",
+   "Collaborative robot",
+   "IIMT",
+   "Robot arm"
+  ],
+  "specs": {
+   "Model": "CI-05",
+   "Payload": "5 kg",
+   "Reach": "900 mm",
+   "Repeatability": "±0.02 mm",
+   "Max TCP speed": "2.5 m/s",
+   "Robot weight": "21 kg",
+   "Rated power": "300 W",
+   "Axes": "6 rotating joints, ±360°",
+   "Protection": "IP54",
+   "Controller I/O": "16 DI / 16 DO / 4 AI / 4 AO",
+   "Communication": "TCP/IP, Modbus TCP, RS-485"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 6
+ },
+ {
+  "id": "iimt-ci-w05",
+  "name": "IIMT Collaborative Robot CI-W05",
+  "brand": "IIMT",
+  "model": "CI-W05",
+  "group": "Robotics / Automation",
+  "category": "Cobot",
+  "description": "Welding version of the CI-05 for repeatable cobot welding. Six-axis collaborative robot (cobot) from the IIMT CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
+  "details": [
+   "Applications: welding, CNC machine tending, packing and palletizing, screw locking, assembly, spraying and polishing.",
+   "Landing page: /iimt-cobot"
+  ],
+  "image": "assets/products/iimt-ci-w05/thumb.webp",
+  "images": [
+   "assets/products/iimt-ci-w05/01.webp"
+  ],
+  "logo": "",
+  "datasheets": [],
+  "tags": [
+   "Cobot",
+   "Collaborative robot",
+   "IIMT",
+   "Robot arm",
+   "Welding robot"
+  ],
+  "specs": {
+   "Model": "CI-W05",
+   "Payload": "5 kg",
+   "Reach": "900 mm",
+   "Repeatability": "±0.02 mm",
+   "Max TCP speed": "2.5 m/s",
+   "Robot weight": "21 kg",
+   "Rated power": "300 W",
+   "Axes": "6 rotating joints, ±360°",
+   "Protection": "IP54",
+   "Controller I/O": "16 DI / 16 DO / 4 AI / 4 AO",
+   "Communication": "TCP/IP, Modbus TCP, RS-485"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 7
+ },
+ {
+  "id": "iimt-ci-10",
+  "name": "IIMT Collaborative Robot CI-10",
+  "brand": "IIMT",
+  "model": "CI-10",
+  "group": "Robotics / Automation",
+  "category": "Cobot",
+  "description": "Mid-size cobot for CNC machine tending, palletizing and assembly lines. Six-axis collaborative robot (cobot) from the IIMT CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
+  "details": [
+   "Applications: welding, CNC machine tending, packing and palletizing, screw locking, assembly, spraying and polishing.",
+   "Landing page: /iimt-cobot"
+  ],
+  "image": "assets/products/iimt-ci-10/thumb.webp",
+  "images": [
+   "assets/products/iimt-ci-10/01.webp"
+  ],
+  "logo": "",
+  "datasheets": [],
+  "tags": [
+   "Cobot",
+   "Collaborative robot",
+   "IIMT",
+   "Robot arm"
+  ],
+  "specs": {
+   "Model": "CI-10",
+   "Payload": "10 kg",
+   "Reach": "1300 mm",
+   "Repeatability": "±0.05 mm",
+   "Max TCP speed": "3 m/s",
+   "Robot weight": "38 kg",
+   "Rated power": "500 W",
+   "Axes": "6 rotating joints, ±360°",
+   "Protection": "IP54",
+   "Controller I/O": "16 DI / 16 DO / 4 AI / 4 AO",
+   "Communication": "TCP/IP, Modbus TCP, RS-485"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 8
+ },
+ {
+  "id": "iimt-ci-16",
+  "name": "IIMT Collaborative Robot CI-16",
+  "brand": "IIMT",
+  "model": "CI-16",
+  "group": "Robotics / Automation",
+  "category": "Cobot",
+  "description": "Heavy-payload cobot for larger parts, packing and palletizing. Six-axis collaborative robot (cobot) from the IIMT CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
+  "details": [
+   "Applications: welding, CNC machine tending, packing and palletizing, screw locking, assembly, spraying and polishing.",
+   "Landing page: /iimt-cobot"
+  ],
+  "image": "assets/products/iimt-ci-16/thumb.webp",
+  "images": [
+   "assets/products/iimt-ci-16/01.webp"
+  ],
+  "logo": "",
+  "datasheets": [],
+  "tags": [
+   "Cobot",
+   "Collaborative robot",
+   "IIMT",
+   "Robot arm"
+  ],
+  "specs": {
+   "Model": "CI-16",
+   "Payload": "16 kg",
+   "Reach": "1500 mm",
+   "Repeatability": "±0.05 mm",
+   "Max TCP speed": "2 m/s",
+   "Robot weight": "62 kg",
+   "Rated power": "500 W",
+   "Axes": "6 rotating joints, ±360°",
+   "Protection": "IP54",
+   "Controller I/O": "16 DI / 16 DO / 4 AI / 4 AO",
+   "Communication": "TCP/IP, Modbus TCP, RS-485"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 9
+ },
+ {
+  "id": "iimt-ci-20",
+  "name": "IIMT Collaborative Robot CI-20",
+  "brand": "IIMT",
+  "model": "CI-20",
+  "group": "Robotics / Automation",
+  "category": "Cobot",
+  "description": "Largest standard CI model for heavy pick and place and palletizing. Six-axis collaborative robot (cobot) from the IIMT CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
+  "details": [
+   "Applications: welding, CNC machine tending, packing and palletizing, screw locking, assembly, spraying and polishing.",
+   "Landing page: /iimt-cobot"
+  ],
+  "image": "assets/products/iimt-ci-20/thumb.webp",
+  "images": [
+   "assets/products/iimt-ci-20/01.webp"
+  ],
+  "logo": "",
+  "datasheets": [],
+  "tags": [
+   "Cobot",
+   "Collaborative robot",
+   "IIMT",
+   "Robot arm"
+  ],
+  "specs": {
+   "Model": "CI-20",
+   "Payload": "20 kg",
+   "Reach": "1650 mm",
+   "Repeatability": "±0.05 mm",
+   "Max TCP speed": "4 m/s",
+   "Robot weight": "63 kg",
+   "Rated power": "avg 1200 W, max 3000 W",
+   "Axes": "6 rotating joints, ±360°",
+   "Protection": "IP54",
+   "Controller I/O": "16 DI / 16 DO / 4 AI / 4 AO",
+   "Communication": "TCP/IP, Modbus TCP, RS-485"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 10
+ },
+ {
+  "id": "insitools-pb300-super",
+  "name": "Insitools PB-300 Super Line Boring & Bore Welding Machine",
+  "brand": "Insitools",
+  "model": "PB-300 Super",
+  "group": "On-site Machine Tools",
+  "category": "Portable (Insitu) Machines",
+  "description": "Portable line boring and bore welding machine with five functions in one setup: line boring 40–300 mm, automatic spiral bore welding, sector welding, jump welding and optional flange facing. Repairs worn bores on site without dismantling the part. 3,100 W servo drive, 130 Nm, 55–255 rpm stepless.",
+  "details": [
+   "Landing page: /insitools-pb300-super"
+  ],
+  "image": "assets/products/insitools-pb300-super/thumb.webp",
+  "images": [
+   "assets/products/insitools-pb300-super/01.webp"
+  ],
+  "logo": "insitools",
+  "datasheets": [],
+  "tags": [
+   "Portable (Insitu) Machines",
+   "Line boring",
+   "Bore welding",
+   "On-site machining"
+  ],
+  "specs": {
+   "Model": "PB-300 Super",
+   "Line boring range": "40–300 mm",
+   "Standard boring bar": "50 × 1600 mm",
+   "Output speed": "55–255 rpm, stepless",
+   "Axial feed": "Auto / manual, 0.01–0.5 mm/rev",
+   "Cutting thickness": "0.02–8 mm",
+   "Servo motor": "220 V, 50–60 Hz, 3,100 W",
+   "Output torque": "130 Nm",
+   "Welding bore range": "45–160 mm (optional kit)",
+   "Welding wire": "0.8 / 1.0 / 1.2 mm, CO2",
+   "Flange facing": "120–300 mm (optional)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 5
+ },
+ {
   "id": "jaten-ln2000-mb2035",
   "name": "Forklift Truck LN2000-MB2035",
   "brand": "JATEN",
