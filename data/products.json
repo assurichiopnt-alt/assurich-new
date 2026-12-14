@@ -1,5 +1,764 @@
 [
  {
+  "id": "edmolift-wp-55xs",
+  "name": "Edmolift Work Positioner WP 55XS",
+  "brand": "Edmolift",
+  "model": "WP 55XS",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "55 kg capacity, 965 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 55XS",
+   "Art. no.": "WPR-55-1110",
+   "Capacity": "55 kg",
+   "Lift stroke": "965 mm",
+   "Total height": "1290 mm",
+   "Lift speed": "120 mm/s",
+   "Leg options": "A, C, S",
+   "Batteries": "2 x AGM (24 V - 9 Ah)",
+   "Weight": "33 kg",
+   "Stainless steel version": "WP 55XS-SS (Art. no. WPR-55-1110-SS, 44 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 20
+ },
+ {
+  "id": "edmolift-wp-55s",
+  "name": "Edmolift Work Positioner WP 55S",
+  "brand": "Edmolift",
+  "model": "WP 55S",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "55 kg capacity, 1200 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 55S",
+   "Art. no.": "WPR-55-2110",
+   "Capacity": "55 kg",
+   "Lift stroke": "1200 mm",
+   "Total height": "1530 mm",
+   "Lift speed": "120 mm/s",
+   "Leg options": "A, C, S",
+   "Batteries": "2 x AGM (24 V - 9 Ah)",
+   "Weight": "35 kg",
+   "Stainless steel version": "WP 55S-SS (Art. no. WPR-55-2110-SS, 46 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 21
+ },
+ {
+  "id": "edmolift-wp-55m",
+  "name": "Edmolift Work Positioner WP 55M",
+  "brand": "Edmolift",
+  "model": "WP 55M",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "55 kg capacity, 1600 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 55M",
+   "Art. no.": "WPR-55-3110",
+   "Capacity": "55 kg",
+   "Lift stroke": "1600 mm",
+   "Total height": "1940 mm",
+   "Lift speed": "120 mm/s",
+   "Leg options": "A, C, S",
+   "Batteries": "2 x AGM (24 V - 9 Ah)",
+   "Weight": "37 kg",
+   "Stainless steel version": "WP 55M-SS (Art. no. WPR-55-3110-SS, 48 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 22
+ },
+ {
+  "id": "edmolift-wp-65xs",
+  "name": "Edmolift Work Positioner WP 65XS",
+  "brand": "Edmolift",
+  "model": "WP 65XS",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "65 kg capacity, 965 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 65XS",
+   "Art. no.": "WPR-65-1110",
+   "Capacity": "65 kg",
+   "Lift stroke": "965 mm",
+   "Total height": "1290 mm",
+   "Lift speed": "50/120 mm/s",
+   "Leg options": "A, C, S",
+   "Batteries": "2 x AGM (24 V - 9 Ah)",
+   "Weight": "37 kg",
+   "Stainless steel version": "WP 65XS-SS (Art. no. WPR-65-1110-SS, 46 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 23
+ },
+ {
+  "id": "edmolift-wp-65s",
+  "name": "Edmolift Work Positioner WP 65S",
+  "brand": "Edmolift",
+  "model": "WP 65S",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "65 kg capacity, 1200 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 65S",
+   "Art. no.": "WPR-65-2110",
+   "Capacity": "65 kg",
+   "Lift stroke": "1200 mm",
+   "Total height": "1530 mm",
+   "Lift speed": "50/120 mm/s",
+   "Leg options": "A, C, S",
+   "Batteries": "2 x AGM (24 V - 9 Ah)",
+   "Weight": "39 kg",
+   "Stainless steel version": "WP 65S-SS (Art. no. WPR-65-2110-SS, 48 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 24
+ },
+ {
+  "id": "edmolift-wp-65m",
+  "name": "Edmolift Work Positioner WP 65M",
+  "brand": "Edmolift",
+  "model": "WP 65M",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "65 kg capacity, 1600 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 65M",
+   "Art. no.": "WPR-65-3110",
+   "Capacity": "65 kg",
+   "Lift stroke": "1600 mm",
+   "Total height": "1940 mm",
+   "Lift speed": "50/120 mm/s",
+   "Leg options": "A, C, S",
+   "Batteries": "2 x AGM (24 V - 9 Ah)",
+   "Weight": "41 kg",
+   "Stainless steel version": "WP 65M-SS (Art. no. WPR-65-3110-SS, 50 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 25
+ },
+ {
+  "id": "edmolift-wp-85s",
+  "name": "Edmolift Work Positioner WP 85S",
+  "brand": "Edmolift",
+  "model": "WP 85S",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "85 kg capacity, 1220 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 85S",
+   "Art. no.": "WPR-85-2120",
+   "Capacity": "85 kg",
+   "Lift stroke": "1220 mm",
+   "Total height": "1560 mm",
+   "Lift speed": "50/120 mm/s",
+   "Leg options": "C, S",
+   "Batteries": "2 x AGM (24 V - 9 Ah)",
+   "Weight": "45 kg",
+   "Stainless steel version": "WP 85S-SS (Art. no. WPR-85-2120-SS, 50 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 26
+ },
+ {
+  "id": "edmolift-wp-85m",
+  "name": "Edmolift Work Positioner WP 85M",
+  "brand": "Edmolift",
+  "model": "WP 85M",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "85 kg capacity, 1600 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 85M",
+   "Art. no.": "WPR-85-3120",
+   "Capacity": "85 kg",
+   "Lift stroke": "1600 mm",
+   "Total height": "1940 mm",
+   "Lift speed": "50/120 mm/s",
+   "Leg options": "C, S",
+   "Batteries": "2 x AGM (24 V - 9 Ah)",
+   "Weight": "48 kg",
+   "Stainless steel version": "WP 85M-SS (Art. no. WPR-85-3120-SS, 52 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 27
+ },
+ {
+  "id": "edmolift-wp-85l",
+  "name": "Edmolift Work Positioner WP 85L",
+  "brand": "Edmolift",
+  "model": "WP 85L",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "85 kg capacity, 2050 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 85L",
+   "Art. no.": "WPR-85-4120",
+   "Capacity": "85 kg",
+   "Lift stroke": "2050 mm",
+   "Total height": "2390 mm",
+   "Lift speed": "50/120 mm/s",
+   "Leg options": "S",
+   "Batteries": "2 x AGM (24 V - 9 Ah)",
+   "Weight": "60 kg",
+   "Stainless steel version": "WP 85L-SS (Art. no. WPR-85-4120-SS, 54 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 28
+ },
+ {
+  "id": "edmolift-wp-125s",
+  "name": "Edmolift Work Positioner WP 125S",
+  "brand": "Edmolift",
+  "model": "WP 125S",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "125 kg capacity, 1220 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 125S",
+   "Art. no.": "WPR-125-2120",
+   "Capacity": "125 kg",
+   "Lift stroke": "1220 mm",
+   "Total height": "1560 mm",
+   "Lift speed": "50/120 mm/s",
+   "Leg options": "C, S",
+   "Batteries": "2 x AGM (24 V - 9 Ah)",
+   "Weight": "58 kg",
+   "Stainless steel version": "WP 125S-SS (Art. no. WPR-125-2120-SS, 63 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 29
+ },
+ {
+  "id": "edmolift-wp-125m",
+  "name": "Edmolift Work Positioner WP 125M",
+  "brand": "Edmolift",
+  "model": "WP 125M",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "125 kg capacity, 1600 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 125M",
+   "Art. no.": "WPR-125-3120",
+   "Capacity": "125 kg",
+   "Lift stroke": "1600 mm",
+   "Total height": "1940 mm",
+   "Lift speed": "50/120 mm/s",
+   "Leg options": "C, S",
+   "Batteries": "2 x AGM (24 V - 9 Ah)",
+   "Weight": "60 kg",
+   "Stainless steel version": "WP 125M-SS (Art. no. WPR-125-3120-SS, 65 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 30
+ },
+ {
+  "id": "edmolift-wp-125l",
+  "name": "Edmolift Work Positioner WP 125L",
+  "brand": "Edmolift",
+  "model": "WP 125L",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "110 kg capacity, 2050 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 125L",
+   "Art. no.": "WPR-125-4120",
+   "Capacity": "110 kg",
+   "Lift stroke": "2050 mm",
+   "Total height": "2390 mm",
+   "Lift speed": "50/120 mm/s",
+   "Leg options": "S",
+   "Batteries": "2 x AGM (24 V - 9 Ah)",
+   "Weight": "63 kg",
+   "Stainless steel version": "WP 125L-SS (Art. no. WPR-125-4120-SS, 68 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 31
+ },
+ {
+  "id": "edmolift-wp-205s",
+  "name": "Edmolift Work Positioner WP 205S",
+  "brand": "Edmolift",
+  "model": "WP 205S",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "205 kg capacity, 1180 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 205S",
+   "Art. no.": "WPR-205-2121",
+   "Capacity": "205 kg",
+   "Lift stroke": "1180 mm",
+   "Total height": "1560 mm",
+   "Lift speed": "50/120 mm/s",
+   "Leg options": "C, S",
+   "Batteries": "4 x AGM (24 V - 18 Ah)",
+   "Weight": "86 kg",
+   "Stainless steel version": "WP 205S-SS (Art. no. WPR-205-2121-SS, 86 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 32
+ },
+ {
+  "id": "edmolift-wp-205m",
+  "name": "Edmolift Work Positioner WP 205M",
+  "brand": "Edmolift",
+  "model": "WP 205M",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "205 kg capacity, 1560 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 205M",
+   "Art. no.": "WPR-205-3121",
+   "Capacity": "205 kg",
+   "Lift stroke": "1560 mm",
+   "Total height": "1940 mm",
+   "Lift speed": "50/120 mm/s",
+   "Leg options": "C, S",
+   "Batteries": "4 x AGM (24 V - 18 Ah)",
+   "Weight": "89 kg",
+   "Stainless steel version": "WP 205M-SS (Art. no. WPR-205-3121-SS, 90 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 33
+ },
+ {
+  "id": "edmolift-wp-205l",
+  "name": "Edmolift Work Positioner WP 205L",
+  "brand": "Edmolift",
+  "model": "WP 205L",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "180 kg capacity, 2000 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 205L",
+   "Art. no.": "WPR-205-4121",
+   "Capacity": "180 kg",
+   "Lift stroke": "2000 mm",
+   "Total height": "2390 mm",
+   "Lift speed": "50/120 mm/s",
+   "Leg options": "S",
+   "Batteries": "4 x AGM (24 V - 18 Ah)",
+   "Weight": "94 kg",
+   "Stainless steel version": "WP 205L-SS (Art. no. WPR-205-4121-SS, 93 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 34
+ },
+ {
+  "id": "edmolift-wp-285m",
+  "name": "Edmolift Work Positioner WP 285M",
+  "brand": "Edmolift",
+  "model": "WP 285M",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "285 kg capacity, 1440 mm lift stroke. Battery-powered Work Positioner (4th generation) for heavy lifting in confined spaces. Reinforced toothed-belt drive, shielded moving parts, overload protection and an anti-crushing system. Over 100 standard tools: platforms, forks, booms, grippers and lifting arms. Also available in stainless steel (IP65) and in conductive execution for ESD-sensitive areas such as data centers and electronics.",
+  "details": [
+   "Lifting capacity applies to an evenly distributed load and decreases with the weight of the mounted tool.",
+   "A complete product needs legs and a tool selected.",
+   "Data center use: lifting servers, batteries and components at rack height. See /edmolift-data-center"
+  ],
+  "image": "assets/products/edmolift-wp-series/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-series/02.webp",
+   "assets/products/edmolift-wp-series/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling",
+   "Data center",
+   "Ergonomic lifting"
+  ],
+  "specs": {
+   "Model": "WP 285M",
+   "Art. no.": "WPR-285-3121",
+   "Capacity": "285 kg",
+   "Lift stroke": "1440 mm",
+   "Total height": "2000 mm",
+   "Lift speed": "50/120 mm/s",
+   "Leg options": "S",
+   "Batteries": "1 x Li (48 V - 18 Ah)",
+   "Weight": "151 kg",
+   "Stainless steel version": "WP 285M-SS (Art. no. WPR-285-3121-SS, 155 kg)"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 35
+ },
+ {
+  "id": "edmolift-wp-one",
+  "name": "Edmolift Work Positioner WP ONE",
+  "brand": "Edmolift",
+  "model": "WP ONE",
+  "group": "Material Handling",
+  "category": "Material Handling Equipment",
+  "description": "Compact, highly manoeuvrable lift trolley for cartons, paper, supplies and small parts up to 60 kg. Powder-coated aluminium platform, lithium battery, delivered in a box and assembled in three steps.",
+  "details": [
+   "Package: mast with motor and control unit, handle, legs, platform, lithium battery, external charger, mounting kit."
+  ],
+  "image": "assets/products/edmolift-wp-one/thumb.webp",
+  "images": [
+   "assets/products/edmolift-wp-one/01.webp"
+  ],
+  "logo": "edmolift",
+  "datasheets": [],
+  "tags": [
+   "Work Positioner",
+   "Lift trolley",
+   "Material handling"
+  ],
+  "specs": {
+   "Model": "WP ONE",
+   "Art. no.": "WPR-DYNAMIC-01",
+   "Capacity": "60 kg",
+   "Lift stroke": "1200 mm",
+   "Total height": "1550 mm",
+   "Platform": "400 x 400 mm",
+   "Lift speed": "110 mm/s",
+   "Battery": "1 x Li (24 V - 10 Ah)",
+   "Weight": "31 kg"
+  },
+  "promo": "",
+  "seller": "official",
+  "url": "",
+  "source_url": "",
+  "rank": 36
+ },
+ {
   "id": "iimt-ci-03",
   "name": "IIMT Collaborative Robot CI-03",
   "brand": "IIMT",
@@ -12453,153 +13212,6 @@
   "rank": 100
  },
  {
-  "id": "edmolift-wp-70-ss",
-  "name": "Edmolift Stainless Steel Work Positioner WP 70 SS",
-  "brand": "Edmolift",
-  "model": "WP 70 SS",
-  "group": "Material Handling",
-  "category": "Scissor Lifts",
-  "description": "The lifting trolleys in the stainless steel series effectively handle weights of up to 300 kg and is designed with the best ergonomics and flexibility in mind. The entire series can be specially adapted to suit your specific needs.",
-  "details": [
-   "WORK POSITIONERS IN STAINLESS STEEL FOR FOOD, PHARMA AND CLEAN ROOM",
-   "The Stainless steel series stand out with its many options, the stable design and outstanding maneuverability.The WP 70 SS models are semi stainless with mast in aluminum, the WP 70 SS model cannot be flushed.The lift trolleys are developed with high flexibility in mind, the stainless steel series can be tailor-made to suit your particular need. Leg frames are available in different lengths and widths."
-  ],
-  "image": "assets/products/edmolift-wp-70-ss/thumb.webp",
-  "images": [
-   "assets/products/edmolift-wp-70-ss/01.webp",
-   "assets/products/edmolift-wp-70-ss/02.webp",
-   "assets/products/edmolift-wp-70-ss/03.webp"
-  ],
-  "logo": "edmolift",
-  "datasheets": [
-   {
-    "label": "WP_70_SS_2018-06-15",
-    "file": "assets/datasheets/edmolift-wp-70-ss/wp-70-ss-2018-06-15.pdf"
-   }
-  ],
-  "tags": [
-   "Scissor Lifts"
-  ],
-  "specs": {
-   "Model": "WP 70 SS",
-   "Art. no.": "87687",
-   "Capacity": "70 kg",
-   "Max. platform height": "1384 mm",
-   "Closed height": "139 mm",
-   "Length": "747 mm",
-   "Width": "560 mm",
-   "Height": "1512 mm",
-   "Lifting time mm/sec": "125 mm",
-   "Loading area width": "495 mm",
-   "Loading area length": "495 mm",
-   "Battery": "24V/7,2Ah",
-   "Charger": "1,8A/24V",
-   "Weight pack. incl.": "30 kg"
-  },
-  "promo": "",
-  "seller": "official",
-  "url": "",
-  "source_url": "https://www.assurich.com/en/scissor-lifts/293-edmolift-stainless-steel-work-positioner-wp-70-ss.html",
-  "rank": 100
- },
- {
-  "id": "edmolift-wp-70em-ss",
-  "name": "Edmolift Stainless Steel Work Positioner WP 70EM SS",
-  "brand": "Edmolift",
-  "model": "WP 70EM SS",
-  "group": "Material Handling",
-  "category": "Scissor Lifts",
-  "description": "The lifting trolleys in the stainless steel series effectively handle weights of up to 300 kg and is designed with the best ergonomics and flexibility in mind. The entire series can be specially adapted to suit your specific needs.",
-  "details": [
-   "WORK POSITIONERS IN STAINLESS STEEL FOR FOOD, PHARMA AND CLEAN ROOM",
-   "The Stainless steel series stand out with its many options, the stable design and outstanding maneuverability.The WP 70 SS models are semi stainless with mast in aluminum, the WP 70 SS model cannot be flushed.The lift trolleys are developed with high flexibility in mind, the stainless steel series can be tailor-made to suit your particular need. Leg frames are available in different lengths and widths."
-  ],
-  "image": "assets/products/edmolift-wp-70em-ss/thumb.webp",
-  "images": [
-   "assets/products/edmolift-wp-70em-ss/01.webp"
-  ],
-  "logo": "edmolift",
-  "datasheets": [
-   {
-    "label": "WP_70EM_SS_2018-06-15",
-    "file": "assets/datasheets/edmolift-wp-70em-ss/wp-70em-ss-2018-06-15.pdf"
-   }
-  ],
-  "tags": [
-   "Scissor Lifts"
-  ],
-  "specs": {
-   "Model": "WP 70EM SS",
-   "Art. no.": "87688",
-   "Capacity": "70 kg",
-   "Max. platform height": "1784 mm",
-   "Closed height": "139 mm",
-   "Length": "747 mm",
-   "Width": "560 mm",
-   "Height": "1912 mm",
-   "Lifting time mm/sec": "125 mm",
-   "Loading area width": "495 mm",
-   "Loading area length": "495 mm",
-   "Battery": "24V/7,2Ah",
-   "Charger": "1,8A/24V",
-   "Weight pack. incl.": "32 kg"
-  },
-  "promo": "",
-  "seller": "official",
-  "url": "",
-  "source_url": "https://www.assurich.com/en/scissor-lifts/299-edmolift-stainless-steel-work-positioner-wp-70em-ss.html",
-  "rank": 100
- },
- {
-  "id": "edmolift-wp-70s-ss",
-  "name": "Edmolift Stainless Steel Work Positioner WP 70S SS",
-  "brand": "Edmolift",
-  "model": "WP 70S SS",
-  "group": "Material Handling",
-  "category": "Scissor Lifts",
-  "description": "The lifting trolleys in the stainless steel series effectively handle weights of up to 300 kg and is designed with the best ergonomics and flexibility in mind. The entire series can be specially adapted to suit your specific needs.",
-  "details": [
-   "WORK POSITIONERS IN STAINLESS STEEL FOR FOOD, PHARMA AND CLEAN ROOM",
-   "The Stainless steel series stand out with its many options, the stable design and outstanding maneuverability.",
-   "The WP 70 SS models are semi stainless with mast in aluminum, the WP 70 SS model cannot be flushed.The lift trolleys are developed with high flexibility in mind, the stainless steel series can be tailor-made to suit your particular need. Leg frames are available in different lengths and widths."
-  ],
-  "image": "assets/products/edmolift-wp-70s-ss/thumb.webp",
-  "images": [
-   "assets/products/edmolift-wp-70s-ss/01.webp"
-  ],
-  "logo": "edmolift",
-  "datasheets": [
-   {
-    "label": "WP_70S_SS_2018-06-15",
-    "file": "assets/datasheets/edmolift-wp-70s-ss/wp-70s-ss-2018-06-15.pdf"
-   }
-  ],
-  "tags": [
-   "Scissor Lifts"
-  ],
-  "specs": {
-   "Model": "WP 70S SS",
-   "Art. no.": "87686",
-   "Capacity": "70 kg",
-   "Max. platform height": "1089 mm",
-   "Closed height": "139 mm",
-   "Length": "747 mm",
-   "Width": "560 mm",
-   "Height": "1217 mm",
-   "Lifting time mm/sec": "125 mm",
-   "Loading area width": "495 mm",
-   "Loading area length": "495 mm",
-   "Battery": "24V/7,2Ah",
-   "Charger": "1,8A/24V",
-   "Weight pack. incl.": "29 kg"
-  },
-  "promo": "",
-  "seller": "official",
-  "url": "",
-  "source_url": "https://www.assurich.com/en/scissor-lifts/292-edmolift-stainless-steel-work-positioner-wp-70s-ss.html",
-  "rank": 100
- },
- {
   "id": "edmolift-ttv-2",
   "name": "Edmolift Truck Loader TTV 2",
   "brand": "Edmolift",
@@ -13469,299 +14081,6 @@
   "seller": "official",
   "url": "",
   "source_url": "https://www.assurich.com/en/scissor-lifts/245-edmolift-vertical-triple-scissor-lift-table-tst-2000.html",
-  "rank": 100
- },
- {
-  "id": "edmolift-wp-70em",
-  "name": "Edmolift Work Positioner WP 70EM",
-  "brand": "Edmolift",
-  "model": "WP 70EM",
-  "group": "Material Handling",
-  "category": "Scissor Lifts",
-  "description": "The lifting trolleys in the stainless steel series effectively handle weights of up to 300 kg and is designed with the best ergonomics and flexibility in mind. The entire series can be specially adapted to suit your specific needs.",
-  "details": [
-   "WORK POSITIONERS IN STAINLESS STEEL FOR FOOD, PHARMA AND CLEAN ROOM",
-   "The Stainless steel series stand out with its many options, the stable design and outstanding maneuverability.",
-   "The WP 70 SS models are semi stainless with mast in aluminum, the WP 70 SS model cannot be flushed.The lift trolleys are developed with high flexibility in mind, the stainless steel series can be tailor-made to suit your particular need. Leg frames are available in different lengths and widths."
-  ],
-  "image": "assets/products/edmolift-wp-70em/thumb.webp",
-  "images": [
-   "assets/products/edmolift-wp-70em/01.webp"
-  ],
-  "logo": "edmolift",
-  "datasheets": [
-   {
-    "label": "WP_70EM_2018-06-15",
-    "file": "assets/datasheets/edmolift-wp-70em/wp-70em-2018-06-15.pdf"
-   }
-  ],
-  "tags": [
-   "Scissor Lifts"
-  ],
-  "specs": {
-   "Model": "WP 70EM",
-   "Art. no.": "87420",
-   "Capacity": "70 kg",
-   "Max. platform height": "1757 mm",
-   "Closed height": "112 mm",
-   "Length": "677 mm",
-   "Width": "455 mm",
-   "Height": "1917 mm",
-   "Lifting time mm/sec": "125 mm",
-   "Loading area width": "450 mm",
-   "Loading area length": "400 mm",
-   "Battery": "24V/7,2Ah",
-   "Charger": "1,8A/24V",
-   "Weight pack. incl.": "30 kg"
-  },
-  "promo": "",
-  "seller": "official",
-  "url": "",
-  "source_url": "https://www.assurich.com/en/scissor-lifts/298-edmolift-work-positioner-wp-70em.html",
-  "rank": 100
- },
- {
-  "id": "edmolift-wp-70s",
-  "name": "Edmolift Work Positioner WP 70S",
-  "brand": "Edmolift",
-  "model": "WP 70S",
-  "group": "Material Handling",
-  "category": "Scissor Lifts",
-  "description": "The lifting trolleys in the stainless steel series effectively handle weights of up to 300 kg and is designed with the best ergonomics and flexibility in mind. The entire series can be specially adapted to suit your specific needs.",
-  "details": [
-   "WORK POSITIONERS FOR OFFICES, PRODUCTION AND RETAIL",
-   "The Commander series stand out with its outstanding maneuverability, intuitive control unit and stylish appearance. Lift trolleys in the commander series move, lift and handle up to 90 kilos simply and efficiently. The WP 70 SS models are semi stainless with mast in aluminum. Depending on model you can choose between Angled, Box, Straight or Sack Truck leg frames.",
-   "ChargerThe charger cannot overcharge the battery using an auto-cut-off function. The unit is suitable for most worldwide voltages.",
-   "Perfect weight distributionDue to the lifting mast positioning at the rear of the chassis, EdmoLift's Work Positioner has near perfect weight distribution, providing unrivalled maneuverability. The 100% vertical mast eliminates problems such as platform drift found on other products.",
-   "Compact designThe Work Positioner features an extremely compact design which is also very easy to clean.",
-   "Leg framesAll models can be equipped with a variety of different leg frames and also with wider or more narrow legs. Some models come with adjustable legs."
-  ],
-  "image": "assets/products/edmolift-wp-70s/thumb.webp",
-  "images": [
-   "assets/products/edmolift-wp-70s/01.webp"
-  ],
-  "logo": "edmolift",
-  "datasheets": [
-   {
-    "label": "WP_70S_2018-06-14",
-    "file": "assets/datasheets/edmolift-wp-70s/wp-70s-2018-06-14.pdf"
-   }
-  ],
-  "tags": [
-   "Scissor Lifts"
-  ],
-  "specs": {
-   "Model": "WP 70S",
-   "Art. no.": "87419",
-   "Capacity": "70 kg",
-   "Max. platform height": "1062 mm",
-   "Closed height": "112 mm",
-   "Length": "721 mm",
-   "Width": "450 mm",
-   "Height": "1225 mm",
-   "Lifting time mm/sec": "125 mm",
-   "Loading area width": "450 mm",
-   "Loading area length": "400 mm",
-   "Battery": "24V/7,2Ah",
-   "Charger": "1,8A/24V",
-   "Weight pack. incl.": "27 kg"
-  },
-  "promo": "",
-  "seller": "official",
-  "url": "",
-  "source_url": "https://www.assurich.com/en/scissor-lifts/290-edmolift-work-positioner-wp-70s.html",
-  "rank": 100
- },
- {
-  "id": "edmolift-wp-90",
-  "name": "Edmolift Work Positioner WP 90",
-  "brand": "Edmolift",
-  "model": "WP 90",
-  "group": "Material Handling",
-  "category": "Scissor Lifts",
-  "description": "The lifting trolleys in the stainless steel series effectively handle weights of up to 300 kg and is designed with the best ergonomics and flexibility in mind. The entire series can be specially adapted to suit your specific needs.",
-  "details": [
-   "WORK POSITIONERS IN STAINLESS STEEL FOR FOOD, PHARMA AND CLEAN ROOM",
-   "The Stainless steel series stand out with its many options, the stable design and outstanding maneuverability.The models 90 SS, 200 SS are IP66 and completely washable, designed in stainless steel. The WP 70 SS models are semi stainless with mast in aluminum, the WP 70 SS model cannot be flushed.The lift trolleys are developed with high flexibility in mind, the stainless steel series can be tailor-made to suit your particular need. Leg frames are available in different lengths and widths."
-  ],
-  "image": "assets/products/edmolift-wp-90/thumb.webp",
-  "images": [
-   "assets/products/edmolift-wp-90/01.webp"
-  ],
-  "logo": "edmolift",
-  "datasheets": [
-   {
-    "label": "WP_90_2018-06-15",
-    "file": "assets/datasheets/edmolift-wp-90/wp-90-2018-06-15.pdf"
-   }
-  ],
-  "tags": [
-   "Scissor Lifts"
-  ],
-  "specs": {
-   "Model": "WP 90",
-   "Art. no.": "87668",
-   "Capacity": "90 kg",
-   "Max. platform height": "1357 mm",
-   "Closed height": "112 mm",
-   "Length": "677 mm",
-   "Width": "455 mm",
-   "Height": "1517 mm",
-   "Lifting time mm/sec": "125 mm",
-   "Loading area width": "450 mm",
-   "Loading area length": "400 mm",
-   "Battery": "24V/7,2Ah",
-   "Charger": "1,8A/24V",
-   "Weight pack. incl.": "28 kg"
-  },
-  "promo": "",
-  "seller": "official",
-  "url": "",
-  "source_url": "https://www.assurich.com/en/scissor-lifts/304-edmolift-work-positioner-wp-90.html",
-  "rank": 100
- },
- {
-  "id": "edmolift-wp-90em",
-  "name": "Edmolift Work Positioner WP 90EM",
-  "brand": "Edmolift",
-  "model": "WP 90EM",
-  "group": "Material Handling",
-  "category": "Scissor Lifts",
-  "description": "The lifting trolleys in the stainless steel series effectively handle weights of up to 300 kg and is designed with the best ergonomics and flexibility in mind. The entire series can be specially adapted to suit your specific needs.",
-  "details": [
-   "WORK POSITIONERS IN STAINLESS STEEL FOR FOOD, PHARMA AND CLEAN ROOM",
-   "The Stainless steel series stand out with its many options, the stable design and outstanding maneuverability.The models 90 SS, 200 SS are IP66 and completely washable, designed in stainless steel. The WP 70 SS models are semi stainless with mast in aluminum, the WP 70 SS model cannot be flushed.The lift trolleys are developed with high flexibility in mind, the stainless steel series can be tailor-made to suit your particular need. Leg frames are available in different lengths and widths."
-  ],
-  "image": "assets/products/edmolift-wp-90em/thumb.webp",
-  "images": [
-   "assets/products/edmolift-wp-90em/01.webp"
-  ],
-  "logo": "edmolift",
-  "datasheets": [
-   {
-    "label": "WP_90EM_2018-06-15",
-    "file": "assets/datasheets/edmolift-wp-90em/wp-90em-2018-06-15.pdf"
-   }
-  ],
-  "tags": [
-   "Scissor Lifts"
-  ],
-  "specs": {
-   "Model": "WP 90EM",
-   "Art. no.": "87667",
-   "Capacity": "90 kg",
-   "Max. platform height": "1757 mm",
-   "Closed height": "112 mm",
-   "Length": "677 mm",
-   "Width": "455 mm",
-   "Height": "1917 mm",
-   "Lifting time mm/sec": "125 mm",
-   "Loading area width": "450 mm",
-   "Loading area length": "400 mm",
-   "Battery": "24V/7,2Ah",
-   "Charger": "1,8A/24V",
-   "Weight pack. incl.": "30 kg"
-  },
-  "promo": "",
-  "seller": "official",
-  "url": "",
-  "source_url": "https://www.assurich.com/en/scissor-lifts/302-edmolift-work-positioner-wp-90em.html",
-  "rank": 100
- },
- {
-  "id": "edmolift-wp-90s",
-  "name": "Edmolift Work Positioner WP 90S",
-  "brand": "Edmolift",
-  "model": "WP 90S",
-  "group": "Material Handling",
-  "category": "Scissor Lifts",
-  "description": "The lifting trolleys in the stainless steel series effectively handle weights of up to 300 kg and is designed with the best ergonomics and flexibility in mind. The entire series can be specially adapted to suit your specific needs.",
-  "details": [
-   "WORK POSITIONERS IN STAINLESS STEEL FOR FOOD, PHARMA AND CLEAN ROOM",
-   "The Stainless steel series stand out with its many options, the stable design and outstanding maneuverability.The models 90 SS, 200 SS are IP66 and completely washable, designed in stainless steel. The WP 70 SS models are semi stainless with mast in aluminum, the WP 70 SS model cannot be flushed.The lift trolleys are developed with high flexibility in mind, the stainless steel series can be tailor-made to suit your particular need. Leg frames are available in different lengths and widths."
-  ],
-  "image": "assets/products/edmolift-wp-90s/thumb.webp",
-  "images": [
-   "assets/products/edmolift-wp-90s/01.webp"
-  ],
-  "logo": "edmolift",
-  "datasheets": [
-   {
-    "label": "WP_90S_2018-06-15",
-    "file": "assets/datasheets/edmolift-wp-90s/wp-90s-2018-06-15.pdf"
-   }
-  ],
-  "tags": [
-   "Scissor Lifts"
-  ],
-  "specs": {
-   "Model": "WP 90S",
-   "Art. no.": "87669",
-   "Capacity": "90 kg",
-   "Max. platform height": "1062 mm",
-   "Closed height": "112 mm",
-   "Length": "721 mm",
-   "Width": "450 mm",
-   "Height": "1225 mm",
-   "Lifting time mm/sec": "125 mm",
-   "Loading area width": "450 mm",
-   "Loading area length": "400 mm",
-   "Battery": "24V/7,2Ah",
-   "Charger": "1,8A/24V",
-   "Weight pack. incl.": "27 kg"
-  },
-  "promo": "",
-  "seller": "official",
-  "url": "",
-  "source_url": "https://www.assurich.com/en/scissor-lifts/300-edmolift-work-positioner-wp-90s.html",
-  "rank": 100
- },
- {
-  "id": "edmolift-wp70",
-  "name": "Edmolift Work Positioner WP70",
-  "brand": "Edmolift",
-  "model": "WP70",
-  "group": "Material Handling",
-  "category": "Scissor Lifts",
-  "description": "The lifting trolleys in the stainless steel series effectively handle weights of up to 300 kg and is designed with the best ergonomics and flexibility in mind. The entire series can be specially adapted to suit your specific needs.",
-  "details": [
-   "ChargerThe charger cannot overcharge the battery using an auto-cut-off function. The unit is suitable for most worldwide voltages.",
-   "Perfect weight distributionDue to the lifting mast positioning at the rear of the chassis, EdmoLift's Work Positioner has near perfect weight distribution, providing unrivalled maneuverability. The 100% vertical mast eliminates problems such as platform drift found on other products.",
-   "Compact designThe Work Positioner features an extremely compact design which is also very easy to clean.",
-   "Leg framesAll models can be equipped with a variety of different leg frames and also with wider or more narrow legs. Some models come with adjustable legs."
-  ],
-  "image": "assets/products/edmolift-wp70/thumb.webp",
-  "images": [
-   "assets/products/edmolift-wp70/01.webp"
-  ],
-  "logo": "edmolift",
-  "datasheets": [
-   {
-    "label": "WP_70_2018-06-14",
-    "file": "assets/datasheets/edmolift-wp70/wp-70-2018-06-14.pdf"
-   }
-  ],
-  "tags": [
-   "Scissor Lifts"
-  ],
-  "specs": {
-   "Model": "WP70",
-   "Art. no.": "87418",
-   "Capacity": "70 kg",
-   "Closed height": "112 mm",
-   "Length": "677 mm",
-   "Width": "455 mm",
-   "Height": "1517 mm",
-   "Lifting time mm/sec": "125 mm",
-   "Loading area width": "500 mm",
-   "Loading area length": "400 mm",
-   "Battery": "24V/7,2Ah",
-   "Charger": "1,8A/24V"
-  },
-  "promo": "",
-  "seller": "official",
-  "url": "",
-  "source_url": "https://www.assurich.com/en/scissor-lifts/287-edmolift-work-positioner-wp70.html",
   "rank": 100
  },
  {
