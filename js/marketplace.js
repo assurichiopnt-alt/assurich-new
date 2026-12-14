@@ -31,7 +31,7 @@ const PROMOS = [
     short: "Free site survey",
     image: "images/brands/insitools.png",
     accent: "#45b7ff",
-    productId: "insitools-pff-610"
+    productId: "insitools-pb300-super"
   },
   {
     id: "lift-smarter",
