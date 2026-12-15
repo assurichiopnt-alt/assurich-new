@@ -381,7 +381,20 @@ function siteOrigin(url) {
 
 function clip(text, max) {
   const t = String(text || "").replace(/\s+/g, " ").trim();
-  return t.length <= max ? t : t.slice(0, max - 1).replace(/\s+\S*$/, "") + "…";
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max - 1);
+  const word = cut.replace(/\s+\S*$/, "");
+  return (word.length >= max * 0.6 ? word : cut) + "…";
+}
+// SEO title for a product page: brand + name; long names lead with brand + model so titles stay unique
+function productTitle(p) {
+  const brand = String(p.brand || ""), model = String(p.model || ""), name = String(p.name || "");
+  let full = name.toLowerCase().includes(brand.toLowerCase()) ? name : `${brand} ${name}`;
+  if (full.length > 54 && model && name.includes(model)) {
+    const rest = name.split(model).join("").split(new RegExp(brand.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i")).join("").replace(/\s+/g, " ").trim();
+    full = `${brand} ${model}${rest ? " – " + rest : ""}`;
+  }
+  return clip(full, 54) + " | ASSURICH";
 }
 
 async function productPage(request, env, url) {
@@ -393,10 +406,10 @@ async function productPage(request, env, url) {
   if (!p) return page;
   const base = siteOrigin(url);
   const link = `${base}/marketplace?product=${encodeURIComponent(p.id)}`;
-  const lead = [p.brand, p.model].filter(Boolean).join(" ");
   const name = p.name;
-  const title = clip(lead && !p.name.toLowerCase().startsWith(lead.toLowerCase()) ? `${lead} – ${name}` : name, 49) + " | ASSURICH";
-  const desc = clip(p.summary || `${p.name} by ${p.brand} (${p.category}). Request a quote and free ROI study from ASSURICH, with after-sales teams in 6 ASEAN countries.`, 155);
+  const title = productTitle(p);
+  const desc = clip(p.summary || (p.description && p.description.length >= 70 ? p.description
+    : `${p.name} by ${p.brand} (${p.category}). Request a quote and free ROI study from ASSURICH, with after-sales teams in 6 ASEAN countries.`), 155);
   const image = p.image ? `${base}/${p.image.replace(/^\/+/, "")}` : `${base}/images/og-marketplace.jpg`;
   const schema = {
     "@context": "https://schema.org", "@type": "Product",

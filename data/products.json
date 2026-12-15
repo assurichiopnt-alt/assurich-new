@@ -1138,7 +1138,7 @@
     "model": "LN2500-MFZ25SQC",
     "group": "Robotics / Automation",
     "category": "AGV",
-    "description": "Laser navigation, forward forklift track, online side charging",
+    "description": "JATEN Forward Forklift Track LN2500-MFZ25SQC (AGV) – Laser navigation, forward forklift track, online side charging. On the basis of retaining the main structure of the original car, carry out intelligent automatic electrical transformation and the technical index parameters consistent with the original car. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "1. On the basis of retaining the main structure of the original car, carry out intelligent automatic electrical transformation and the technical index parameters consistent with the original car",
       "2. Danaher Motion NDC8 Laser/Natural Navigation System, switchable between Laser Navigation and Natural Navigation",
@@ -1249,7 +1249,7 @@
     "model": "RMD160",
     "group": "Robotics / Automation",
     "category": "Cobot",
-    "description": "",
+    "description": "GSK High Efficiency Automation Industrial Palletizing Robot RMD160 (Cobot). Widely used in stacking, unstacking, transferring, stamping, loading and unloading in packing, drinking, chemical industry and food industry. Key specs: Payload 8-300 kg; Reach 562-3,400 mm; Repeat ±0.05-±0.10. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Widely used in stacking, unstacking, transferring, stamping, loading and unloading in packing, drinking, chemical industry and food industry."
     ],
@@ -1286,7 +1286,7 @@
     "model": "RB165A1",
     "group": "Robotics / Automation",
     "category": "Cobot",
-    "description": "",
+    "description": "GSK High Performance Multifunctional Industrial Handling Robot RB165A1-2790 (Cobot). Widely used in burnishing, polishing, machine loading/unloading and automatic transport on punching automation production lines. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Widely used in burnishing, polishing, machine loading/unloading and automatic transport on punching automation production lines."
     ],
@@ -1320,7 +1320,7 @@
     "model": "RB08A3",
     "group": "Robotics / Automation",
     "category": "Cobot",
-    "description": "",
+    "description": "GSK Industrial Handling Robot RB08A3-1700 (Cobot). Widely used in burnishing, polishing, machine loading/unloading and automatic transport on punching automation production lines. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Widely used in burnishing, polishing, machine loading/unloading and automatic transport on punching automation production lines."
     ],
@@ -1459,7 +1459,7 @@
     "model": "RH06A2",
     "group": "Robotics / Automation",
     "category": "Cobot",
-    "description": "",
+    "description": "GSK Industrial Welding Robot Motion Radius RH06A2-1490 (Cobot). Widely used in automobiles and their accessories, motorcycles and their accessories, agricultural machines, engineering machines and other hardware welding fields. Key specs: Payload 6 kg; Reach 1,389 mm; Repeat ±0.05. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Widely used in automobiles and their accessories, motorcycles and their accessories, agricultural machines, engineering machines and other hardware welding fields."
     ],
@@ -1531,7 +1531,7 @@
     "model": "RSP600B22",
     "group": "Robotics / Automation",
     "category": "Cobot",
-    "description": "",
+    "description": "GSK SCARA Robot RSP600B22 (Cobot). Widely used in electronics, plastic, drug and food industry, used to perform grasp, assembly, gluing and other operations. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Widely used in electronics, plastic, drug and food industry, used to perform grasp, assembly, gluing and other operations."
     ],
@@ -8614,7 +8614,7 @@
     "model": "JEF Series",
     "group": "Material Handling",
     "category": "Material Handling Equipment",
-    "description": "New design with larger piston offers you real 1000kg capacity",
+    "description": "Urolift Full Electric High Lift Scissor Truck JEF Series (Material Handling Equipment) – New design with larger piston offers you real 1000kg capacity. Automatic descending speed control by a uniquely hydraulic valve, the descending speed always keeps same regardless the truck with or without load. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Automatic descending speed control by a uniquely hydraulic valve, the descending speed always keeps same regardless the truck with or without load",
       "It prevents cargo damage from fast descending",
@@ -8730,7 +8730,7 @@
     "model": "3AXZ",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Milling Rail 3 Axis",
+    "description": "Axis 3 Axis Milling 3AXZ (Portable (Insitu) Machines) – Milling Rail 3 Axis. Features: Linear Milling, 3 Axis, Auto feed, ISO40, Adaptable Mounting. Key specs: X Axis 80” 2M; Y Axis 10” 250mm; Z Axis 3” 75mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Linear Milling",
       "3 Axis",
@@ -8766,7 +8766,7 @@
     "model": "BSK",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Compact 3 Axis",
+    "description": "Axis 3 Axis Milling BSK (Portable (Insitu) Machines) – Compact 3 Axis. Features: Linear Milling, 3 Axis, Auto feed, ISO40, Adaptable Mounting. Key specs: X Axis 24” 600mm; Y Axis 6” 150mm; Z Axis 6” 150mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Linear Milling",
       "3 Axis",
@@ -8802,7 +8802,7 @@
     "model": "LSK",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Large HD 3 Axis",
+    "description": "Axis 3 Axis Milling LSK (Portable (Insitu) Machines) – Large HD 3 Axis. Features: Linear Milling, 3 Axis, Auto feed, ISO40, Adaptable Mounting. Key specs: X Axis 80” 2M; Y Axis 16” 400mm; Z Axis 10” 250mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Linear Milling",
       "3 Axis",
@@ -8838,7 +8838,7 @@
     "model": "SK",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Mid Size 3 Axis",
+    "description": "Axis 3 Axis Milling SK (Portable (Insitu) Machines) – Mid Size 3 Axis. Features: Linear Milling, 3 Axis, Auto feed, ISO40, Adaptable Mounting. Key specs: X Axis 60” 1.5M; Y Axis 16” 400mm; Z Axis 10” 250mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Linear Milling",
       "3 Axis",
@@ -8874,7 +8874,7 @@
     "model": "KM",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Key Mill",
+    "description": "Axis Drilling & Tapping KM (Portable (Insitu) Machines) – Key Mill. Features: 0 – 5”, Morse Taper, ISO40, ISO50, Drill / Tap Combo, Auto feed. Key specs: X Axis 12” 300mm; Y Axis 4” 100mm; Z Axis 2” 50mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "0 – 5”",
       "Morse Taper",
@@ -8913,7 +8913,7 @@
     "model": "WSR",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Weld Seam Removal",
+    "description": "Axis Drilling & Tapping WSR (Portable (Insitu) Machines) – Weld Seam Removal. Features: 0 – 5”, Morse Taper, ISO40, ISO50, Drill / Tap Combo, Auto feed. Key specs: X Axis 120” 3000mm; Y Axis 4” 100mm; Z Axis 2” 50mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "0 – 5”",
       "Morse Taper",
@@ -8952,7 +8952,7 @@
     "model": "AF2884",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Internal (Bore) Mount Flange Facer AF2884",
+    "description": "Axis Flange Facer AF2884 (Portable (Insitu) Machines) – Internal (Bore) Mount Flange Facer AF2884. High torque pneumatic drive (optional hydraulic drive). Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "ID Mount",
       "Heavy Duty",
@@ -8989,7 +8989,7 @@
     "model": "AF325",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Internal (Bore) Mount Flange Facer AF325",
+    "description": "Axis Flange Facer AF325 (Portable (Insitu) Machines) – Internal (Bore) Mount Flange Facer AF325. Pneumatically driven (optional hydraulic drive). Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Auto feed",
       "Fine / Coarse",
@@ -9026,7 +9026,7 @@
     "model": "AF842",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Internal (Bore) Mount Flange Facer AF842",
+    "description": "Axis Flange Facer AF842 (Portable (Insitu) Machines) – Internal (Bore) Mount Flange Facer AF842. High torque pneumatic drive (optional hydraulic drive). Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "ASME B16.5 Surface Finish",
       "Auto Feed – Facing / Boring",
@@ -9062,7 +9062,7 @@
     "model": "FF48124",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Internal (Bore) Mount Flange Facer FF48124",
+    "description": "Axis Flange Facer FF48124 (Portable (Insitu) Machines) – Internal (Bore) Mount Flange Facer FF48124. High torque pneumatic drive (optional hydraulic drive). Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "ID Mount",
       "Heavy Duty",
@@ -9098,7 +9098,7 @@
     "model": "OD012",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "OD Flange Facing OD012",
+    "description": "Axis Flange Facer OD012 (Portable (Insitu) Machines) – OD Flange Facing OD012. Features: OD Mount, Low Profile, 0” – 12”, Auto Feed, Fine Coarse, ASME B16.5 Surface Finish. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "OD Mount",
       "Low Profile",
@@ -9134,7 +9134,7 @@
     "model": "OD08",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "OD Flange Facing OD08",
+    "description": "Axis Flange Facer OD08 (Portable (Insitu) Machines) – OD Flange Facing OD08. Features: OD Mount, Low Profile, 0” – 8”, Independent 4 Jaw Clamp, > NB4 #300 Flanges, Flat Face, RF, RTJ. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "OD Mount",
       "Low Profile",
@@ -9168,7 +9168,7 @@
     "model": "GM1",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Gantry Mill GM1",
+    "description": "Axis Gantry Mill GM1 (Portable (Insitu) Machines). Use in conjunction with MB Rail to create 3 Axis ‘Picture Frame’. Key specs: Y Axis 40” 1M. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "X Axis Base",
       "Ridged Performance",
@@ -9206,7 +9206,7 @@
     "model": "GM1.5",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Gantry Mill GM1.5",
+    "description": "Axis Gantry Mill GM1.5 (Portable (Insitu) Machines). Use in conjunction with MB Rail to create 3 Axis ‘Picture Frame’. Key specs: Y Axis 60” 1.5M. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "X Axis Base",
       "Ridged Performance",
@@ -9244,7 +9244,7 @@
     "model": "GM2",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Gantry Mill GM2",
+    "description": "Axis Gantry Mill GM2 (Portable (Insitu) Machines). Use in conjunction with MB Rail to create 3 Axis ‘Picture Frame’. Key specs: Y Axis 80” 2M. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "X Axis Base",
       "Ridged Performance",
@@ -9282,7 +9282,7 @@
     "model": "GM3",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Gantry Mill GM3",
+    "description": "Axis Gantry Mill GM3 (Portable (Insitu) Machines). Use in conjunction with MB Rail to create 3 Axis ‘Picture Frame’. Key specs: Y Axis 120” 3M. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "X Axis Base",
       "Ridged Performance",
@@ -9320,7 +9320,7 @@
     "model": "MB1",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Milling Beam MB1",
+    "description": "Axis Milling Beam MB1 (Portable (Insitu) Machines). Features: 40” (1M) 60” (1.5M) 80” (2M) 120”(3M), Linear Milling, 2 Axis, Auto feed, ISO40 Spindle, Any Length > 4.5M can be considered. Key specs: X Axis 40” 1M; Z Axis 4” 100mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "40” (1M) 60” (1.5M) 80” (2M) 120”(3M)",
       "Linear Milling",
@@ -9356,7 +9356,7 @@
     "model": "MB1.5",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Milling Beam MB1",
+    "description": "Axis Milling Beam MB1.5 (Portable (Insitu) Machines). Features: 40” (1M) 60” (1.5M) 80” (2M) 120”(3M), Linear Milling, 2 Axis, Auto feed, ISO40 Spindle, Any Length > 4.5M can be considered. Key specs: X Axis 60” 1.5M; Z Axis 4” 100mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "40” (1M) 60” (1.5M) 80” (2M) 120”(3M)",
       "Linear Milling",
@@ -9392,7 +9392,7 @@
     "model": "MB2",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Milling Beam MB1",
+    "description": "Axis Milling Beam MB2 (Portable (Insitu) Machines) – Milling Beam MB1. Features: 40” (1M) 60” (1.5M) 80” (2M) 120”(3M), Linear Milling, 2 Axis, Auto feed, ISO40 Spindle, Any Length > 4.5M can be considered. Key specs: X Axis 80” 2M; Z Axis 4” 100mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "40” (1M) 60” (1.5M) 80” (2M) 120”(3M)",
       "Linear Milling",
@@ -9428,7 +9428,7 @@
     "model": "MB3",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "Milling Beam MB1",
+    "description": "Axis Milling Beam MB3 (Portable (Insitu) Machines) – Milling Beam MB1. Features: 40” (1M) 60” (1.5M) 80” (2M) 120”(3M), Linear Milling, 2 Axis, Auto feed, ISO40 Spindle, Any Length > 4.5M can be considered. Key specs: X Axis 120” 3M. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "40” (1M) 60” (1.5M) 80” (2M) 120”(3M)",
       "Linear Milling",
@@ -9463,7 +9463,7 @@
     "model": "UF024",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "OD Flange Facing UF024",
+    "description": "Axis OD Mount Flange Facer UF024 (Portable (Insitu) Machines) – OD Flange Facing UF024. Features: 5 x Models, 0-28”, 0”- 36, 0-48”, 0-60”, 0-80”, Belt Drive, Mechanical Gearbox, Auto Boring Feed, Auto Cross Feed. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "5 x Models",
       "0-28”, 0”- 36, 0-48”, 0-60”, 0-80”",
@@ -9500,7 +9500,7 @@
     "model": "UF036",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "OD Flange Facing UF036",
+    "description": "Axis OD Mount Flange Facer UF036 (Portable (Insitu) Machines) – OD Flange Facing UF036. Features: 5 x Models, 0-28”, 0”- 36, 0-48”, 0-60”, 0-80”, Belt Drive, Mechanical Gearbox, Auto Boring Feed, Auto Cross Feed. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "5 x Models",
       "0-28”, 0”- 36, 0-48”, 0-60”, 0-80”",
@@ -9537,7 +9537,7 @@
     "model": "UF048",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "OD Flange Facing UF048",
+    "description": "Axis OD Mount Flange Facer UF048 (Portable (Insitu) Machines) – OD Flange Facing UF048. Features: 5 x Models, 0-28”, 0”- 36, 0-48”, 0-60”, 0-80”, Belt Drive, Mechanical Gearbox, Auto Boring Feed, Auto Cross Feed. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "5 x Models",
       "0-28”, 0”- 36, 0-48”, 0-60”, 0-80”",
@@ -9574,7 +9574,7 @@
     "model": "UF060",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "OD Flange Facing UF060",
+    "description": "Axis OD Mount Flange Facer UF060 (Portable (Insitu) Machines) – OD Flange Facing UF060. Features: 5 x Models, 0-28”, 0”- 36, 0-48”, 0-60”, 0-80”, Belt Drive, Mechanical Gearbox, Auto Boring Feed, Auto Cross Feed. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "5 x Models",
       "0-28”, 0”- 36, 0-48”, 0-60”, 0-80”",
@@ -9611,7 +9611,7 @@
     "model": "UF080",
     "group": "On-site Machine Tools",
     "category": "Portable (Insitu) Machines",
-    "description": "OD Flange Facing UF080",
+    "description": "Axis OD Mount Flange Facer UF080 (Portable (Insitu) Machines) – OD Flange Facing UF080. Features: 5 x Models, 0-28”, 0”- 36, 0-48”, 0-60”, 0-80”, Belt Drive, Mechanical Gearbox, Auto Boring Feed, Auto Cross Feed. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "5 x Models",
       "0-28”, 0”- 36, 0-48”, 0-60”, 0-80”",
@@ -10037,7 +10037,7 @@
     "model": "TPE 200/200",
     "group": "Material Handling",
     "category": "Material Handling Equipment",
-    "description": "Electric Pallet Truck",
+    "description": "Armanni (Italy) Evo Battery Pallet Truck TPE 200/200 (Material Handling Equipment) – Electric Pallet Truck. Features: Includes Charger. Key specs: Capacity 2000kg; Battery 24V. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Includes Charger"
     ],
@@ -10068,7 +10068,7 @@
     "model": "SL-M-G",
     "group": "Material Handling",
     "category": "Drum Handling",
-    "description": "Drum Dumper",
+    "description": "Armanni (Italy) Alfa Drum Dumper SL-M-G (Drum Handling). Features: Capacity : 300kg. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Capacity : 300kg"
     ],
@@ -10165,7 +10165,7 @@
     "model": "EX10",
     "group": "Material Handling",
     "category": "Material Handling Equipment",
-    "description": "Electric Scissor Lift Pallet Truck",
+    "description": "Noblelift Electric Scissor Lift Pallet Truck EX10 (Material Handling Equipment). Key specs: Capacity 1,000kg; Lift Height 800mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [],
     "image": "assets/products/noblelift-ex10/thumb.webp",
     "images": [
@@ -10194,7 +10194,7 @@
     "model": "WFH-277",
     "group": "Material Handling",
     "category": "Battery Stacker",
-    "description": "Hand Stacker (Winch Type)",
+    "description": "Noblelift Hand Stacker WFH-277 (Battery Stacker) – Hand Stacker (Winch Type). Features: Capacity : 277kg. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Capacity : 277kg"
     ],
@@ -10223,7 +10223,7 @@
     "model": "CV 616",
     "group": "Engine Rebuilding",
     "category": "Engine Rebuilding Equipment",
-    "description": "BRAND NEW!!!!!!!!!",
+    "description": "Sunnen USA Honing Machine CV 616 (Engine Rebuilding Equipment) – BRAND NEW!!!!!!!!!. Microprocessor-controlled operator's station. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Versatile, low-cost precision honing",
       "Cuts cost, saves time",
@@ -10260,7 +10260,7 @@
     "model": "HL 680E",
     "group": "Material Handling",
     "category": "Material Handling Equipment",
-    "description": "Electric High Lift Scissor Truck",
+    "description": "Urolift Electric High Lift Scissor Truck HL 680E (Material Handling Equipment). Key specs: Capacity 1,000kg; Lift Height 800mm; Battery 12V. Supplied and supported in ASEAN by ASSURICH.",
     "details": [],
     "image": "assets/products/urolift-hl-680e/thumb.webp",
     "images": [
@@ -11037,7 +11037,7 @@
     "model": "TZD 203",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Trolleys",
+    "description": "Edmolift Lift Trolley TZD 203 (Scissor Lifts) – Lift Trolleys. EdmoLift's TZ-series is a series of stable Swedish manufactured trolleys and work tables. Key specs: Capacity 200 kg; Lift stroke 1620 mm; Closed height 450 mm; Length 1150 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "EdmoLift's TZ-series is a series of stable Swedish manufactured trolleys and work tables. The trolleys are easily manoeuvrable and have a variety of different uses. TZ models can even be customised to suit the individual needs of the customers.",
       "These lift trolleys are used wherever there is a need for lifting, assembly, transportation or where an adjustable working height is required."
@@ -11085,7 +11085,7 @@
     "model": "TZD 203B",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Trolleys",
+    "description": "Edmolift Lift Trolley TZD 203B (Scissor Lifts) – Lift Trolleys. EdmoLift's TZ-series is a series of stable Swedish manufactured trolleys and work tables. Key specs: Capacity 200 kg; Lift stroke 1620 mm; Closed height 450 mm; Length 1150 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "EdmoLift's TZ-series is a series of stable Swedish manufactured trolleys and work tables. The trolleys are easily manoeuvrable and have a variety of different uses. TZ models can even be customised to suit the individual needs of the customers.",
       "These lift trolleys are used wherever there is a need for lifting, assembly, transportation or where an adjustable working height is required."
@@ -11289,7 +11289,7 @@
     "model": "TF 3000",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Car Lift Table TF 3000 (Scissor Lifts) – Lift Tables - Single Scissor. Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. Key specs: Capacity 3000 kg; Lift stroke 3600 mm; Closed height 500 mm; Length 5000mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. These single scissor lift tables can be found in a host of different operations, all equally adaptable, stable and ergonomic in design.",
       "The lift table is often used as a means for material handling directly on the production floor or as a lorry loader outdoors at a loading dock. With a variety of performances and models, not to mention a load capacity of between 500 kilos and 10 tons, there is a lift table for every need. It is not just industry that is a major user - we also deliver to distribution centres, warehouses, stores and other service establishments.",
@@ -12045,7 +12045,7 @@
     "model": "TL 2000",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TL 2000 (Scissor Lifts) – Lift Tables - Single Scissor. Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. Key specs: Capacity 2000 kg; Lift stroke 820 mm; Closed height 200 mm; Length 1300 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. These single scissor lift tables can be found in a host of different operations, all equally adaptable, stable and ergonomic in design.",
       "The lift table is often used as a means for material handling directly on the production floor or as a lorry loader outdoors at a loading dock. With a variety of performances and models, not to mention a load capacity of between 500 kilos and 10 tons, there is a lift table for every need. It is not just industry that is a major user - we also deliver to distribution centres, warehouses, stores and other service establishments.",
@@ -12090,7 +12090,7 @@
     "model": "TL 2000XB",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TL 2000XB (Scissor Lifts) – Lift Tables - Single Scissor. Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. Key specs: Capacity 2000 kg; Lift stroke 820 mm; Closed height 200 mm; Length 1300 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. These single scissor lift tables can be found in a host of different operations, all equally adaptable, stable and ergonomic in design.",
       "The lift table is often used as a means for material handling directly on the production floor or as a lorry loader outdoors at a loading dock. With a variety of performances and models, not to mention a load capacity of between 500 kilos and 10 tons, there is a lift table for every need. It is not just industry that is a major user - we also deliver to distribution centres, warehouses, stores and other service establishments.",
@@ -12130,7 +12130,7 @@
     "model": "TL 3000",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TL 3000 (Scissor Lifts) – Lift Tables - Single Scissor. Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. Key specs: Capacity 3000 kg; Lift stroke 820 mm; Closed height 250 mm; Length 1300 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. These single scissor lift tables can be found in a host of different operations, all equally adaptable, stable and ergonomic in design.",
       "The lift table is often used as a means for material handling directly on the production floor or as a lorry loader outdoors at a loading dock. With a variety of performances and models, not to mention a load capacity of between 500 kilos and 10 tons, there is a lift table for every need. It is not just industry that is a major user - we also deliver to distribution centres, warehouses, stores and other service establishments.",
@@ -12175,7 +12175,7 @@
     "model": "TM 1000",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TM 1000 (Scissor Lifts) – Lift Tables - Single Scissor. Features: Wheel chassis, Truck handling chassis, Limit switch, Foot control unit. Key specs: Capacity 1000 kg; Lift stroke 1100 mm; Closed height 180 mm; Length 1700 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Wheel chassis",
       "Truck handling chassis",
@@ -12215,7 +12215,7 @@
     "model": "TM 1500",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TM 1500 (Scissor Lifts) – Lift Tables - Single Scissor. Features: Wheel chassis, Truck handling chassis, Limit switch, Foot control unit. Key specs: Capacity 1500 kg; Lift stroke 1100 mm; Closed height 230 mm; Length 1700 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Wheel chassis",
       "Truck handling chassis",
@@ -12260,7 +12260,7 @@
     "model": "TM 1500B",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TM 1500B (Scissor Lifts) – Lift Tables - Single Scissor. Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. Key specs: Capacity 1500 kg; Lift stroke 1100 mm; Closed height 230 mm; Length 1700 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. These single scissor lift tables can be found in a host of different operations, all equally adaptable, stable and ergonomic in design.",
       "The lift table is often used as a means for material handling directly on the production floor or as a lorry loader outdoors at a loading dock. With a variety of performances and models, not to mention a load capacity of between 500 kilos and 10 tons, there is a lift table for every need. It is not just industry that is a major user - we also deliver to distribution centres, warehouses, stores and other service establishments.",
@@ -12305,7 +12305,7 @@
     "model": "TM 3000",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TM 3000 (Scissor Lifts) – Lift Tables - Single Scissor. Key specs: Capacity 3000 kg; Lift stroke 1100 mm; Closed height 250 mm; Length 1700 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [],
     "image": "assets/products/edmolift-tm-3000/thumb.webp",
     "images": [
@@ -12345,7 +12345,7 @@
     "model": "TM 6000",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TM 6000 (Scissor Lifts) – Lift Tables - Single Scissor. The lift table is often used as a means for material handling directly on the production floor or as a lorry loader outdoors at a loading dock. Key specs: Capacity 6000 kg; Lift stroke 1100 mm; Closed height 300 mm; Length 1700 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "The lift table is often used as a means for material handling directly on the production floor or as a lorry loader outdoors at a loading dock. With a variety of performances and models, not to mention a load capacity of between 500 kilos and 10 tons, there is a lift table for every need. It is not just industry that is a major user - we also deliver to distribution centres, warehouses, stores and other service establishments.",
       "All models in the single scissor lift table group that start with T (T models) can be customized to the end-users specific requirements. The lift table can be supplied in a variety of different colours, with a host of different accessories or control alternatives all designed to suit the individual requirements of the customer. A number of models can be of the heavy-duty variety suitable for use in intensive operations. Functionality of the lift tables can be increased with the help of a number of accessories. Examples of such accessories within the product group are: mobile base, load flaps, guard rails, roller conveyors and turntables.",
@@ -12389,7 +12389,7 @@
     "model": "TO 4000",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TO 4000 (Scissor Lifts) – Lift Tables - Single Scissor. The square meter price on land keeps increasing around the world, which causes companies to find smart solutions in order to keep down their costs. Key specs: Capacity 4000kg; Lift stroke 4000 mm; Closed height 600 mm; Length 5600mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "The square meter price on land keeps increasing around the world, which causes companies to find smart solutions in order to keep down their costs. An industry where this has been a reoccurring problem is for car dealers. This have caused many car dealers to build their facilities vertically, with an increased number of floors that they show their cars on. In the Czech Republic a customer needed help to find a solution to be able to move cars between different floors. Our Czech EdmoLift distributor RPJ Service installed a lift table of the model TO 4000 equipped with wings on the sides to achieve maximum width. Now, the customer can easily move cars between the different floors and quickly redo the interior of their shop."
     ],
@@ -12433,7 +12433,7 @@
     "model": "TP 3000",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TP 3000 (Scissor Lifts) – Lift Tables - Single Scissor. Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. Key specs: Capacity 3000 kg; Lift stroke 2000 mm; Closed height 400 mm; Length 3000mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. These single scissor lift tables can be found in a host of different operations, all equally adaptable, stable and ergonomic in design.",
       "The lift table is often used as a means for material handling directly on the production floor or as a lorry loader outdoors at a loading dock. With a variety of performances and models, not to mention a load capacity of between 500 kilos and 10 tons, there is a lift table for every need. It is not just industry that is a major user - we also deliver to distribution centres, warehouses, stores and other service establishments.",
@@ -12478,7 +12478,7 @@
     "model": "TP 6000",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TP 6000 (Scissor Lifts) – Lift Tables - Single Scissor. The lift table is often used as a means for material handling directly on the production floor or as a lorry loader outdoors at a loading dock. Key specs: Capacity 6000 kg; Lift stroke 2000 mm; Closed height 500 mm; Length 3000 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "The lift table is often used as a means for material handling directly on the production floor or as a lorry loader outdoors at a loading dock. With a variety of performances and models, not to mention a load capacity of between 500 kilos and 10 tons, there is a lift table for every need. It is not just industry that is a major user - we also deliver to distribution centres, warehouses, stores and other service establishments.",
       "All models in the single scissor lift table group that start with T (T models) can be customized to the end-users specific requirements. The lift table can be supplied in a variety of different colours, with a host of different accessories or control alternatives all designed to suit the individual requirements of the customer. A number of models can be of the heavy-duty variety suitable for use in intensive operations. Functionality of the lift tables can be increased with the help of a number of accessories. Examples of such accessories within the product group are: mobile base, load flaps, guard rails, roller conveyors and turntables."
@@ -12521,7 +12521,7 @@
     "model": "TR 1002",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TR 1002 (Scissor Lifts) – Lift Tables - Single Scissor. Features: Wheel chassis, Truck handling chassis, Limit switch, Foot control unit. Key specs: Capacity 1000 kg; Lift stroke 600 mm; Closed height 160 mm; Length 900 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Wheel chassis",
       "Truck handling chassis",
@@ -12567,7 +12567,7 @@
     "model": "TR 501",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TR 501 (Scissor Lifts) – Lift Tables - Single Scissor. Features: Wheel chassis, Truck handling chassis, Limit switch, Foot control unit. Key specs: Capacity 500 kg; Lift stroke 600 mm; Closed height 160 mm; Length 900 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Wheel chassis",
       "Truck handling chassis",
@@ -12613,7 +12613,7 @@
     "model": "TS 2001",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Single Scissor Lift Table",
+    "description": "Edmolift Single Scissor Lift Table TS 2001 (Scissor Lifts). Features: Wheel chassis, Truck handling chassis, Limit switch, Foot control unit. Key specs: Capacity 2000 kg; Lift stroke 1500 mm; Closed height 220 mm; Length 2200 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Wheel chassis",
       "Truck handling chassis",
@@ -12661,7 +12661,7 @@
     "model": "TS 2001B",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TS 2001B (Scissor Lifts) – Lift Tables - Single Scissor. Features: Wheel chassis, Truck handling chassis, Limit switch, Foot control unit. Key specs: Capacity 2000 kg; Lift stroke 1500 mm; Closed height 250 mm; Length 2200 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Wheel chassis",
       "Truck handling chassis",
@@ -12706,7 +12706,7 @@
     "model": "TS 4000",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Single Scissor Lift Table",
+    "description": "Edmolift Single Scissor Lift Table TS 4000 (Scissor Lifts). Features: Wheel chassis, Truck handling chassis, Limit switch, Foot control unit. Key specs: Capacity 4000 kg; Lift stroke 1500 mm; Closed height 350 mm; Length 2200 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Wheel chassis",
       "Truck handling chassis",
@@ -12752,7 +12752,7 @@
     "model": "TS 4000B",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TS 4000B (Scissor Lifts) – Lift Tables - Single Scissor. Features: Wheel chassis, Truck handling chassis, Limit switch, Foot control unit. Key specs: Capacity 4000 kg; Lift stroke 1500 mm; Closed height 350 mm; Length 2200 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Wheel chassis",
       "Truck handling chassis",
@@ -12797,7 +12797,7 @@
     "model": "TT 3000",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Single Scissor Lift Table",
+    "description": "Edmolift Single Scissor Lift Table TT 3000 (Scissor Lifts). Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. Key specs: Capacity 3000 kg; Lift stroke 1700 mm; Closed height 300 mm; Length 2500 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. These single scissor lift tables can be found in a host of different operations, all equally adaptable, stable and ergonomic in design.",
       "The lift table is often used as a means for material handling directly on the production floor or as a lorry loader outdoors at a loading dock. With a variety of performances and models, not to mention a load capacity of between 500 kilos and 10 tons, there is a lift table for every need. It is not just industry that is a major user - we also deliver to distribution centres, warehouses, stores and other service establishments.",
@@ -12842,7 +12842,7 @@
     "model": "TT 6000",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Single Scissor",
+    "description": "Edmolift Single Scissor Lift Table TT 6000 (Scissor Lifts) – Lift Tables - Single Scissor. Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. Key specs: Capacity 6000 kg; Lift stroke 1600 mm; Closed height 450 mm; Length 2500 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Our largest product group is made up of simple, yet powerful and versatile scissor lift tables. These single scissor lift tables can be found in a host of different operations, all equally adaptable, stable and ergonomic in design.",
       "The lift table is often used as a means for material handling directly on the production floor or as a lorry loader outdoors at a loading dock. With a variety of performances and models, not to mention a load capacity of between 500 kilos and 10 tons, there is a lift table for every need. It is not just industry that is a major user - we also deliver to distribution centres, warehouses, stores and other service establishments.",
@@ -12882,7 +12882,7 @@
     "model": "TX 4000",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Single Scissor Lift Table",
+    "description": "Edmolift Single Scissor Lift Table TX 4000 (Scissor Lifts). Single scissor lift table load capacity from 200 kg to 10 000 kg. Key specs: Capacity 4000 kg; Lift stroke 2750 mm; Closed height 500 mm; Length 4000 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Product Features :",
       "Single scissor lift table load capacity from 200 kg to 10 000 kg",
@@ -12976,7 +12976,7 @@
     "model": "TTV 2",
     "group": "Material Handling",
     "category": "Scissor Lifts",
-    "description": "Lift Tables - Truck Loader",
+    "description": "Edmolift Truck Loader TTV 2 (Scissor Lifts) – Lift Tables - Truck Loader. EdmoLift truck loaders are designed to be used at docks for loading and unloading vehicles. Key specs: Capacity 2000 kg; Lift stroke 1700 mm; Closed height 302 mm; Length 2500 mm. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "EdmoLift truck loaders are designed to be used at docks for loading and unloading vehicles.",
       "Truck loaders compensate for the difference in height between the vehicle and the dock. Truck loaders are designed and equipped to withstand heavy weights as a result of trucks and other vehicles passing over them.",
@@ -15094,42 +15094,6 @@
     "url": "",
     "source_url": "https://www.assurich.com/en/vacuum-lifter/441-fezer-vacuum-tube-lifter-vacuquicklift-vql.html",
     "rank": 100
-  },
-  {
-    "id": "gzcr-industrial-manipulator",
-    "name": "Industrial Robotic Manipulator",
-    "brand": "GZCR",
-    "group": "Robotics / Automation",
-    "category": "Manipulator",
-    "description": "",
-    "image": "",
-    "logo": "gzcr",
-    "tags": [
-      "Automation"
-    ],
-    "specs": {},
-    "promo": "",
-    "seller": "partner",
-    "url": "",
-    "rank": 14
-  },
-  {
-    "id": "iimt-portable-machine-tools",
-    "name": "Portable On-Site Machine Tool Set",
-    "brand": "IIMT",
-    "group": "On-site Machine Tools",
-    "category": "Machine Tools",
-    "description": "",
-    "image": "",
-    "logo": "iimt",
-    "tags": [
-      "Field service"
-    ],
-    "specs": {},
-    "promo": "",
-    "seller": "partner",
-    "url": "",
-    "rank": 11
   },
   {
     "id": "crp-rc09",
