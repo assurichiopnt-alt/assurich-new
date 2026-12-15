@@ -103,8 +103,6 @@ let promoList = PROMOS;    // promotions whose product is available in the chose
 let products = [];
 let brandList = [];
 let selectedIds = new Set();
-let activePromo = 0;
-let promoTimer = 0;
 let searchTimer = 0;
 let promoOnly = false;
 
@@ -491,66 +489,81 @@ function updateResults() {
   renderCategoryChips();
 }
 
-function renderPromoDots() {
-  document.getElementById("promoDots").innerHTML = promoList.map((promo, index) =>
-    `<button class="promo-dot" type="button" data-promo-index="${index}" aria-label="Show promotion ${index + 1}: ${escapeHTML(promo.title)}" aria-current="${index === activePromo}"></button>`
-  ).join("");
-}
-
-function renderPromoCards() {
-  document.getElementById("promoCards").innerHTML = promoList.map((promo, index) => {
+/* Promotions: a slow, endless row of promo products (pauses on hover/touch, swipe or use the arrows) */
+function promoItems() {
+  const items = [];
+  const seen = new Set();
+  PROMOS.forEach(promo => {
     const product = products.find(item => item.id === promo.productId);
-    if (!product) return "";
-    return `<button class="promo-card" type="button" data-promo-index="${index}" aria-label="Show ${escapeHTML(promo.title)} promotion">
-      <strong>${escapeHTML(product.name)}</strong>
-      <span class="promo-card-offer">🔥 ${escapeHTML(promo.short)}</span>
-      <span class="promo-card-group">${escapeHTML(product.group)}</span>
-    </button>`;
-  }).join("");
-}
-
-function renderPromo(index) {
-  if (!promoList.length) return;
-  activePromo = (index + promoList.length) % promoList.length;
-  const promo = promoList[activePromo];
-  const product = products.find(item => item.id === promo.productId);
-  if (!product) {
-    statusMessage.textContent = `Promotion product "${promo.productId}" is missing from data/products.json.`;
-    return;
-  }
-  const banner = document.getElementById("promoBanner");
-  const accent = /^#[0-9a-f]{6}$/i.test(promo.accent) ? promo.accent : "#e8b53e";
-  banner.style.setProperty("--promo-accent", accent);
-  document.getElementById("promoLabel").textContent = promo.label;
-  document.getElementById("promoCategory").textContent = `${product.group} · ${product.category}`;
-  document.getElementById("promoTitle").textContent = promo.title;
-  document.getElementById("promoSubtitle").textContent = promo.subtitle;
-  document.getElementById("promoOffer").textContent = `🔥 ${promo.short}`;
-  const image = safeAssetPath(promo.image) || safeAssetPath(logoPath(product)) || "images/assurich-logo.png";
-  const promoImage = document.getElementById("promoImage");
-  promoImage.src = image;
-  promoImage.alt = `${product.brand} ${product.name}`;
-  document.getElementById("promoClaim").href = quoteUrl(product, promo.short);
-  document.getElementById("promoView").dataset.detail = product.id;
-  renderPromoDots();
-}
-
-function refreshPromos() {
-  promoList = PROMOS.filter(promo => {
-    const product = products.find(item => item.id === promo.productId);
-    return !product || inCountry(product);
+    if (!product || seen.has(product.id) || !inCountry(product)) return;
+    seen.add(product.id);
+    items.push({ product, offer: promo.short, accent: promo.accent });
   });
-  document.querySelector(".promotions-section").hidden = !promoList.length;
-  renderPromoCards();
-  renderPromo(0);
+  products.filter(product => product.promo && !seen.has(product.id) && inCountry(product))
+    .sort((a, b) => (a.rank || 999) - (b.rank || 999))
+    .forEach(product => { seen.add(product.id); items.push({ product, offer: product.promo, accent: "" }); });
+  return items;
+}
+
+function promoCardMarkup({ product, offer, accent }, clone) {
+  const color = /^#[0-9a-f]{6}$/i.test(accent || "") ? accent : "#ff5964";
+  const image = safeImage(product.image);
+  const visual = image ? `<img src="${escapeHTML(image.startsWith("https:") ? image.replace("-large_default/", "-home_default/") : image)}" alt="${escapeHTML(productAlt(product))}" loading="lazy">`
+    : fallbackVisual(product);
+  return `<article class="promo-item" style="--promo-accent:${color}"${clone ? ' aria-hidden="true"' : ""}>
+    <button class="promo-item-open" type="button" data-detail="${escapeHTML(product.id)}"${clone ? ' tabindex="-1"' : ""} aria-label="View ${escapeHTML(product.brand)} ${escapeHTML(product.name)}">
+      <span class="promo-item-visual">${visual}</span>
+      <span class="promo-item-offer">🔥 ${escapeHTML(offer)}</span>
+      <span class="promo-item-brand">${escapeHTML(product.brand)} · ${escapeHTML(product.group)}</span>
+      <strong class="promo-item-name">${escapeHTML(product.name)}</strong>
+    </button>
+    <a class="promo-item-claim" href="${escapeHTML(quoteUrl(product, offer))}" target="_blank" rel="noopener"${clone ? ' tabindex="-1"' : ""}>Claim offer →</a>
+  </article>`;
+}
+
+const promoRail = { pos: 0, paused: false, resumeAt: 0, last: 0, frame: 0 };
+function refreshPromos() {
+  const items = promoItems();
+  document.querySelector(".promotions-section").hidden = !items.length;
+  const track = document.getElementById("promoTrack");
+  const one = items.map(item => promoCardMarkup(item, false)).join("");
+  const copy = items.map(item => promoCardMarkup(item, true)).join("");
+  track.innerHTML = one + copy;
+  promoRail.pos = 0;
+  document.getElementById("promoViewport").scrollLeft = 0;
 }
 
 function schedulePromo() {
-  clearTimeout(promoTimer);
-  promoTimer = window.setTimeout(() => {
-    if (!document.hidden) renderPromo(activePromo + 1);
-    schedulePromo();
-  }, 5500);
+  if (promoRail.frame || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const viewport = document.getElementById("promoViewport");
+  const track = document.getElementById("promoTrack");
+  const SPEED = 34; // px per second
+  const step = now => {
+    const dt = promoRail.last ? Math.min(now - promoRail.last, 64) : 0;
+    promoRail.last = now;
+    const half = track.scrollWidth / 2;
+    if (!promoRail.paused && now >= promoRail.resumeAt && !document.hidden && half > viewport.clientWidth) {
+      promoRail.pos += SPEED * dt / 1000;
+      if (promoRail.pos >= half) promoRail.pos -= half;
+      viewport.scrollLeft = promoRail.pos;
+    } else {
+      promoRail.pos = viewport.scrollLeft;
+      if (half && promoRail.pos >= half) { promoRail.pos -= half; viewport.scrollLeft = promoRail.pos; }
+    }
+    promoRail.frame = requestAnimationFrame(step);
+  };
+  promoRail.frame = requestAnimationFrame(step);
+}
+
+function nudgePromo(direction) {
+  const viewport = document.getElementById("promoViewport");
+  const card = viewport.querySelector(".promo-item");
+  const half = document.getElementById("promoTrack").scrollWidth / 2;
+  const width = card ? card.getBoundingClientRect().width + 14 : 300;
+  let target = viewport.scrollLeft + direction * width;
+  if (target < 0) { viewport.scrollLeft += half; target += half; }
+  promoRail.resumeAt = performance.now() + 2500;
+  viewport.scrollTo({ left: target, behavior: "smooth" });
 }
 
 function updateCountdown() {
@@ -929,34 +942,19 @@ document.querySelectorAll("[data-close-dialog]").forEach(button => {
 
 detailDialog.addEventListener("close", () => detailDialog.querySelector(".detail-video")?.remove()); /* stop the video */
 
-document.getElementById("promoPrev").addEventListener("click", () => { renderPromo(activePromo - 1); schedulePromo(); });
-document.getElementById("promoNext").addEventListener("click", () => { renderPromo(activePromo + 1); schedulePromo(); });
-document.getElementById("promoDots").addEventListener("click", event => {
-  const button = event.target.closest("[data-promo-index]");
-  if (!button) return;
-  renderPromo(Number(button.dataset.promoIndex));
-  schedulePromo();
+document.getElementById("promoPrev").addEventListener("click", () => nudgePromo(-1));
+document.getElementById("promoNext").addEventListener("click", () => nudgePromo(1));
+const promoViewport = document.getElementById("promoViewport");
+promoViewport.addEventListener("click", event => {
+  const button = event.target.closest("[data-detail]");
+  if (button) openDetails(button.dataset.detail);
 });
-document.getElementById("promoCards").addEventListener("click", event => {
-  const button = event.target.closest("[data-promo-index]");
-  if (!button) return;
-  renderPromo(Number(button.dataset.promoIndex));
-  schedulePromo();
-});
-document.getElementById("promoView").addEventListener("click", event => openDetails(event.currentTarget.dataset.detail));
-const promoBanner = document.getElementById("promoBanner");
-let promoTouchStart = null;
-promoBanner.addEventListener("pointerdown", event => { promoTouchStart = event.clientX; });
-promoBanner.addEventListener("pointerup", event => {
-  if (promoTouchStart === null) return;
-  const distance = event.clientX - promoTouchStart;
-  promoTouchStart = null;
-  if (Math.abs(distance) > 45) {
-    renderPromo(activePromo + (distance < 0 ? 1 : -1));
-    schedulePromo();
-  }
-});
-promoBanner.addEventListener("pointerleave", () => { promoTouchStart = null; });
+promoViewport.addEventListener("mouseenter", () => { promoRail.paused = true; });
+promoViewport.addEventListener("mouseleave", () => { promoRail.paused = false; });
+promoViewport.addEventListener("focusin", () => { promoRail.paused = true; });
+promoViewport.addEventListener("focusout", () => { promoRail.paused = false; });
+["touchstart", "wheel"].forEach(type => promoViewport.addEventListener(type, () => { promoRail.resumeAt = performance.now() + 3000; }, { passive: true }));
+promoViewport.addEventListener("touchmove", () => { promoRail.resumeAt = performance.now() + 3000; }, { passive: true });
 
 loadProducts();
 

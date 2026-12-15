@@ -87,6 +87,37 @@ h1, h2, h3 { font-family: Archivo, Inter, sans-serif; letter-spacing: -.025em; }
 .promo-card strong { font-family: Archivo, sans-serif; font-size: 13px; }
 .promo-card .promo-card-offer { margin-top: 5px; color: #ff5964; font-size: 11px; font-weight: 700; }
 .promo-card .promo-card-group { margin-top: 5px; color: var(--muted); font-size: 10px; }
+/* AVISION · Rev1 — Promotions: endless flowing row of promo products */
+.promo-rail { position: relative; margin-top: 18px; }
+.promo-viewport { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding: 4px 0 10px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent); }
+.promo-viewport::-webkit-scrollbar { display: none; }
+.promo-track { display: flex; gap: 14px; width: max-content; padding: 0 40px; }
+.promo-item { --promo-accent: #ff5964; position: relative; display: flex; flex-direction: column; width: 260px; flex: 0 0 auto; overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--promo-accent) 30%, #1b2b48); border-radius: 18px;
+  background: radial-gradient(240px 160px at 50% 30%, color-mix(in srgb, var(--promo-accent) 14%, transparent), transparent 70%), linear-gradient(160deg, #0d1b36, #071124);
+  transition: transform .25s, border-color .25s, box-shadow .25s; }
+.promo-item:hover { transform: translateY(-4px); border-color: var(--promo-accent); box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+.promo-item-open { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; width: 100%; padding: 0 16px 4px; border: 0; background: none; color: inherit; text-align: left; cursor: pointer; font: inherit; }
+.promo-item-visual { display: grid; width: calc(100% + 32px); height: 170px; margin: 0 -16px 10px; place-items: center; padding: 14px; background: rgba(255,255,255,.96); }
+.promo-item-visual img { display: block; max-width: 100%; max-height: 142px; object-fit: contain; }
+.promo-item-visual > * { max-width: 100%; max-height: 142px; }
+.promo-item-offer { display: inline-block; padding: 4px 9px; border-radius: 999px; background: color-mix(in srgb, var(--promo-accent) 18%, transparent); color: var(--promo-accent); font-size: 11px; font-weight: 800; }
+.promo-item-brand { margin-top: 4px; color: #9caac2; font-size: 10.5px; letter-spacing: .02em; }
+.promo-item-name { display: -webkit-box; min-height: 2.5em; overflow: hidden; font-family: Archivo, sans-serif; font-size: 14.5px; line-height: 1.25; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.promo-item-claim { margin: 10px 16px 16px; padding: 9px 12px; border-radius: 10px; background: linear-gradient(135deg, #ff4b55, #c9091d); color: #fff; font-size: 12.5px; font-weight: 700; text-align: center; text-decoration: none; }
+.promo-item-claim:hover { filter: brightness(1.1); }
+.promo-rail .promo-arrow { top: 42%; }
+.promo-rail .promo-prev { left: -6px; }
+.promo-rail .promo-next { right: -6px; }
+@media (max-width: 700px) {
+  .promo-item { width: 200px; }
+  .promo-item-visual { height: 130px; }
+  .promo-item-visual img, .promo-item-visual > * { max-height: 104px; }
+  .promo-rail .promo-arrow { display: none; }
+  .promo-track { padding: 0 18px; gap: 10px; }
+  .promo-viewport { -webkit-mask-image: none; mask-image: none; }
+}
 
 .catalog-heading { margin: 54px 0 20px; align-items: end; }
 .catalog-heading h2 { font-size: clamp(23px, 2.5vw, 34px); }

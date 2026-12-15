@@ -20,9 +20,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/marketplace.css?v=20261211">
+  <link rel="stylesheet" href="assets/css/marketplace.css?v=20261215">
   <script src="js/ars.js?v=20261211" defer></script>
-  <script src="js/marketplace.js?v=20261211" defer></script>
+  <script src="js/marketplace.js?v=20261215" defer></script>
 </head>
 <body>
   <div class="market-watermark" aria-hidden="true">AVISION · Rev5</div>
@@ -68,26 +68,11 @@
         </div>
         <p class="countdown"><span aria-hidden="true">⏳</span> <span id="promoCountdown">Ends soon</span></p>
       </div>
-      <div class="promo-banner" id="promoBanner" aria-roledescription="carousel" aria-label="Featured promotions">
-        <div class="promo-copy">
-          <span class="promo-badge" id="promoLabel"></span>
-          <p class="promo-category" id="promoCategory"></p>
-          <h3 id="promoTitle"></h3>
-          <p class="promo-subtitle" id="promoSubtitle"></p>
-          <p class="promo-offer" id="promoOffer"></p>
-          <div class="promo-actions">
-            <a class="button button-primary" id="promoClaim" href="https://wa.me/6598183419">Claim this offer →</a>
-            <button class="button button-ghost" id="promoView" type="button">View product</button>
-          </div>
-        </div>
-        <div class="promo-visual">
-          <img id="promoImage" src="images/assurich-logo.png" alt="" loading="lazy">
-        </div>
-        <button class="promo-arrow promo-prev" id="promoPrev" type="button" aria-label="Previous promotion">‹</button>
-        <button class="promo-arrow promo-next" id="promoNext" type="button" aria-label="Next promotion">›</button>
-        <div class="promo-dots" id="promoDots" aria-label="Choose a promotion"></div>
+      <div class="promo-rail" id="promoRail" aria-label="Promotion products">
+        <button class="promo-arrow promo-prev" id="promoPrev" type="button" aria-label="Previous promotions">‹</button>
+        <div class="promo-viewport" id="promoViewport"><div class="promo-track" id="promoTrack"></div></div>
+        <button class="promo-arrow promo-next" id="promoNext" type="button" aria-label="More promotions">›</button>
       </div>
-      <div class="promo-cards" id="promoCards" aria-label="Promotion products"></div>
     </section>
 
     <div class="catalog-heading">
