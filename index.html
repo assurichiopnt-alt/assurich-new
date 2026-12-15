@@ -47,6 +47,10 @@
     { "@type": "ContactPoint", "telephone": "+66-2-029-9378", "contactType": "sales", "areaServed": "TH" }
   ],
   "areaServed": ["SG", "TH", "MY", "ID", "VN", "PH"],
+  "location": [
+    { "@type": "Place", "name": "ASSURICH Industries Pte Ltd — Singapore HQ", "address": "9 Tagore Lane #04-28, 9@Tagore, Singapore 787472", "hasMap": "https://share.google/KbBiHYdg6qmJCJF09" },
+    { "@type": "Place", "name": "ASSURICH Industries Pte Ltd (Thailand)", "address": "69/5 Soi 11/1, Sukhaphiban 2 Road, Prawet, Bangkok 10250", "hasMap": "https://share.google/hd7teaZeoHrymxcJy" }
+  ],
   "subOrganization": {
     "@type": "Organization",
     "name": "Averich Engineering Sdn Bhd",
@@ -1808,11 +1812,11 @@ document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(sp.classList.c
 
 /* ---------- OFFICES POPUP (ข้อมูลสาขา แก้ได้ที่นี่) ---------- */
 const OFFICES=[
- {cc:'SG',name:'Singapore',hq:true,lines:[{addr:'9 Tagore Lane #04-28, 9@Tagore, Singapore 787472',tel:['+65 6459 1069'],wa:'+65 9818 3419'}]},
+ {cc:'SG',name:'Singapore',hq:true,lines:[{addr:'9 Tagore Lane #04-28, 9@Tagore, Singapore 787472',tel:['+65 6459 1069'],wa:'+65 9818 3419',map:'https://share.google/KbBiHYdg6qmJCJF09'}]},
  {cc:'MY',name:'Malaysia',lines:[{addr:'No. 79, Jalan Platinum 5/6, XME Business Park, Nilai 71800, Negeri Sembilan',wa:'+65 9818 3419'}]},
  {cc:'ID',name:'Indonesia',lines:[{label:'Balikpapan',addr:'Ruko Paladium Blk G.10, Grand City',tel:['+62 542 851 7857'],wa:'+65 9818 3419'}]},
  {cc:'VN',name:'Vietnam',lines:[{addr:'3rd Floor, 41 Vu Pham Ham Street, Cau Giay Ward, Hanoi',tel:['+84 24 3200 4615'],wa:'+65 9818 3419'}]},
- {cc:'TH',name:'Thailand',lines:[{addr:'69/5 Soi 11/1, Sukhaphiban 2 Road, Prawet, Bangkok 10250',tel:['+66 2 029 9378'],wa:'+65 9818 3419'}]},
+ {cc:'TH',name:'Thailand',lines:[{addr:'69/5 Soi 11/1, Sukhaphiban 2 Road, Prawet, Bangkok 10250',tel:['+66 2 029 9378'],wa:'+65 9818 3419',map:'https://share.google/hd7teaZeoHrymxcJy'}]},
  {cc:'PH',name:'Philippines',lines:[{addr:'3/F La Aldea Commercial Bldg., McArthur Hwy, Tabang, Guiguinto 3016, Bulacan',tel:['+63 44 762 8362'],wa:'+65 9818 3419'}]}
 ];
 const IC={
@@ -1830,7 +1834,7 @@ document.getElementById('ofGrid').innerHTML=OFFICES.map(o=>`
     <div class="of-links">
      ${(l.tel||[]).map(t=>`<a href="tel:${digits(t)}">${IC.tel}${t}</a>`).join('')}
      ${l.wa?`<a class="wa" href="https://wa.me/${digits(l.wa).slice(1)}" target="_blank" rel="noopener">${IC.wa}${l.wa}</a>`:''}
-     <a class="map" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l.addr+', '+o.name)}" target="_blank" rel="noopener">${IC.pin}Map</a>
+     <a class="map" href="${l.map||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(l.addr+', '+o.name)}" target="_blank" rel="noopener">${IC.pin}${l.map?'Google Maps':'Map'}</a>
     </div></div>`).join('')}
  </div>`).join('');
 const ofEl=document.getElementById('offices');
