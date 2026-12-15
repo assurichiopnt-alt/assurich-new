@@ -790,9 +790,21 @@ body.of-open .whatsapp-tab{opacity:0;visibility:hidden;pointer-events:none}
 }
 @media (min-width:1024px) and (max-width:1279px){.sr-cap{width:60%}}
 /* ISO / bizSAFE บนแผ่นขาว */
-.hero-certifications.sr-trust{--cert-h:34px;display:flex;gap:14px;align-items:center;padding:6px 14px;background:rgba(255,255,255,.94);border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
-.hero-certifications.sr-trust img{width:auto;height:var(--cert-h);opacity:1;filter:none;animation:none}
+/* AVISION · Rev1 — ไม่มีกรอบขาว: โลโก้ขาวเรืองแสง ทุกขนาดจอ */
+.hero-certifications.sr-trust{--cert-h:34px;display:flex;gap:18px;align-items:center;padding:0;background:none;border-radius:0;box-shadow:none}
+.hero-certifications.sr-trust img{width:auto;height:var(--cert-h);opacity:.95;filter:brightness(0) invert(1) drop-shadow(0 0 8px rgba(150,210,255,.55)) drop-shadow(0 3px 8px rgba(0,0,0,.55));animation:none}
 .hero-certifications.sr-trust .iso-logo{transform:scale(1.4)} /* ไฟล์มีขอบใสรอบโลโก้ ~30% */
+/* AVISION · Rev1 — จอคอม: ISO/bizSAFE ไม่มีกรอบขาว (โลโก้ขาวเรืองแสง) ใหญ่ขึ้น + ปุ่ม AI ตัวใหญ่ทางซ้ายของโลโก้ */
+@media (min-width:1024px){
+  .hero-certifications.sr-trust{--cert-h:64px;right:214px;gap:24px;padding:0;background:none;box-shadow:none;border-radius:0}
+  .hero-certifications.sr-trust img{filter:brightness(0) invert(1) drop-shadow(0 0 10px rgba(150,210,255,.55)) drop-shadow(0 4px 10px rgba(0,0,0,.55));opacity:.95}
+  body.at-showroom #supBtn.support-tab{right:450px;bottom:calc(13.2% - 12px);width:84px;height:84px;padding:0;border-radius:50%;
+    display:grid;place-items:center;border:1px solid rgba(255,90,100,.7);background:radial-gradient(circle at 35% 30%,#7a1a28,#2a0810 72%);
+    box-shadow:0 14px 34px rgba(0,0,0,.55),0 0 0 6px rgba(227,20,31,.16),0 0 30px rgba(255,60,75,.35)}
+  body.at-showroom #supBtn.support-tab .ic{width:62px;height:62px}
+  body.at-showroom #supBtn.support-tab .ic svg.ai-bot{width:38px;height:38px}
+  body.at-showroom #supBtn.support-tab .ai-badge{top:-4px;right:-8px;font-size:11px;padding:2px 6px}
+}
 @media (max-width:1023.98px){
   .sr-cap-main,.sr-cap-heading,.sr-cap-actions{display:contents}
   .sr-cap-title,.sr-cap-count,.sr-features,.sr-explore-desktop,.sr-trust{display:none!important}
@@ -956,7 +968,7 @@ body.of-open .whatsapp-tab{opacity:0;visibility:hidden;pointer-events:none}
     transform:translateX(-50%);
     pointer-events:none;
   }
-  .hero-certifications.sr-trust{--cert-h:26px}
+  .hero-certifications.sr-trust{--cert-h:36px}
   .hero .ars-badge{position:relative;z-index:2;margin-bottom:16px;opacity:1;border-color:rgba(232,181,62,.6);background:rgba(6,16,43,.85);color:#ffd760}
   .hero .ars-badge :is(span,em){color:#ffd760}
   .marquee{padding-bottom:68px}
@@ -2076,5 +2088,6 @@ document.querySelectorAll('[data-product-dir]').forEach(button=>{
 productDots.forEach((dot,index)=>dot.addEventListener('click',()=>selectProduct(index)));
 selectProduct(0);
 </script>
+<script src="js/ai-greet.js" defer></script>
 </body>
 </html>
