@@ -209,7 +209,32 @@ async function saveLead(env, lead, ip) {
   await env.DB.prepare(
     "INSERT INTO leads (created_at, name, company, phone, email, country, product, need, language, source, ip) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)"
   ).bind(new Date().toISOString(), row.name, row.company, row.phone, row.email, row.country, row.product, row.need, row.language, "website-chat", ip).run();
+  try { await notifyLead(env, row); } catch (e) { console.log("Lead email error", String(e)); }
   return "Saved.";
+}
+
+// Email the sales team about a new lead (only when RESEND_API_KEY is set as a Worker secret).
+async function notifyLead(env, row) {
+  if (!env.RESEND_API_KEY) return;
+  const esc = (v) => String(v || "-").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const fields = [["Name", row.name], ["Company", row.company], ["Phone", row.phone], ["Email", row.email],
+    ["Country / city", row.country], ["Product", row.product], ["Need", row.need], ["Language", row.language]];
+  const html = `<h2 style="font-family:Arial">New website lead — ASSURICH chat</h2>
+<table cellpadding="6" style="font-family:Arial;font-size:14px;border-collapse:collapse">${fields
+    .map(([k, v]) => `<tr><td style="color:#666;border-bottom:1px solid #eee">${k}</td><td style="border-bottom:1px solid #eee"><b>${esc(v)}</b></td></tr>`).join("")}</table>
+<p style="font-family:Arial;font-size:12px;color:#999">Sent automatically by the website chat bot.</p>`;
+  const res = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: { "Authorization": `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      from: env.LEAD_FROM || "ASSURICH Website <leads@send.assurich.com>",
+      to: (env.LEAD_TO || "salesse8@assurich.com").split(",").map((x) => x.trim()),
+      reply_to: row.email || undefined,
+      subject: `New lead: ${row.name}${row.company ? " – " + row.company : ""}${row.product ? " (" + row.product + ")" : ""}`.slice(0, 180),
+      html
+    })
+  });
+  if (!res.ok) console.log("Resend error", res.status, (await res.text()).slice(0, 300));
 }
 
 async function callClaude(env, system, messages) {
