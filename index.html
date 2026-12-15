@@ -1845,12 +1845,12 @@ document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(sp.classList.c
 
 /* ---------- OFFICES POPUP (ข้อมูลสาขา แก้ได้ที่นี่) ---------- */
 const OFFICES=[
- {cc:'SG',name:'Singapore',hq:true,lines:[{addr:'9 Tagore Lane #04-28, 9@Tagore, Singapore 787472',tel:['+65 6459 1069'],wa:'+65 9818 3419',map:'https://share.google/KbBiHYdg6qmJCJF09'}]},
- {cc:'MY',name:'Malaysia',lines:[{addr:'No. 79, Jalan Platinum 5/6, XME Business Park, Nilai 71800, Negeri Sembilan',wa:'+65 9818 3419'}]},
- {cc:'ID',name:'Indonesia',lines:[{label:'Balikpapan',addr:'Ruko Paladium Blk G.10, Grand City',tel:['+62 542 851 7857'],wa:'+65 9818 3419'}]},
- {cc:'VN',name:'Vietnam',lines:[{addr:'3rd Floor, 41 Vu Pham Ham Street, Cau Giay Ward, Hanoi',tel:['+84 24 3200 4615'],wa:'+65 9818 3419'}]},
- {cc:'TH',name:'Thailand',lines:[{addr:'69/5 Soi 11/1, Sukhaphiban 2 Road, Prawet, Bangkok 10250',tel:['+66 2 029 9378'],wa:'+65 9818 3419',map:'https://share.google/hd7teaZeoHrymxcJy'}]},
- {cc:'PH',name:'Philippines',lines:[{addr:'3/F La Aldea Commercial Bldg., McArthur Hwy, Tabang, Guiguinto 3016, Bulacan',tel:['+63 44 762 8362'],wa:'+65 9818 3419'}]}
+ {cc:'SG',name:'Singapore',hq:true,lines:[{label:'Assurich Industries Pte Ltd',addr:'9 Tagore Lane #04-28, 9@Tagore, Singapore 787472',tel:['+65 6459 1069'],wa:'+65 9818 3419',email:'sales@assurich.com',map:'https://share.google/KbBiHYdg6qmJCJF09'}]},
+ {cc:'MY',name:'Malaysia',lines:[{label:'Averich Engineering Sdn Bhd',addr:'No. 79, Jalan Platinum 5/6, XME Business Park, Nilai 71800, Negeri Sembilan',wa:'+65 9818 3419',email:'sales@assurich.com'}]},
+ {cc:'ID',name:'Indonesia',lines:[{label:'Jakarta',addr:'Golden Boulevard Block C No.16, BSD City, Serpong – Tangerang',tel:['+62 21 5316 0697'],email:'sales@assurich.com'},{label:'Balikpapan',addr:'Ruko Paladium Blk G.10, Grand City – Balikpapan',tel:['+62 542 851 7857'],wa:'+65 9818 3419',email:'sales@assurich.com'}]},
+ {cc:'VN',name:'Vietnam',lines:[{label:'Assurich Vietnam Company Ltd',addr:'3rd Floor, 41 Vu Pham Ham Street, Cau Giay Ward, Hanoi 100000',tel:['+84 24 3200 4615'],wa:'+65 9818 3419',email:'sales@assurich.com'}]},
+ {cc:'TH',name:'Thailand',lines:[{addr:'69/5 Soi 11/1, Sukhaphiban 2 Road, Prawet, Bangkok 10250',tel:['+66 2 029 9378'],wa:'+65 9818 3419',email:'sales@assurich.com',map:'https://share.google/hd7teaZeoHrymxcJy'}]},
+ {cc:'PH',name:'Philippines',lines:[{addr:'3/F La Aldea Commercial Bldg., McArthur Hwy, Tabang, Guiguinto 3016, Bulacan',tel:['+63 44 762 8362'],wa:'+65 9818 3419',email:'sales@assurich.com'}]}
 ];
 const IC={
  tel:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg>',
@@ -1867,6 +1867,7 @@ document.getElementById('ofGrid').innerHTML=OFFICES.map(o=>`
     <div class="of-links">
      ${(l.tel||[]).map(t=>`<a href="tel:${digits(t)}">${IC.tel}${t}</a>`).join('')}
      ${l.wa?`<a class="wa" href="https://wa.me/${digits(l.wa).slice(1)}" target="_blank" rel="noopener">${IC.wa}${l.wa}</a>`:''}
+     ${l.email?`<a class="mail" href="mailto:${l.email}">✉ ${l.email}</a>`:''}
      <a class="map" href="${l.map||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(l.addr+', '+o.name)}" target="_blank" rel="noopener">${IC.pin}${l.map?'Google Maps':'Map'}</a>
     </div></div>`).join('')}
  </div>`).join('');
