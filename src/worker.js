@@ -418,12 +418,115 @@ async function productPage(request, env, url) {
     .transform(page);
 }
 
+// ---------- Leads admin (/admin/leads) — protected by HTTP Basic Auth, password = secret ADMIN_PASSWORD ----------
+const LEAD_STATUSES = ["new", "contacted", "quoted", "won", "lost"];
+function adminHeaders(extra = {}) {
+  return { "Cache-Control": "no-store", "X-Robots-Tag": "noindex, nofollow", "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY", "Referrer-Policy": "no-referrer", ...extra };
+}
+function safeEqual(a, b) {
+  a = String(a); b = String(b);
+  let diff = a.length ^ b.length;
+  for (let i = 0; i < Math.max(a.length, b.length); i++) diff |= (a.charCodeAt(i) || 0) ^ (b.charCodeAt(i) || 0);
+  return diff === 0;
+}
+function adminAuthorized(request, env) {
+  const h = request.headers.get("Authorization") || "";
+  if (!h.startsWith("Basic ")) return false;
+  let decoded = "";
+  try { decoded = atob(h.slice(6)); } catch { return false; }
+  const i = decoded.indexOf(":");
+  return i > -1 && safeEqual(decoded.slice(i + 1), env.ADMIN_PASSWORD);
+}
+async function handleAdmin(request, env, url) {
+  if (!env.ADMIN_PASSWORD || String(env.ADMIN_PASSWORD).length < 8)
+    return new Response("Admin is not set up. Add the secret ADMIN_PASSWORD (8+ characters) in Cloudflare.", { status: 503, headers: adminHeaders() });
+  if (!adminAuthorized(request, env))
+    return new Response("Login required", { status: 401, headers: adminHeaders({ "WWW-Authenticate": 'Basic realm="ASSURICH leads", charset="UTF-8"' }) });
+  if (!env.DB) return new Response("Database not bound", { status: 500, headers: adminHeaders() });
+  const path = url.pathname.replace(/\/+$/, "");
+  if (path === "/admin" || path === "/admin/leads")
+    return new Response(ADMIN_PAGE, { headers: adminHeaders({ "Content-Type": "text/html; charset=utf-8",
+      "Content-Security-Policy": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" }) });
+  if (path === "/admin/leads.json" && request.method === "GET") {
+    const { results } = await env.DB.prepare("SELECT * FROM leads ORDER BY id DESC LIMIT 1000").all();
+    return new Response(JSON.stringify(results || []), { headers: adminHeaders({ "Content-Type": "application/json; charset=utf-8" }) });
+  }
+  if (path === "/admin/leads.csv" && request.method === "GET") {
+    const { results } = await env.DB.prepare("SELECT * FROM leads ORDER BY id DESC").all();
+    const cols = ["id", "created_at", "status", "name", "company", "phone", "email", "country", "product", "need", "language", "source"];
+    const cell = (v) => { let s = String(v ?? ""); if (/^[=@\t\r]/.test(s) || /^[+\-](?![\d\s(])/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
+    const csv = "﻿" + [cols.join(","), ...(results || []).map((r) => cols.map((c) => cell(r[c])).join(","))].join("\r\n");
+    return new Response(csv, { headers: adminHeaders({ "Content-Type": "text/csv; charset=utf-8",
+      "Content-Disposition": `attachment; filename="assurich-leads-${new Date().toISOString().slice(0, 10)}.csv"` }) });
+  }
+  const m = path.match(/^\/admin\/leads\/(\d+)\/status$/);
+  if (m && request.method === "POST") {
+    if (request.headers.get("Origin") && request.headers.get("Origin") !== url.origin) return new Response("Bad origin", { status: 403, headers: adminHeaders() });
+    let body = {};
+    try { body = await request.json(); } catch { /* ignore */ }
+    if (!LEAD_STATUSES.includes(body.status)) return new Response("Bad status", { status: 400, headers: adminHeaders() });
+    await env.DB.prepare("UPDATE leads SET status = ?1 WHERE id = ?2").bind(body.status, Number(m[1])).run();
+    return new Response(JSON.stringify({ ok: true }), { headers: adminHeaders({ "Content-Type": "application/json" }) });
+  }
+  return new Response("Not found", { status: 404, headers: adminHeaders() });
+}
+const ADMIN_PAGE = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Leads · ASSURICH</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 Inter,system-ui,Segoe UI,Arial,sans-serif;background:#0b1220;color:#e7ecf5}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:16px 20px;border-bottom:1px solid #1f2b45;background:#0e1830;position:sticky;top:0;z-index:2}
+h1{font-size:18px;margin:0 12px 0 0}.rev{position:fixed;left:6px;top:2px;font-size:9px;color:#ffffff22;z-index:3}
+input,select,button,a.btn{font:inherit;color:inherit;background:#13203b;border:1px solid #2a3a5e;border-radius:8px;padding:7px 10px}
+button,a.btn{cursor:pointer;text-decoration:none}a.btn{background:#c8102e;border-color:#c8102e;color:#fff;font-weight:600}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}.stat{background:#13203b;border:1px solid #2a3a5e;border-radius:999px;padding:4px 10px;font-size:12px}
+main{padding:14px 20px 40px}table{width:100%;border-collapse:collapse}th,td{padding:9px 8px;border-bottom:1px solid #1c2740;vertical-align:top;text-align:left}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#8ea0c4;position:sticky;top:64px;background:#0b1220}
+td.need{max-width:360px;white-space:pre-wrap;color:#c4cee3}.muted{color:#7f8db0;font-size:12px}
+tr.s-new td:first-child{box-shadow:inset 3px 0 #ff4d5e}tr.s-won td:first-child{box-shadow:inset 3px 0 #2ecc71}tr.s-lost{opacity:.55}
+.empty{padding:40px;text-align:center;color:#7f8db0}
+@media(max-width:800px){th{display:none}td{display:block;border:0;padding:3px 0}tr{display:block;border-bottom:1px solid #1c2740;padding:10px 0}}
+</style></head><body><div class="rev">AVISION · Rev0</div>
+<header><h1>Website leads</h1>
+<input id="q" type="search" placeholder="Search name, company, phone, product…" style="min-width:240px">
+<select id="f"><option value="">All statuses</option><option>new</option><option>contacted</option><option>quoted</option><option>won</option><option>lost</option></select>
+<button id="r" type="button">Refresh</button><a class="btn" href="/admin/leads.csv">Download Excel (CSV)</a>
+<div class="stats" id="stats"></div></header>
+<main><table><thead><tr><th>Date</th><th>Name / company</th><th>Contact</th><th>Country</th><th>Product</th><th>Need</th><th>Status</th></tr></thead>
+<tbody id="tb"></tbody></table><div class="empty" id="empty" hidden>No leads yet.</div></main>
+<script>
+const S=["new","contacted","quoted","won","lost"];let all=[];
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+function fmt(d){try{return new Date(d).toLocaleString('en-GB',{timeZone:'Asia/Bangkok',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'})}catch(e){return d}}
+function render(){const q=document.getElementById('q').value.toLowerCase(),f=document.getElementById('f').value,tb=document.getElementById('tb');tb.textContent='';
+ const rows=all.filter(r=>(!f||(r.status||'new')===f)&&(!q||[r.name,r.company,r.phone,r.email,r.product,r.need,r.country].join(' ').toLowerCase().includes(q)));
+ rows.forEach(r=>{const st=r.status||'new';const tr=el('tr','s-'+st);
+  const d=el('td');d.append(el('div',null,fmt(r.created_at)),el('div','muted','#'+r.id));
+  const n=el('td');n.append(el('b',null,r.name||'-'),el('div','muted',r.company||''));
+  const c=el('td');if(r.phone){const a=el('a',null,r.phone);a.href='tel:'+String(r.phone).replace(/[^+0-9]/g,'');a.style.color='#9fcaff';c.append(a,el('br'));}
+  if(r.email){const a=el('a',null,r.email);a.href='mailto:'+r.email;a.style.color='#9fcaff';c.append(a);}
+  const sel=el('select');S.forEach(s=>{const o=el('option',null,s);o.value=s;if(s===st)o.selected=true;sel.append(o);});
+  sel.onchange=async()=>{sel.disabled=true;const res=await fetch('/admin/leads/'+r.id+'/status',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({status:sel.value})});
+   sel.disabled=false;if(res.ok){r.status=sel.value;render();}else alert('Could not save');};
+  const s=el('td');s.append(sel);
+  tr.append(d,n,c,el('td',null,r.country||''),el('td',null,r.product||''),el('td','need',r.need||''),s);tb.append(tr);});
+ document.getElementById('empty').hidden=rows.length>0;
+ const st=document.getElementById('stats');st.textContent='';const cnt={};all.forEach(r=>{const k=r.status||'new';cnt[k]=(cnt[k]||0)+1;});
+ st.append(el('span','stat','Total '+all.length));S.forEach(k=>cnt[k]&&st.append(el('span','stat',k+' '+cnt[k])));}
+async function load(){const res=await fetch('/admin/leads.json',{cache:'no-store'});all=res.ok?await res.json():[];render();}
+document.getElementById('q').oninput=render;document.getElementById('f').onchange=render;document.getElementById('r').onclick=load;load();
+</script></body></html>`;
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/api/chat.php" || url.pathname === "/api/chat") {
       try { return await handleChat(request, env); }
       catch (e) { console.log("Chat error", String(e)); return json(500, { error: "AI support is temporarily unavailable. Please contact our team." }); }
+    }
+    if (url.pathname === "/admin" || url.pathname.startsWith("/admin/")) {
+      try { return await handleAdmin(request, env, url); }
+      catch (e) { console.log("Admin error", String(e)); return new Response("Error", { status: 500, headers: adminHeaders() }); }
     }
     if (url.pathname.startsWith("/api/")) return json(404, { error: "Not found." });
     if (request.method === "GET" || request.method === "HEAD") {
