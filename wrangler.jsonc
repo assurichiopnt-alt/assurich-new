@@ -1,4 +1,4 @@
-// AVISION · Rev4 — Cloudflare Worker config for the ASSURICH website
+// AVISION · Rev5 — Cloudflare Worker config for the ASSURICH website
 // Serves the static site + the AI chat (/api/chat.php) + saves chat leads to D1 "assurich-db".
 {
   "$schema": "node_modules/wrangler/config-schema.json",
@@ -16,5 +16,7 @@
   "d1_databases": [
     { "binding": "DB", "database_name": "assurich-db", "database_id": "5c498864-fed5-496a-b985-128e34de090c" }
   ],
+  // Daily 08:00 Thailand: email any chat leads whose alert did not go out
+  "triggers": { "crons": ["0 1 * * *"] },
   "observability": { "enabled": true }
 }

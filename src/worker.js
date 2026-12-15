@@ -206,35 +206,79 @@ async function saveLead(env, lead, ip) {
     console.log("LEAD (no DB bound)", JSON.stringify(row));
     return "Saved.";
   }
-  await env.DB.prepare(
-    "INSERT INTO leads (created_at, name, company, phone, email, country, product, need, language, source, ip) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)"
+  await ensureNotifiedColumn(env);
+  const ins = await env.DB.prepare(
+    "INSERT INTO leads (created_at, name, company, phone, email, country, product, need, language, source, ip, notified) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, 0)"
   ).bind(new Date().toISOString(), row.name, row.company, row.phone, row.email, row.country, row.product, row.need, row.language, "website-chat", ip).run();
-  try { await notifyLead(env, row); } catch (e) { console.log("Lead email error", String(e)); }
+  let emailed = false;
+  try { emailed = await notifyLead(env, row); } catch (e) { console.log("Lead email error", String(e)); }
+  if (emailed && ins.meta && ins.meta.last_row_id) {
+    try { await env.DB.prepare("UPDATE leads SET notified = 1 WHERE id = ?1").bind(ins.meta.last_row_id).run(); } catch (e) { console.log("Mark notified error", String(e)); }
+  }
   return "Saved.";
 }
 
 // Email the sales team about a new lead (only when RESEND_API_KEY is set as a Worker secret).
-async function notifyLead(env, row) {
-  if (!env.RESEND_API_KEY) return;
-  const esc = (v) => String(v || "-").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const fields = [["Name", row.name], ["Company", row.company], ["Phone", row.phone], ["Email", row.email],
-    ["Country / city", row.country], ["Product", row.product], ["Need", row.need], ["Language", row.language]];
-  const html = `<h2 style="font-family:Arial">New website lead — ASSURICH chat</h2>
-<table cellpadding="6" style="font-family:Arial;font-size:14px;border-collapse:collapse">${fields
-    .map(([k, v]) => `<tr><td style="color:#666;border-bottom:1px solid #eee">${k}</td><td style="border-bottom:1px solid #eee"><b>${esc(v)}</b></td></tr>`).join("")}</table>
-<p style="font-family:Arial;font-size:12px;color:#999">Sent automatically by the website chat bot.</p>`;
+// Adds the "notified" column once (existing rows count as already notified).
+let notifiedColumnReady = false;
+async function ensureNotifiedColumn(env) {
+  if (notifiedColumnReady || !env.DB) return;
+  try { await env.DB.prepare("ALTER TABLE leads ADD COLUMN notified INTEGER DEFAULT 1").run(); }
+  catch (e) { if (!/duplicate column/i.test(String(e))) console.log("Add column error", String(e)); }
+  notifiedColumnReady = true;
+}
+
+async function sendEmail(env, payload) {
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { "Authorization": `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
     body: JSON.stringify({
       from: env.LEAD_FROM || "ASSURICH Website <leads@send.assurich.com>",
       to: (env.LEAD_TO || "salesse8@assurich.com").split(",").map((x) => x.trim()),
-      reply_to: row.email || undefined,
-      subject: `New lead: ${row.name}${row.company ? " – " + row.company : ""}${row.product ? " (" + row.product + ")" : ""}`.slice(0, 180),
-      html
+      ...payload
     })
   });
   if (!res.ok) console.log("Resend error", res.status, (await res.text()).slice(0, 300));
+  return res.ok;
+}
+
+const escHtml = (v) => String(v || "-").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+function leadTable(row) {
+  const fields = [["Name", row.name], ["Company", row.company], ["Phone", row.phone], ["Email", row.email],
+    ["Country / city", row.country], ["Product", row.product], ["Need", row.need], ["Language", row.language]];
+  return `<table cellpadding="6" style="font-family:Arial;font-size:14px;border-collapse:collapse">${fields
+    .map(([k, v]) => `<tr><td style="color:#666;border-bottom:1px solid #eee">${k}</td><td style="border-bottom:1px solid #eee"><b>${escHtml(v)}</b></td></tr>`).join("")}</table>`;
+}
+
+// Daily follow-up: email any leads whose alert did not go out (quota, outage), in ONE digest email.
+async function sendPendingLeads(env) {
+  if (!env.DB || !env.RESEND_API_KEY) return;
+  await ensureNotifiedColumn(env);
+  const cutoff = new Date(Date.now() - 10 * 60 * 1000).toISOString();
+  const { results } = await env.DB.prepare(
+    "SELECT * FROM leads WHERE notified = 0 AND created_at < ?1 ORDER BY id LIMIT 100"
+  ).bind(cutoff).all();
+  if (!results || !results.length) return;
+  const html = `<h2 style="font-family:Arial">${results.length} website lead(s) not yet alerted — ASSURICH chat</h2>
+<p style="font-family:Arial;font-size:13px;color:#666">These enquiries were saved but their alert email could not be sent at the time.</p>
+${results.map((r) => `<h3 style="font-family:Arial;margin:18px 0 4px">${escHtml(r.name)} <span style="color:#999;font-weight:normal;font-size:12px">${escHtml(r.created_at)}</span></h3>${leadTable(r)}`).join("")}`;
+  const ok = await sendEmail(env, { subject: `Follow-up: ${results.length} website lead(s) not yet alerted`, html });
+  if (ok) {
+    const ids = results.map((r) => r.id);
+    await env.DB.prepare(`UPDATE leads SET notified = 1 WHERE id IN (${ids.map(() => "?").join(",")})`).bind(...ids).run();
+  }
+}
+
+async function notifyLead(env, row) {
+  if (!env.RESEND_API_KEY) return false;
+  const html = `<h2 style="font-family:Arial">New website lead — ASSURICH chat</h2>
+${leadTable(row)}
+<p style="font-family:Arial;font-size:12px;color:#999">Sent automatically by the website chat bot.</p>`;
+  return sendEmail(env, {
+    reply_to: row.email || undefined,
+    subject: `New lead: ${row.name}${row.company ? " – " + row.company : ""}${row.product ? " (" + row.product + ")" : ""}`.slice(0, 180),
+    html
+  });
 }
 
 async function callClaude(env, system, messages) {
@@ -388,5 +432,9 @@ export default {
       if (url.pathname === "/marketplace" && url.searchParams.has("product")) return productPage(request, env, url);
     }
     return env.ASSETS.fetch(request);
+  },
+  // Cron (wrangler.jsonc "triggers"): every day 01:00 UTC = 08:00 Thailand
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(sendPendingLeads(env).catch((e) => console.log("Pending leads error", String(e))));
   }
 };
