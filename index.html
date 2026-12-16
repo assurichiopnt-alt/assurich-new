@@ -1666,8 +1666,9 @@ function rbBox(){
   m.addEventListener('click',e=>{if(e.target===m)rbClose();});}
  return m.querySelector('.rb-show');
 }
-function rbOpen(k){rbCat=k;rbIdx=0;rbBox();const m=document.getElementById('rbModal');m.dataset.cat=k;m.classList.add('open');document.documentElement.classList.add('rb-lock');rbRender();m.querySelector('.rb-x').focus();}
-function rbClose(){clearTimeout(rbTimer);rbCat=null;const m=document.getElementById('rbModal');if(!m)return;m.classList.remove('open');document.documentElement.classList.remove('rb-lock');
+function rbOpen(k,fromHistory){if(!fromHistory){try{history.pushState({pane:1,key:'robot',rb:k},'')}catch(e){}}rbCat=k;rbIdx=0;rbBox();const m=document.getElementById('rbModal');m.dataset.cat=k;m.classList.add('open');document.documentElement.classList.add('rb-lock');rbRender();m.querySelector('.rb-x').focus();}
+function rbClose(){const st=history.state||{};if(st.rb){try{history.back();return;}catch(e){}}rbCloseNow();}
+function rbCloseNow(){clearTimeout(rbTimer);rbCat=null;const m=document.getElementById('rbModal');if(!m)return;m.classList.remove('open');document.documentElement.classList.remove('rb-lock');
  const v=m.querySelector('video,iframe');if(v)m.querySelector('.rb-show').innerHTML='';}
 addEventListener('keydown',e=>{const m=document.getElementById('rbModal');if(!m||!m.classList.contains('open'))return;
  if(e.key==='Escape'){e.stopImmediatePropagation();rbClose();}
@@ -2023,10 +2024,11 @@ function openPane(i,show){
   if(show) userTook=true;
   if(show && !isViewing()){
     detail.scrollTop=0; document.body.classList.add('viewing'); detail.setAttribute('aria-hidden','false');
-    try{history.pushState({pane:1},'')}catch(e){}
+    if(!paneNoPush){try{history.pushState({pane:1,key:SLIDES[i].key},'')}catch(e){}}
     clearTimeout(timer); bar.classList.remove('run');
   }
 }
+let paneNoPush=false;
 function closePane(fromHistory){
   if(!isViewing())return;
   document.body.classList.remove('viewing'); detail.setAttribute('aria-hidden','true');
@@ -2034,7 +2036,23 @@ function closePane(fromHistory){
   restart();
 }
 document.getElementById('backBtn').onclick=()=>closePane();
-window.addEventListener('popstate',()=>{rbClose();closePane(true);}); /* ปุ่มย้อนกลับของเบราว์เซอร์/มือถือ = กลับไปการ์ด */
+/* ปุ่มย้อนกลับของเบราว์เซอร์/มือถือ = ถอยทีละขั้น: ป๊อปอัป → หน้าหมวด → หน้าแรก */
+function paneFromState(st,instant){
+  const i=SLIDES.findIndex(x=>x.key===st.key); if(i<0) return false;
+  paneNoPush=true; try{ cur=i; layout(); openPane(i,true); }finally{ paneNoPush=false; }
+  if(instant){ detail.style.transition='none'; void detail.offsetWidth; requestAnimationFrame(()=>detail.style.transition=''); }
+  return true;
+}
+window.addEventListener('popstate',()=>{
+  const st=history.state||{}, m=document.getElementById('rbModal'), rbOn=m&&m.classList.contains('open');
+  if(rbOn&&!st.rb){ rbCloseNow(); return; }                       // 1) close the popup only
+  if(st.pane&&st.key&&!isViewing()) paneFromState(st);           // forward again
+  if(st.rb&&!rbOn){ rbOpen(st.rb,true); return; }
+  if(!st.pane) closePane(true);                                  // 2) then back to the home cards
+});
+/* back from Marketplace etc. → return to the same section (and popup) instead of the home page */
+addEventListener('load',()=>{ const st=history.state||{};
+  if(st.pane&&st.key){ setTimeout(()=>{ if(paneFromState(st,true)&&st.rb) rbOpen(st.rb,true); },60); } });
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(sp.classList.contains('open'))setSupportOpen(false,true); else if(offOpen())closeOffices(); else closePane(); } });
 
 
