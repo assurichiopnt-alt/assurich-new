@@ -1,4 +1,4 @@
-/* AVISION · Rev0 — AI support button: robot icon that wiggles + blinks, and a greeting bubble.
+/* AVISION · Rev1 — AI support button: robot icon that wiggles + blinks, and a greeting bubble.
    Works on every page that has the Customer Support button (#supBtn). */
 (function(){
 function init(){
@@ -45,6 +45,15 @@ const css=`
   body.at-showroom #supBtn.ai-dock .ic{width:44px;height:44px}
   body.at-showroom #supBtn.ai-dock .ic svg.ai-bot{width:28px;height:28px}
 }
+#supBtn.ai-dodged{position:fixed!important;right:auto!important;bottom:auto!important;left:var(--ax)!important;top:var(--ay)!important;transform:none!important;
+  width:58px!important;height:58px!important;padding:0!important;border-radius:50%!important;display:grid!important;place-items:center!important;
+  border:1px solid rgba(255,90,100,.7)!important;background:radial-gradient(circle at 35% 30%,#7a1a28,#2a0810 72%)!important;
+  box-shadow:0 10px 26px rgba(0,0,0,.55),0 0 0 4px rgba(227,20,31,.18),0 0 22px rgba(255,60,75,.35)!important}
+#supBtn.ai-dodged.ai-run{transition:left .55s cubic-bezier(.34,1.35,.5,1),top .55s cubic-bezier(.34,1.35,.5,1)!important}
+#supBtn.ai-dodged .vt{display:none!important}
+#supBtn.ai-dodged .ic{width:44px!important;height:44px!important}
+#supBtn.ai-dodged .ic svg.ai-bot{width:28px!important;height:28px!important}
+@media (prefers-reduced-motion:reduce){#supBtn.ai-dodged.ai-run{transition:none!important}}
 @media (prefers-reduced-motion:reduce){.support-tab .ai-bot .eye,.support-tab .ai-bot .ant,.support-tab .ic::after,.support-tab .ic.ai-wiggle,.ai-greet .ai-dots i{animation:none}.ai-greet{transition:none}}
 `;
 const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
@@ -92,6 +101,78 @@ if(nav){
   new MutationObserver(dock).observe(document.body,{attributes:true,attributeFilter:['class']});
 }
 
+// Dodge: if the button sits on top of text, pictures or buttons, it runs to a free corner (all pages)
+(function(){
+  const SKIP='#supBtn,#supPanel,.ai-greet,.whatsapp-tab';
+  const TAGS=/^(IMG|VIDEO|CANVAS|A|BUTTON|INPUT|SELECT|TEXTAREA|LABEL|H[1-6]|P|LI|TD|TH|DT|DD|FIGCAPTION|BLOCKQUOTE|PICTURE)$/;
+  const W=()=>document.documentElement.clientWidth||innerWidth,H=()=>document.documentElement.clientHeight||innerHeight;
+  function isContent(el){
+    for(let e=el,i=0;e&&e!==document.body&&i<4;e=e.parentElement,i++){
+      const r=e.getBoundingClientRect();
+      if(r.width*r.height>W()*H()*0.45)return false;          // page backgrounds and big hero art don't count
+      if(TAGS.test(e.tagName))return true;
+      for(const n of e.childNodes)if(n.nodeType===3&&n.textContent.trim())return true;
+    }
+    return false;
+  }
+  function hits(x,y,w,h){
+    let n=0;const pad=5;
+    for(let i=0;i<4;i++)for(let j=0;j<4;j++){
+      const px=x+pad+(w-2*pad)*i/3,py=y+pad+(h-2*pad)*j/3;
+      if(px<0||py<0||px>=W()||py>=H()){n++;continue;}
+      const el=document.elementsFromPoint(px,py).find(e=>!e.closest(SKIP));
+      if(el&&isContent(el))n++;
+    }
+    return n;
+  }
+  const S=58,M=18;
+  function spots(){
+    const wa=document.querySelector('.whatsapp-tab');const war=wa&&wa.offsetWidth?wa.getBoundingClientRect():null;
+    const aboveWa=war?war.top-14-S:H()-M-S;
+    return[[W()-M-S,aboveWa],[W()-M-S,Math.round(H()/2-S/2)],[M,H()-M-S],[W()-M-S,96],[M,96]];
+  }
+  let busy=false,timer=0;
+  function off(){return(panel&&panel.classList.contains('open'))||btn.classList.contains('ai-dock')||
+    (document.body.classList.contains('at-showroom')&&!document.body.classList.contains('viewing'))||!btn.offsetWidth&&!btn.classList.contains('ai-dodged');}
+  function moveTo(x,y){
+    if(!btn.classList.contains('ai-dodged')){
+      const r=btn.getBoundingClientRect();
+      btn.style.setProperty('--ax',r.left+'px');btn.style.setProperty('--ay',r.top+'px');
+      btn.classList.add('ai-dodged');void btn.offsetWidth;btn.classList.add('ai-run');
+    }
+    btn.style.setProperty('--ax',Math.round(x)+'px');btn.style.setProperty('--ay',Math.round(y)+'px');
+    setTimeout(()=>dispatchEvent(new Event('ai-moved')),600);
+  }
+  function home(){
+    if(!btn.classList.contains('ai-dodged'))return;
+    btn.classList.remove('ai-dodged','ai-run');btn.style.removeProperty('--ax');btn.style.removeProperty('--ay');
+    dispatchEvent(new Event('ai-moved'));
+  }
+  function check(){
+    if(busy)return;busy=true;
+    try{
+      if(off()){if(!(panel&&panel.classList.contains('open')))home();return;}
+      // where would it sit normally?
+      const was=btn.classList.contains('ai-dodged');
+      if(was)btn.classList.remove('ai-dodged','ai-run');
+      const d=btn.getBoundingClientRect();
+      if(was)btn.classList.add('ai-dodged','ai-run');
+      if(d.width&&hits(d.left,d.top,d.width,d.height)===0){home();return;}
+      if(was){const c=btn.getBoundingClientRect();if(hits(c.left,c.top,S,S)===0)return;}   // current hiding place is still free: stay put
+      const all=spots();let best=all.find(([x,y])=>hits(x,y,S,S)===0);
+      if(!best)best=all[0];               // page is full everywhere: wait in the usual corner, above WhatsApp
+      moveTo(best[0],best[1]);
+    }finally{busy=false;}
+  }
+  function soon(){clearTimeout(timer);timer=setTimeout(check,180);}
+  addEventListener('scroll',soon,{passive:true,capture:true});
+  addEventListener('resize',soon);
+  new MutationObserver(soon).observe(document.body,{attributes:true,attributeFilter:['class']});
+  if(panel)new MutationObserver(soon).observe(panel,{attributes:true,attributeFilter:['class']});
+  setInterval(()=>{if(!document.hidden)check();},2500);
+  setTimeout(check,1200);
+})();
+
 // Greeting bubble (once per visit)
 const KEY='ai-greet-seen';
 let seen=false;try{seen=sessionStorage.getItem(KEY)==='1';}catch(e){}
@@ -118,7 +199,7 @@ function place(){
   }
 }
 function hide(){g.classList.remove('show');try{sessionStorage.setItem(KEY,'1');}catch(e){}setTimeout(()=>g.remove(),400);
-  removeEventListener('resize',place);}
+  removeEventListener('resize',place);removeEventListener('ai-moved',place);}
 g.addEventListener('click',e=>{
   if(e.target.closest('.ai-x')){e.stopPropagation();hide();return;}
   hide();if(!isOpen())btn.click();
@@ -132,7 +213,7 @@ function wait(){
   if(isOpen()){hide();return;}
   if((intro&&intro.isConnected&&visible(intro))||!visible(btn)){if(tries<40)setTimeout(wait,1000);return;}
   place();g.classList.add('show');
-  addEventListener('resize',place);
+  addEventListener('resize',place);addEventListener('ai-moved',place);
   if(ic&&!reduce){ic.classList.remove('ai-wiggle');void ic.offsetWidth;ic.classList.add('ai-wiggle');}
   setTimeout(()=>{if(g.classList.contains('show'))hide();},14000);
 }

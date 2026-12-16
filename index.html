@@ -269,6 +269,7 @@ body.viewing .detail{transform:none;visibility:visible;transition:transform .75s
 .detail-in{margin:0 auto;width:100%;max-width:1240px;padding:12px 28px 48px}
 .detail-in:has(.feature.about){max-width:none;width:100%;padding:0 28px 28px}
 .detail-in:has(.robot-catalog){position:relative;max-width:none;width:100%;padding:0 28px 28px}
+.detail-in:has(.rb){position:relative;max-width:none;width:100%;padding:0 20px 28px}
 .detail-in:has(.onsite-catalog){position:relative;max-width:none;width:100%;padding:0 28px 28px}
 .detail-in:has(.robot-catalog)::before{content:"";position:absolute;left:10%;right:10%;top:8%;bottom:8%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,color-mix(in srgb,var(--acc,#f5a623) 12%,transparent),transparent 68%);filter:blur(26px)}
 .back{position:sticky;top:0;z-index:5;flex:none;display:flex;flex-direction:column;align-items:center;gap:4px;padding:16px 20px 8px;
@@ -361,6 +362,62 @@ footer{display:none}
 .box-head.plain h3{font-size:clamp(22px,2vw,28px);letter-spacing:-.01em;line-height:1.1}
 .box-head.plain p{font-size:13.5px;margin-top:2px}
 .brandwall{margin-top:34px;padding-top:24px;border-top:1px solid rgba(255,255,255,.07)}
+.rb{width:min(1180px,calc(100% - 40px));margin:0 auto;padding:clamp(40px,7vh,80px) 0 40px;min-height:calc(100vh - 80px);display:flex;flex-direction:column;justify-content:center}
+.rb .tag{display:inline-block;border:1px solid color-mix(in srgb,var(--acc,#f5a623) 38%,#24365c);background:color-mix(in srgb,var(--acc,#f5a623) 10%,#24365c);color:#f3d9a4;border-radius:7px;padding:5px 9px;font:800 11px/1 Inter,system-ui,sans-serif;letter-spacing:.06em}
+.rb [hidden]{display:none!important}
+.rb-card-art img,.rb-media>img{mix-blend-mode:multiply}
+.rb-home{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.rb-card{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;border:1px solid color-mix(in srgb,var(--acc,#f5a623) 42%,#24365c);border-radius:24px;overflow:hidden;
+ background:linear-gradient(160deg,#0f1d3d,#081126 70%);box-shadow:0 24px 60px -30px rgba(0,0,0,.8);transition:transform .3s,box-shadow .3s,border-color .3s;min-height:520px}
+.rb-card:hover,.rb-card:focus-visible{transform:translateY(-4px);border-color:var(--acc,#f5a623);box-shadow:0 30px 70px -28px rgba(0,0,0,.9),0 0 34px -10px var(--acc,#f5a623)}
+.rb-card-art{position:relative;height:280px;display:flex;align-items:flex-end;justify-content:center;gap:0;padding:18px 18px 0;background:radial-gradient(ellipse at 50% 70%,rgba(255,255,255,.95),rgba(225,232,244,.9) 55%,#c9d3e4)}
+.rb-card-art img{width:34%;height:230px;object-fit:contain;filter:drop-shadow(0 12px 18px rgba(0,0,0,.25));margin:0 -3%}
+.rb-card-art img:nth-child(2){width:40%;height:260px;position:relative;z-index:2}
+.rb-card-copy{display:flex;flex-direction:column;gap:10px;padding:22px 26px 24px}
+.rb-card-copy .tag{align-self:flex-start}
+.rb-card-t{font:800 clamp(30px,3vw,44px)/1 Inter,system-ui,sans-serif;color:#fff}
+.rb-card-s{color:#aab5cc;font-size:14px;line-height:1.5}
+.rb-logos{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.rb-logos img{height:30px;width:auto;max-width:96px;object-fit:contain;background:#fff;border-radius:8px;padding:4px 8px}
+.rb-card-go{display:flex;justify-content:space-between;align-items:center;margin-top:6px;color:#8e9ab3;font-size:13px}
+.rb-card-go b{color:#fff;background:#e3141f;border-radius:999px;padding:9px 16px;font-size:13px}
+.rb-top{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.rb-back{all:unset;cursor:pointer;color:#c9d3e6;font:600 14px Inter,system-ui,sans-serif;border:1px solid #24365c;border-radius:999px;padding:8px 14px}
+.rb-back:hover{border-color:var(--acc,#f5a623);color:#fff}
+.rb-title{font-size:clamp(28px,3vw,44px);margin-bottom:16px}
+.rb-stage{display:grid;grid-template-columns:1.45fr 1fr;gap:26px;align-items:center}
+.rb-media{position:relative;aspect-ratio:16/10;border-radius:22px;overflow:hidden;background:radial-gradient(ellipse at 50% 60%,#fff,#dfe6f1 60%,#c3cee0);border:1px solid color-mix(in srgb,var(--acc,#f5a623) 40%,#24365c)}
+.rb-media>img{position:absolute;inset:6%;width:88%;height:88%;object-fit:contain;filter:drop-shadow(0 16px 22px rgba(0,0,0,.25));animation:rbIn .6s ease}
+.rb-media video,.rb-media iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+@keyframes rbIn{from{opacity:0;transform:translateX(30px) scale(.97)}to{opacity:1;transform:none}}
+.rb-badge{position:absolute;left:16px;bottom:16px;width:84px;height:84px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.35);border:3px solid var(--acc,#f5a623)}
+.rb-badge img{width:68px;height:auto;max-height:40px;object-fit:contain}
+.rb-arr{all:unset;cursor:pointer;position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(8,17,38,.75);color:#fff;font-size:26px;line-height:1}
+.rb-arr.l{left:12px}.rb-arr.r{right:12px}.rb-arr:hover{background:#e3141f}
+.rb-prog{position:absolute;left:0;bottom:0;height:4px;width:0;background:var(--acc,#f5a623)}
+.rb-prog.run{animation:rbProg 7s linear forwards}
+@keyframes rbProg{to{width:100%}}
+.rb-info{display:flex;flex-direction:column;gap:10px}
+.rb-count{color:#8e9ab3;font:700 12px Inter,system-ui,sans-serif;letter-spacing:.12em}
+.rb-brand{color:var(--acc,#f5a623);font:800 14px Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.rb-info h3{font-size:clamp(24px,2.2vw,34px);line-height:1.1}
+.rb-info p{color:#aab5cc;font-size:15px;line-height:1.6}
+.rb-info .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.rb-quote{all:unset;cursor:pointer;color:#f3d9a4;font:600 14px Inter,system-ui,sans-serif;margin-top:4px}
+.rb-quote:hover{color:#fff;text-decoration:underline}
+.rb-thumbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:22px}
+.rb-th{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;align-items:center;gap:10px;padding:8px;border:1px solid #24365c;border-radius:14px;background:#09142b;transition:.25s}
+.rb-th>img{width:54px;height:54px;flex:none;object-fit:contain;background:#fff;border-radius:10px;padding:3px}
+.rb-th-l{display:flex;flex-direction:column;gap:5px;min-width:0}
+.rb-th-l small{color:#aab5cc;font-size:11.5px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rb-th-l img{align-self:flex-start}
+.rb-th-l img{height:26px;width:auto;max-width:84px;object-fit:contain;background:#fff;border-radius:6px;padding:3px 6px}
+.rb-th-n{position:absolute;top:-8px;left:-8px;width:22px;height:22px;border-radius:50%;background:#24365c;color:#fff;font:700 11px/22px Inter,sans-serif;text-align:center}
+.rb-th.on,.rb-th:hover{border-color:var(--acc,#f5a623);box-shadow:0 0 18px -6px var(--acc,#f5a623)}
+.rb-th.on .rb-th-n{background:var(--acc,#f5a623);color:#0b1630}
+@media (max-width:900px){.rb-home{grid-template-columns:1fr}.rb-card{min-height:0}.rb-card-art{height:200px}.rb-card-art img{height:170px}.rb-card-art img:nth-child(2){height:190px}
+ .rb-stage{grid-template-columns:1fr}.rb-badge{width:62px;height:62px}.rb-badge img{width:50px}.rb-thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.rb-media>img{animation:none}}
 .robot-catalog{position:relative;isolation:isolate;width:min(1180px,calc(100% - 56px));margin:0 auto;display:grid;grid-template-columns:1fr;gap:18px;align-content:center;min-height:calc(100vh - 110px)}
 .robot-catalog::before{content:"";position:absolute;left:-18%;right:-18%;top:-12%;bottom:-12%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,color-mix(in srgb,var(--acc,#f5a623) 16%,transparent),transparent 68%);filter:blur(30px)}
 .robot-category{position:relative;isolation:isolate;min-height:0;border:1px solid color-mix(in srgb,var(--acc,#f5a623) 42%,#24365c);border-radius:22px;overflow:hidden;background:linear-gradient(135deg,rgba(18,32,63,.96),rgba(8,17,39,.96));box-shadow:0 22px 54px -28px rgba(0,0,0,.9),0 0 28px -16px var(--acc,#f5a623)}
@@ -1530,6 +1587,79 @@ const ROBOCARE = [
  {name:'AI Humanoid Robots',img:'assets/products/robocare-iman-work-buddy/thumb.webp',items:[['robocare-iman-humanoid','iMan Humanoid'],['robocare-iman-work-buddy','iMan Work Buddy'],['robocare-iman-personal-assistant','iMan Personal Assistant']]}
 ];
 
+const ROBOT_SHOW = {
+ robot:{tag:'ROBOTICS · 4 BRANDS',title:'Robot Automation',sub:'Cobots, welding robots, palletizing arms and AGVs for smarter production.',items:[
+  {brand:'CRP',logo:'crp',id:'crp-rh14-06-w',count:5,model:'Industrial Welding Robot RH14-06-W',desc:'High-speed six-axis welding robot — about 20% faster cycle time, ready for MIG/TIG welding cells.',video:''},
+  {brand:'IIMT',logo:'iimt',id:'iimt-ci-05',count:15,model:'Collaborative Robot CI-05',desc:'5 kg six-axis cobot for pick and place, machine tending and packing — works safely beside your team.',video:''},
+  {brand:'GZCR',logo:'gzcr',id:'gzcr-md1750',count:3,model:'MD1750 Palletizing Robot',desc:'50 kg payload, 1.6 m reach palletizing arm for end-of-line stacking.',video:''},
+  {brand:'JATEN',logo:'jaten',id:'jaten-ln1400-r14',count:13,model:'LN1400-R14 Forklift AGV',desc:'1.4-tonne autonomous forklift that moves pallets between lines and warehouse without a driver.',video:''}]},
+ lift:{tag:'HANDLING & LIFTING · 4 BRANDS',title:'Handling & Lifting',sub:'Lift tables, drum handling, vacuum lifters and stackers that protect your people.',items:[
+  {brand:'Edmolift',logo:'edmolift',id:'edmolift-alt-1500',count:96,model:'Arm Lift ALT 1500',desc:'Patented arm-lift table from Sweden — ergonomic working height with free foot space. Exclusive in Southeast Asia.',video:''},
+  {brand:'Taiyu',logo:'taiyu',id:'taiyu-dm-1100-s',count:35,model:'Drum Dumper DM-1100-S',desc:'Lifts, tilts and empties 200 L drums safely with a foot-operated hydraulic lift — made in Japan.',video:''},
+  {brand:'Fezer',logo:'fezer',id:'fezer-mobilift',count:20,model:'Mobilift Vacuum Workstation',desc:'Mobile vacuum lifting unit from Germany for boxes, sacks and panels — one person, no strain.',video:''},
+  {brand:'Noblelift',logo:'noblelift',id:'noblelift-psb12-15',count:3,model:'Electric Stacker PSB12/15',desc:'1.2–1.5 t electric pallet stacker for medium-duty stacking in factories and warehouses.',video:''}]}
+};
+/* video: '' = show the product photo. Put a YouTube ID (e.g. 'dQw4w9WgXcQ') or an .mp4 path (e.g. 'assets/video/crp.mp4') to show a video instead. */
+const rbMedia = x => {
+ const v=x.video||'';
+ if(/\.mp4$/i.test(v)) return `<video src="${v}" muted loop playsinline autoplay preload="metadata" poster="assets/products/${x.id}/01.webp"></video>`;
+ if(/^[\w-]{11}$/.test(v)) return `<iframe src="https://www.youtube-nocookie.com/embed/${v}?autoplay=1&mute=1&loop=1&playlist=${v}&rel=0&modestbranding=1" title="${x.brand} ${x.model} video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+ return `<img src="assets/products/${x.id}/01.webp" alt="${x.brand} ${x.model}">`;
+};
+let rbCat=null,rbIdx=0,rbTimer=0;
+function rbRender(){
+ const box=document.querySelector('#robot-boxes .rb-show'); if(!box||!rbCat) return;
+ const c=ROBOT_SHOW[rbCat], x=c.items[rbIdx], n=c.items.length;
+ box.innerHTML=`
+  <div class="rb-top"><button class="rb-back" type="button" data-rb-back>‹ Robotics &amp; Handling</button><span class="tag">${c.tag}</span></div>
+  <h2 class="rb-title">${c.title}</h2>
+  <div class="rb-stage">
+   <div class="rb-media">
+    ${rbMedia(x)}
+    <span class="rb-badge"><img src="images/brands/${x.logo}.png" alt="${x.brand}"></span>
+    <button class="rb-arr l" type="button" data-rb-step="-1" aria-label="Previous brand">‹</button>
+    <button class="rb-arr r" type="button" data-rb-step="1" aria-label="Next brand">›</button>
+    <i class="rb-prog"></i>
+   </div>
+   <div class="rb-info">
+    <span class="rb-count">${String(rbIdx+1).padStart(2,'0')} / ${String(n).padStart(2,'0')}</span>
+    <span class="rb-brand">${x.brand}</span>
+    <h3>${x.model}</h3>
+    <p>${x.desc}</p>
+    <div class="btns">
+     <a class="btn red" href="marketplace?product=${x.id}">View this model →</a>
+     <a class="btn ghost" href="marketplace.html?brand=${encodeURIComponent(x.brand)}">All ${x.brand} models (${x.count})</a>
+    </div>
+    <button class="rb-quote" type="button" data-sup>Ask our engineer about ${x.brand} ›</button>
+   </div>
+  </div>
+  <div class="rb-thumbs">${c.items.map((y,i)=>`
+   <button type="button" class="rb-th${i===rbIdx?' on':''}" data-rb-i="${i}" aria-label="${y.brand}">
+    <span class="rb-th-n">${i+1}</span><img src="assets/products/${y.id}/thumb.webp" alt=""><span class="rb-th-l"><img src="images/brands/${y.logo}.png" alt="${y.brand}"><small>${y.model}</small></span>
+   </button>`).join('')}</div>`;
+ box.querySelectorAll('[data-sup]').forEach(b=>b.onclick=openSup);
+ rbAuto();
+}
+function rbAuto(){
+ clearTimeout(rbTimer);
+ const box=document.querySelector('#robot-boxes .rb-show');
+ if(!box||box.hidden||!rbCat||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ const pr=box.querySelector('.rb-prog'); if(pr){pr.classList.remove('run');void pr.offsetWidth;pr.classList.add('run');}
+ rbTimer=setTimeout(()=>{ if(!document.getElementById('robot-boxes')) return; if(box.matches(':hover')) return rbAuto(); rbIdx=(rbIdx+1)%ROBOT_SHOW[rbCat].items.length; rbRender(); },7000);
+}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-rb-open],[data-rb-back],[data-rb-step],[data-rb-i]'); if(!t||!t.closest('#robot-boxes')) return;
+ const root=document.getElementById('robot-boxes'), home=root.querySelector('.rb-home'), show=root.querySelector('.rb-show');
+ if(t.dataset.rbOpen){rbCat=t.dataset.rbOpen;rbIdx=0;home.hidden=true;show.hidden=false;rbRender();detail.scrollTop=0;return;}
+ if(t.hasAttribute('data-rb-back')){clearTimeout(rbTimer);rbCat=null;show.hidden=true;home.hidden=false;detail.scrollTop=0;return;}
+ const n=ROBOT_SHOW[rbCat].items.length;
+ if(t.dataset.rbStep) rbIdx=(rbIdx+Number(t.dataset.rbStep)+n)%n; else rbIdx=Number(t.dataset.rbI);
+ rbRender();
+});
+(()=>{let sx=null;document.addEventListener('pointerdown',e=>{if(e.target.closest('#robot-boxes .rb-media'))sx=e.clientX;});
+ document.addEventListener('pointerup',e=>{if(sx===null||!rbCat)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)<50)return;
+  const n=ROBOT_SHOW[rbCat].items.length;rbIdx=(rbIdx+(dx<0?1:-1)+n)%n;rbRender();});})();
+
 const PUMP_VALVE_COUPLING = [
  {name:'Sugino Pump & Tube Maintenance Tools',type:'pump',img:'assets/products/sugino-pump/thumb.webp',models:[
    ['High-Pressure Plunger Pump','sugino-pump'],['Flex Reel JFLXR 12-45N','sugino-pump'],['Flex Reel JFLXR 12-120','sugino-pump'],
@@ -1544,7 +1674,7 @@ const PUMP_VALVE_COUPLING = [
 ];
 
 /* ---------- helpers ---------- */
-const goBtn = (u,label='Website') => u /* ไม่มีลิงก์ = ไม่แสดงปุ่ม (ลิงก์ตรงไปเว็บแบรนด์ใส่เฉพาะ sole agent / OEM) */
+const goBtn = (u,label='Website') => u && !/^https?:/.test(u) /* ห้ามลิงก์ออกไปเว็บแบรนด์ (มติประชุม) */ /* ไม่มีลิงก์ = ไม่แสดงปุ่ม (ลิงก์ตรงไปเว็บแบรนด์ใส่เฉพาะ sole agent / OEM) */
   ? `<a class="go" href="${u}"${/^https?:/.test(u)?' target="_blank" rel="noopener"':''}>${label} ▶</a>`
   : '';
 const rows = (arr, cls='') => `<div class="rows">${arr.map((x,i)=>`
@@ -1638,25 +1768,21 @@ about:()=>`
  </div>`,
 
 robot:()=>`
- <div class="robot-catalog pane" id="robot-boxes">
-  <article class="robot-category">
-   <div class="robot-category-layout">
-    <div class="robot-category-head">
-     <span class="tag">ROBOTICS · 5 BRANDS</span>
-     <div><h2>Robot<br>Automation</h2><p>Collaborative arms, industrial robots and welding automation.</p></div>
-    </div>
-    <div class="robot-category-list">${rows(ROBOT_COBOT)}</div>
-   </div>
-  </article>
-  <article class="robot-category">
-   <div class="robot-category-layout">
-    <div class="robot-category-head">
-     <span class="tag">HANDLING &amp; LIFTING · 4 BRANDS</span>
-     <div><h2>Handling &amp;<br>Lifting</h2><p>Lift tables, forklifts and smart material-handling equipment.</p></div>
-    </div>
-    <div class="robot-category-list">${rows(ROBOT_LIFT)}</div>
-   </div>
-  </article>
+ <div class="rb pane" id="robot-boxes">
+  <div class="rb-home">
+   ${Object.entries(ROBOT_SHOW).map(([k,c])=>`
+    <button class="rb-card" type="button" data-rb-open="${k}">
+     <span class="rb-card-art">${c.items.slice(0,3).map(x=>`<img src="assets/products/${x.id}/thumb.webp" alt="" loading="lazy">`).join('')}</span>
+     <span class="rb-card-copy">
+      <span class="tag">${c.tag}</span>
+      <span class="rb-card-t">${c.title}</span>
+      <span class="rb-card-s">${c.sub}</span>
+      <span class="rb-logos">${c.items.map(x=>`<img src="images/brands/${x.logo}.png" alt="${x.brand}">`).join('')}</span>
+      <span class="rb-card-go">${c.items.length} brands · ${c.items.reduce((a,x)=>a+x.count,0)} models <b>Explore ▶</b></span>
+     </span>
+    </button>`).join('')}
+  </div>
+  <div class="rb-show" hidden></div>
  </div>`,
 
 erw:()=>`
