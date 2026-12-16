@@ -370,8 +370,8 @@ footer{display:none}
 .rb-card{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;border:1px solid color-mix(in srgb,var(--acc,#f5a623) 42%,#24365c);border-radius:24px;overflow:hidden;
  background:linear-gradient(160deg,#0f1d3d,#081126 70%);box-shadow:0 24px 60px -30px rgba(0,0,0,.8);transition:transform .3s,box-shadow .3s,border-color .3s;min-height:520px}
 .rb-card:hover,.rb-card:focus-visible{transform:translateY(-4px);border-color:var(--acc,#f5a623);box-shadow:0 30px 70px -28px rgba(0,0,0,.9),0 0 34px -10px var(--acc,#f5a623)}
-.rb-card-art{position:relative;height:280px;display:flex;align-items:flex-end;justify-content:center;gap:0;padding:18px 18px 0;background:radial-gradient(ellipse at 50% 70%,rgba(255,255,255,.95),rgba(225,232,244,.9) 55%,#c9d3e4)}
-.rb-card-art img{width:34%;height:230px;object-fit:contain;filter:drop-shadow(0 12px 18px rgba(0,0,0,.25));margin:0 -3%}
+.rb-card-art{position:relative;height:280px;display:flex;align-items:flex-end;justify-content:center;gap:0;padding:18px 18px 0;background:#fff}
+.rb-card-art img{width:34%;height:230px;object-fit:contain;margin:0 -1%}
 .rb-card-art img:nth-child(2){width:40%;height:260px;position:relative;z-index:2}
 .rb-card-copy{display:flex;flex-direction:column;gap:10px;padding:22px 26px 24px}
 .rb-card-copy .tag{align-self:flex-start}
@@ -382,12 +382,24 @@ footer{display:none}
 .rb-card-go{display:flex;justify-content:space-between;align-items:center;margin-top:6px;color:#8e9ab3;font-size:13px}
 .rb-card-go b{color:#fff;background:#e3141f;border-radius:999px;padding:9px 16px;font-size:13px}
 .rb-top{display:flex;align-items:center;gap:14px;margin-bottom:10px}
-.rb-back{all:unset;cursor:pointer;color:#c9d3e6;font:600 14px Inter,system-ui,sans-serif;border:1px solid #24365c;border-radius:999px;padding:8px 14px}
-.rb-back:hover{border-color:var(--acc,#f5a623);color:#fff}
-.rb-title{font-size:clamp(28px,3vw,44px);margin-bottom:16px}
+.rb-modal{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(3,8,20,.78);backdrop-filter:blur(6px);
+ opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.rb-modal.open{opacity:1;visibility:visible;transition:opacity .3s}
+.rb-modal-in{position:relative;width:min(1180px,100%);max-height:calc(100vh - 48px);overflow:auto;min-height:0;padding:22px 26px 26px;display:block;
+ border:1px solid color-mix(in srgb,var(--acc,#f5a623) 45%,#24365c);border-radius:26px;background:linear-gradient(160deg,#0f1d3d,#070f22 70%);
+ box-shadow:0 40px 100px -30px rgba(0,0,0,.9),0 0 60px -20px var(--acc,#f5a623);transform:translateY(24px) scale(.97);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.rb-modal.open .rb-modal-in{transform:none}
+html.rb-lock,html.rb-lock body,html.rb-lock .detail{overflow:hidden!important}
+html.rb-lock #supBtn,html.rb-lock .whatsapp-tab,html.rb-lock .ai-greet{visibility:hidden}
+.rb-x{all:unset;cursor:pointer;margin-left:auto;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:400 28px/1 Arial,sans-serif;color:#fff;background:#16254a;border:1px solid #2b3f6b}
+.rb-x:hover{background:#e3141f;border-color:#e3141f}
+@media (max-width:600px){.rb-modal{padding:0}.rb-modal-in{max-height:100vh;height:100%;border-radius:0;padding:16px}}
+@media (max-width:900px){.rb-card-go{flex-direction:row-reverse;justify-content:flex-end;gap:14px}} /* keep Explore clear of the floating buttons */
+@media (min-width:901px) and (max-width:1560px){body.viewing .whatsapp-tab{width:52px;padding:0;justify-content:center}body.viewing .whatsapp-tab .wa-label{display:none}}
+.rb-title{font-size:clamp(26px,2.6vw,40px);margin-bottom:14px}
 .rb-stage{display:grid;grid-template-columns:1.45fr 1fr;gap:26px;align-items:center}
-.rb-media{position:relative;aspect-ratio:16/10;border-radius:22px;overflow:hidden;background:radial-gradient(ellipse at 50% 60%,#fff,#dfe6f1 60%,#c3cee0);border:1px solid color-mix(in srgb,var(--acc,#f5a623) 40%,#24365c)}
-.rb-media>img{position:absolute;inset:6%;width:88%;height:88%;object-fit:contain;filter:drop-shadow(0 16px 22px rgba(0,0,0,.25));animation:rbIn .6s ease}
+.rb-media{position:relative;aspect-ratio:16/10;border-radius:22px;overflow:hidden;background:#fff;border:1px solid color-mix(in srgb,var(--acc,#f5a623) 40%,#24365c)}
+.rb-media>img{position:absolute;inset:6%;width:88%;height:88%;object-fit:contain;animation:rbIn .6s ease}
 .rb-media video,.rb-media iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
 @keyframes rbIn{from{opacity:0;transform:translateX(30px) scale(.97)}to{opacity:1;transform:none}}
 .rb-badge{position:absolute;left:16px;bottom:16px;width:84px;height:84px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.35);border:3px solid var(--acc,#f5a623)}
@@ -729,7 +741,7 @@ body.of-open .detail,body.of-open .detail *{animation-play-state:paused!importan
 .back{width:100%;justify-content:center;background:linear-gradient(180deg,#030a1f 0%,#030a1f 62%,rgba(3,10,31,0) 100%);padding-bottom:16px;margin-bottom:-10px}
 @media (max-width:900px){.wm{display:none}.detail-in{padding-bottom:90px}}
 body.of-open .whatsapp-tab{opacity:0;visibility:hidden;pointer-events:none}
-@media (max-width:900px){body.viewing .support-tab,body.of-open .support-tab,body.viewing .support-panel,body.of-open .support-panel{opacity:0;visibility:hidden;pointer-events:none}}
+@media (max-width:900px){body.viewing .support-tab,body.of-open .support-tab,body.viewing .support-panel:not(.open),body.of-open .support-panel{opacity:0;visibility:hidden;pointer-events:none}}
 @media (max-width:900px){.support-panel{right:52px;width:min(380px,calc(100vw - 72px));height:min(560px,calc(100vh - 40px))}}
 @media (max-width:560px){.support-panel{right:14px;width:calc(100vw - 28px);height:min(560px,calc(100vh - 160px))}}
 @media (min-width:1024px){
@@ -1608,10 +1620,10 @@ const rbMedia = x => {
 };
 let rbCat=null,rbIdx=0,rbTimer=0;
 function rbRender(){
- const box=document.querySelector('#robot-boxes .rb-show'); if(!box||!rbCat) return;
+ const box=rbBox(); if(!box||!rbCat) return;
  const c=ROBOT_SHOW[rbCat], x=c.items[rbIdx], n=c.items.length;
  box.innerHTML=`
-  <div class="rb-top"><button class="rb-back" type="button" data-rb-back>‹ Robotics &amp; Handling</button><span class="tag">${c.tag}</span></div>
+  <div class="rb-top"><span class="tag">${c.tag}</span><button class="rb-x" type="button" data-rb-back aria-label="Close">×</button></div>
   <h2 class="rb-title">${c.title}</h2>
   <div class="rb-stage">
    <div class="rb-media">
@@ -1637,26 +1649,38 @@ function rbRender(){
    <button type="button" class="rb-th${i===rbIdx?' on':''}" data-rb-i="${i}" aria-label="${y.brand}">
     <span class="rb-th-n">${i+1}</span><img src="assets/products/${y.id}/thumb.webp" alt=""><span class="rb-th-l"><img src="images/brands/${y.logo}.png" alt="${y.brand}"><small>${y.model}</small></span>
    </button>`).join('')}</div>`;
- box.querySelectorAll('[data-sup]').forEach(b=>b.onclick=openSup);
+ box.querySelectorAll('[data-sup]').forEach(b=>b.onclick=()=>{rbClose();openSup();}); /* close the popup first so the chat is not hidden behind it */
  rbAuto();
 }
 function rbAuto(){
  clearTimeout(rbTimer);
- const box=document.querySelector('#robot-boxes .rb-show');
- if(!box||box.hidden||!rbCat||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ const box=rbBox();
+ if(!box||!rbCat||!document.getElementById('rbModal').classList.contains('open')||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
  const pr=box.querySelector('.rb-prog'); if(pr){pr.classList.remove('run');void pr.offsetWidth;pr.classList.add('run');}
- rbTimer=setTimeout(()=>{ if(!document.getElementById('robot-boxes')) return; if(box.matches(':hover')) return rbAuto(); rbIdx=(rbIdx+1)%ROBOT_SHOW[rbCat].items.length; rbRender(); },7000);
+ rbTimer=setTimeout(()=>{ if(!document.getElementById('rbModal').classList.contains('open')) return; if(box.matches(':hover')) return rbAuto(); rbIdx=(rbIdx+1)%ROBOT_SHOW[rbCat].items.length; rbRender(); },7000);
 }
+function rbBox(){
+ let m=document.getElementById('rbModal');
+ if(!m){m=document.createElement('div');m.id='rbModal';m.className='rb-modal';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');
+  m.innerHTML='<div class="rb-modal-in rb"><div class="rb-show"></div></div>';document.body.appendChild(m);
+  m.addEventListener('click',e=>{if(e.target===m)rbClose();});}
+ return m.querySelector('.rb-show');
+}
+function rbOpen(k){rbCat=k;rbIdx=0;rbBox();const m=document.getElementById('rbModal');m.dataset.cat=k;m.classList.add('open');document.documentElement.classList.add('rb-lock');rbRender();m.querySelector('.rb-x').focus();}
+function rbClose(){clearTimeout(rbTimer);rbCat=null;const m=document.getElementById('rbModal');if(!m)return;m.classList.remove('open');document.documentElement.classList.remove('rb-lock');
+ const v=m.querySelector('video,iframe');if(v)m.querySelector('.rb-show').innerHTML='';}
+addEventListener('keydown',e=>{const m=document.getElementById('rbModal');if(!m||!m.classList.contains('open'))return;
+ if(e.key==='Escape'){e.stopImmediatePropagation();rbClose();}
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.stopImmediatePropagation();const n=ROBOT_SHOW[rbCat].items.length;rbIdx=(rbIdx+(e.key==='ArrowRight'?1:-1)+n)%n;rbRender();}},true);
 document.addEventListener('click',e=>{
- const t=e.target.closest('[data-rb-open],[data-rb-back],[data-rb-step],[data-rb-i]'); if(!t||!t.closest('#robot-boxes')) return;
- const root=document.getElementById('robot-boxes'), home=root.querySelector('.rb-home'), show=root.querySelector('.rb-show');
- if(t.dataset.rbOpen){rbCat=t.dataset.rbOpen;rbIdx=0;home.hidden=true;show.hidden=false;rbRender();detail.scrollTop=0;return;}
- if(t.hasAttribute('data-rb-back')){clearTimeout(rbTimer);rbCat=null;show.hidden=true;home.hidden=false;detail.scrollTop=0;return;}
+ const t=e.target.closest('[data-rb-open],[data-rb-back],[data-rb-step],[data-rb-i]'); if(!t||!t.closest('#robot-boxes,#rbModal')) return;
+ if(t.dataset.rbOpen){rbOpen(t.dataset.rbOpen);return;}
+ if(t.hasAttribute('data-rb-back')){rbClose();return;}
  const n=ROBOT_SHOW[rbCat].items.length;
  if(t.dataset.rbStep) rbIdx=(rbIdx+Number(t.dataset.rbStep)+n)%n; else rbIdx=Number(t.dataset.rbI);
  rbRender();
 });
-(()=>{let sx=null;document.addEventListener('pointerdown',e=>{if(e.target.closest('#robot-boxes .rb-media'))sx=e.clientX;});
+(()=>{let sx=null;document.addEventListener('pointerdown',e=>{if(e.target.closest('#rbModal .rb-media'))sx=e.clientX;});
  document.addEventListener('pointerup',e=>{if(sx===null||!rbCat)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)<50)return;
   const n=ROBOT_SHOW[rbCat].items.length;rbIdx=(rbIdx+(dx<0?1:-1)+n)%n;rbRender();});})();
 
@@ -1782,7 +1806,6 @@ robot:()=>`
      </span>
     </button>`).join('')}
   </div>
-  <div class="rb-show" hidden></div>
  </div>`,
 
 erw:()=>`
@@ -2011,7 +2034,7 @@ function closePane(fromHistory){
   restart();
 }
 document.getElementById('backBtn').onclick=()=>closePane();
-window.addEventListener('popstate',()=>closePane(true)); /* ปุ่มย้อนกลับของเบราว์เซอร์/มือถือ = กลับไปการ์ด */
+window.addEventListener('popstate',()=>{rbClose();closePane(true);}); /* ปุ่มย้อนกลับของเบราว์เซอร์/มือถือ = กลับไปการ์ด */
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(sp.classList.contains('open'))setSupportOpen(false,true); else if(offOpen())closeOffices(); else closePane(); } });
 
 

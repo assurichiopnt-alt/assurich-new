@@ -45,6 +45,8 @@ const css=`
   body.at-showroom #supBtn.ai-dock .ic{width:44px;height:44px}
   body.at-showroom #supBtn.ai-dock .ic svg.ai-bot{width:28px;height:28px}
 }
+@media (max-width:1023.98px){body.viewing:not(.of-open) #supBtn.support-tab{display:grid!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important}
+  html.rb-lock body.viewing #supBtn.support-tab{visibility:hidden!important}}
 #supBtn.ai-dodged{position:fixed!important;right:auto!important;bottom:auto!important;left:var(--ax)!important;top:var(--ay)!important;transform:none!important;
   width:58px!important;height:58px!important;padding:0!important;border-radius:50%!important;display:grid!important;place-items:center!important;
   border:1px solid rgba(255,90,100,.7)!important;background:radial-gradient(circle at 35% 30%,#7a1a28,#2a0810 72%)!important;
@@ -90,7 +92,7 @@ if(ic&&!reduce){
 const nav=document.querySelector('.showroom-hero .showcase-navigation');
 const mq=matchMedia('(max-width: 1023.98px)');
 function dock(){
-  const on=!!nav&&mq.matches&&document.body.classList.contains('at-showroom');
+  const on=!!nav&&mq.matches&&document.body.classList.contains('at-showroom')&&!document.body.classList.contains('viewing');
   btn.classList.toggle('ai-dock',on);
   if(!on){btn.style.removeProperty('top');return;}
   const r=nav.getBoundingClientRect();
@@ -205,6 +207,7 @@ g.addEventListener('click',e=>{
   hide();if(!isOpen())btn.click();
 });
 btn.addEventListener('click',()=>{if(document.body.contains(g))hide();});
+if(panel)new MutationObserver(()=>{if(isOpen()&&document.body.contains(g))hide();}).observe(panel,{attributes:true,attributeFilter:['class']}); // chat opened from any other button
 
 let tries=0;
 function wait(){
