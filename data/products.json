@@ -16846,5 +16846,549 @@
     "url": "https://insitools.com/product/valve-lapping-grinding-machines-gv-50.html",
     "source_url": "",
     "rank": 6
+  },
+  {
+    "id": "robocare-care-bed",
+    "name": "Electric Home Care & Nursing Bed",
+    "brand": "ASSURICH Robocare",
+    "model": "Electric Home Care & Nursing Bed",
+    "group": "Healthcare Robotics",
+    "category": "Care & Hygiene",
+    "description": "Electric Home Care & Nursing Bed – Electric care bed. An electric care bed for home and nursing use. Contact our team for configurations and specifications. Supplied with assessment, demo, training and after-sales support by ASSURICH Robocare.",
+    "details": [
+      "Key feature: Electric adjustment",
+      "Key feature: For home care and nursing facilities",
+      "Ideal for: Home care, Nursing homes",
+      "Specifications are provided by the manufacturer and may vary by model. Pricing on request. Not medical advice — please consult a healthcare professional."
+    ],
+    "image": "assets/products/robocare-care-bed/thumb.webp",
+    "images": [
+      "assets/products/robocare-care-bed/01.webp"
+    ],
+    "logo": "",
+    "datasheets": [],
+    "tags": [
+      "Healthcare Robotics",
+      "Care & Hygiene",
+      "Elderly care",
+      "Robocare",
+      "Electric care bed"
+    ],
+    "specs": {
+      "Type": "Electric care bed"
+    },
+    "promo": "",
+    "seller": "official",
+    "url": "",
+    "source_url": "",
+    "rank": 50
+  },
+  {
+    "id": "robocare-ezlift",
+    "name": "EzLift",
+    "brand": "ASSURICH Robocare",
+    "model": "EzLift",
+    "group": "Healthcare Robotics",
+    "category": "Care & Hygiene",
+    "description": "EzLift – Multi-function transfer chair. A good nursing assistant for caregivers: shower chair, toilet chair, lift chair and wheelchair in one — available in electric-lift and manual-crank versions. Supplied with assessment, demo, training and after-sales support by ASSURICH Robocare.",
+    "details": [
+      "Key feature: Shower chair, toilet chair, lift chair and wheelchair in one",
+      "Key feature: 180° open-and-close seat for easy transfer",
+      "Key feature: Electric lifting and lowering — 20 cm adjustable height",
+      "Key feature: Medical-grade silent wheels",
+      "Key feature: 2.0 mm thick steel frame for stability",
+      "Key feature: Manual-crank version available",
+      "Ideal for: Homes & families, Nursing homes, Day care",
+      "Specifications are provided by the manufacturer and may vary by model. Pricing on request. Not medical advice — please consult a healthcare professional."
+    ],
+    "image": "assets/products/robocare-ezlift/thumb.webp",
+    "images": [
+      "assets/products/robocare-ezlift/01.webp"
+    ],
+    "logo": "",
+    "datasheets": [],
+    "tags": [
+      "Healthcare Robotics",
+      "Care & Hygiene",
+      "Elderly care",
+      "Robocare",
+      "Multi-function transfer chair"
+    ],
+    "specs": {
+      "Safe load": "100 kg",
+      "Max. load": "120 kg",
+      "Height adjustment": "20 cm (electric)",
+      "Motor": "IP65 waterproof",
+      "Frame": "2.0 mm steel pipe",
+      "Manual-crank version": "600 × 650 mm footprint · seat 400–600 mm"
+    },
+    "promo": "",
+    "seller": "official",
+    "url": "",
+    "source_url": "",
+    "rank": 50
+  },
+  {
+    "id": "robocare-folda-go",
+    "name": "Folda-Go Scooter",
+    "brand": "ASSURICH Robocare",
+    "model": "Folda-Go Scooter",
+    "group": "Healthcare Robotics",
+    "category": "Mobility & Rehabilitation",
+    "description": "Folda-Go Scooter – Quick-folding mobility scooter. A foldable, portable and steady mobility scooter with a patented three-second fold and three modes — driving, folding and trolley. Supplied with assessment, demo, training and after-sales support by ASSURICH Robocare.",
+    "details": [
+      "Key feature: Patented 3-second folding design",
+      "Key feature: Three modes: driving, folding and trolley",
+      "Key feature: Powerful motor with electromagnetic brake",
+      "Key feature: Four adjustable speed gears",
+      "Key feature: Removable lithium battery — two batteries for longer range",
+      "Key feature: Oversized LCD display",
+      "Ideal for: Active seniors, Families, Senior communities",
+      "Specifications are provided by the manufacturer and may vary by model. Pricing on request. Not medical advice — please consult a healthcare professional."
+    ],
+    "image": "assets/products/robocare-folda-go/thumb.webp",
+    "images": [
+      "assets/products/robocare-folda-go/01.webp"
+    ],
+    "logo": "",
+    "datasheets": [],
+    "tags": [
+      "Healthcare Robotics",
+      "Mobility & Rehabilitation",
+      "Elderly care",
+      "Robocare",
+      "Quick-folding mobility scooter"
+    ],
+    "specs": {
+      "Max. load": "120 kg",
+      "Max. speed": "6.4 km/h",
+      "Climbing angle": "Max. 6°",
+      "Range": "16 km (one battery) · 32 km (two)",
+      "Battery": "36 V 5.8 Ah, 208 Wh",
+      "Charge time": "3 h per battery",
+      "Net weight": "26.6 kg",
+      "Open size": "109 × 55 × 89 cm",
+      "Folded size": "60 × 55 × 28 cm",
+      "Wheels": "Front 8\" · rear 10\""
+    },
+    "promo": "",
+    "seller": "official",
+    "url": "",
+    "source_url": "",
+    "rank": 50
+  },
+  {
+    "id": "robocare-ihygiene-bedfresh",
+    "name": "iHygiene BedFresh",
+    "brand": "ASSURICH Robocare",
+    "model": "iHygiene BedFresh",
+    "group": "Healthcare Robotics",
+    "category": "Care & Hygiene",
+    "description": "iHygiene BedFresh – Intelligent incontinence-cleaning robot. A 24-hour automatic cleaning system for people receiving care in bed. A smart diaper senses excretion within one second, then the unit washes, dries and purifies the air — with no manual cleaning. Supplied with assessment, demo, training and after-sales support by ASSURICH Robocare.",
+    "details": [
+      "Key feature: Smart diaper sensor with 1-second auto-sensing",
+      "Key feature: Warm-water washing and air drying",
+      "Key feature: Air purification: negative ion, UV sterilisation, activated-carbon deodorisation",
+      "Key feature: 90° roll-over without leakage",
+      "Key feature: Low-noise operation for undisturbed sleep",
+      "Key feature: Touch screen and remote controller · clean-water and sewage buckets",
+      "Ideal for: Home care, Nursing homes, General wards, ICU",
+      "Specifications are provided by the manufacturer and may vary by model. Pricing on request. Not medical advice — please consult a healthcare professional."
+    ],
+    "image": "assets/products/robocare-ihygiene-bedfresh/thumb.webp",
+    "images": [
+      "assets/products/robocare-ihygiene-bedfresh/01.webp",
+      "assets/products/robocare-ihygiene-bedfresh/02.webp"
+    ],
+    "logo": "",
+    "datasheets": [],
+    "tags": [
+      "Healthcare Robotics",
+      "Care & Hygiene",
+      "Elderly care",
+      "Robocare",
+      "Intelligent incontinence-cleaning robot"
+    ],
+    "specs": {
+      "Model": "ZW279Pro",
+      "Rated voltage": "AC 220 V, 50–60 Hz",
+      "Max. power": "2000 W",
+      "Waterproof grade": "IPX4",
+      "Package size": "89.5 × 50 × 67.5 cm",
+      "Weight": "61.2 kg"
+    },
+    "promo": "",
+    "seller": "official",
+    "url": "",
+    "source_url": "",
+    "rank": 50
+  },
+  {
+    "id": "robocare-ihygiene-ezbath",
+    "name": "iHygiene EzBath",
+    "brand": "ASSURICH Robocare",
+    "model": "iHygiene EzBath",
+    "group": "Healthcare Robotics",
+    "category": "Care & Hygiene",
+    "description": "iHygiene EzBath – Portable bedside shower system. A portable electric bedside bathing and hair-washing system for older adults, post-surgery recovery, bedridden patients and people with limited mobility — a full rinse and shampoo without moving to the bathroom. Supplied with assessment, demo, training and after-sales support by ASSURICH Robocare.",
+    "details": [
+      "Key feature: Compact, portable main unit with top carry handle",
+      "Key feature: Flexible hose and lightweight shower head for one-handed use",
+      "Key feature: Push-button control panel: body cleaning, hair washing, shower",
+      "Key feature: Quick-connect drain and suction port — no splashing or spills",
+      "Key feature: Smooth, easy-to-clean moulded ABS housing",
+      "Ideal for: Nursing homes, Rehabilitation hospitals, Home care",
+      "Specifications are provided by the manufacturer and may vary by model. Pricing on request. Not medical advice — please consult a healthcare professional."
+    ],
+    "image": "assets/products/robocare-ihygiene-ezbath/thumb.webp",
+    "images": [
+      "assets/products/robocare-ihygiene-ezbath/01.webp",
+      "assets/products/robocare-ihygiene-ezbath/02.webp"
+    ],
+    "logo": "",
+    "datasheets": [],
+    "tags": [
+      "Healthcare Robotics",
+      "Care & Hygiene",
+      "Elderly care",
+      "Robocare",
+      "Portable bedside shower system"
+    ],
+    "specs": {
+      "Model": "ZW186Pro",
+      "Weight": "4.8 kg",
+      "Sewage bucket": "5.2 L",
+      "Noise": "≤ 55 dB",
+      "Waterproof grade": "IP54",
+      "Product size": "406 × 356 × 208 mm",
+      "Input / output": "AC 100–220 V / 24 V",
+      "Rated power": "140 W",
+      "Working environment": "10–40 °C · 30–75% RH"
+    },
+    "promo": "",
+    "seller": "official",
+    "url": "",
+    "source_url": "",
+    "rank": 50
+  },
+  {
+    "id": "robocare-ikeyboard",
+    "name": "Manless Man-Transfer iKeyboard System",
+    "brand": "ASSURICH Robocare",
+    "model": "Manless Man-Transfer iKeyboard System",
+    "group": "Healthcare Robotics",
+    "category": "Care & Hygiene",
+    "description": "Manless Man-Transfer iKeyboard System – Automated bed-transfer system. An automated transfer system that moves the care receiver with non-contact pressure sensors — making toileting, bathing and movement easier for caregivers. Supplied with assessment, demo, training and after-sales support by ASSURICH Robocare.",
+    "details": [
+      "Key feature: Automated transfer with non-contact pressure sensors",
+      "Key feature: BAF (Body Adaptive Fitting) sleep system with zero-gravity positioning",
+      "Key feature: Temperature-regulating, heating and massage mattress",
+      "Key feature: Fall-prevention and detection features",
+      "Key feature: Supports toileting, bathing and movement",
+      "Ideal for: Nursing homes, Hospitals, Premium home care",
+      "Specifications are provided by the manufacturer and may vary by model. Pricing on request. Not medical advice — please consult a healthcare professional."
+    ],
+    "image": "assets/products/robocare-ikeyboard/thumb.webp",
+    "images": [
+      "assets/products/robocare-ikeyboard/01.webp"
+    ],
+    "logo": "",
+    "datasheets": [],
+    "tags": [
+      "Healthcare Robotics",
+      "Care & Hygiene",
+      "Elderly care",
+      "Robocare",
+      "Automated bed-transfer system"
+    ],
+    "specs": {
+      "Option — Home Comfort": "Wider integrated bed with optional family interaction",
+      "Option — Well-rounded": "Adds transfer vehicle and flat-lying shower machine for larger facilities"
+    },
+    "promo": "",
+    "seller": "official",
+    "url": "",
+    "source_url": "",
+    "rank": 50
+  },
+  {
+    "id": "robocare-iman-humanoid",
+    "name": "iMan Humanoid",
+    "brand": "ASSURICH Robocare",
+    "model": "iMan Humanoid",
+    "group": "Healthcare Robotics",
+    "category": "AI Humanoid Robots",
+    "description": "iMan Humanoid – Semi-humanoid intelligent robot. A semi-humanoid robot designed for a wide variety of indoor scenarios — combining large-model AI interaction, human-like arms and an omnidirectional base. Supplied with assessment, demo, training and after-sales support by ASSURICH Robocare.",
+    "details": [
+      "Key feature: AI large-model interaction for natural conversation",
+      "Key feature: Humanoid biomechanical arms with 7 degrees of freedom",
+      "Key feature: 24+ degrees of freedom; hollow-leg design for squatting tasks",
+      "Key feature: Mecanum wheel base with LiDAR and IMU for omnidirectional movement",
+      "Key feature: Dual AI depth vision (4K at 60 Hz)",
+      "Key feature: High-capacity battery with charging dock",
+      "Key feature: Multiple safety and alert systems",
+      "Ideal for: Care facilities and nursing homes, Hospitality and reception, Indoor delivery and fetch tasks",
+      "Specifications are provided by the manufacturer and may vary by model. Pricing on request. Not medical advice — please consult a healthcare professional."
+    ],
+    "image": "assets/products/robocare-iman-humanoid/thumb.webp",
+    "images": [
+      "assets/products/robocare-iman-humanoid/01.webp",
+      "assets/products/robocare-iman-humanoid/02.webp"
+    ],
+    "logo": "",
+    "datasheets": [],
+    "tags": [
+      "Healthcare Robotics",
+      "AI Humanoid Robots",
+      "Elderly care",
+      "Robocare",
+      "Semi-humanoid intelligent robot"
+    ],
+    "specs": {
+      "Dynamic height": "1.06 – 1.65 m",
+      "Weight": "72 kg",
+      "Speed": "47.8 m/min",
+      "Degrees of freedom": "24",
+      "Max. single-arm load": "3 – 5 kg",
+      "Single arm span": "72 cm",
+      "End effector": "Adaptive two-finger gripper",
+      "Battery life": "10 h+",
+      "Max. computing power": "140 TOPS",
+      "Vision": "3 × 180° 4K fisheye cameras · 2 × hand cameras",
+      "Navigation": "360° dual-laser SLAM · IMU"
+    },
+    "promo": "",
+    "seller": "official",
+    "url": "",
+    "source_url": "",
+    "rank": 50
+  },
+  {
+    "id": "robocare-iman-personal-assistant",
+    "name": "iMan Personal Assistant",
+    "brand": "ASSURICH Robocare",
+    "model": "iMan Personal Assistant",
+    "group": "Healthcare Robotics",
+    "category": "AI Humanoid Robots",
+    "description": "iMan Personal Assistant – Humanoid assistant for care routines. A humanoid assistant that takes over routine fetch-and-serve tasks, so care staff spend less time queuing and more time on personalised senior care. Supplied with assessment, demo, training and after-sales support by ASSURICH Robocare.",
+    "details": [
+      "Key feature: Less staff queuing, more time for personalised senior care",
+      "Key feature: Automates food preparation tasks",
+      "Key feature: Fetches and serves items in the care environment",
+      "Ideal for: Nursing homes, Day care centres, Assisted living",
+      "Specifications are provided by the manufacturer and may vary by model. Pricing on request. Not medical advice — please consult a healthcare professional."
+    ],
+    "image": "assets/products/robocare-iman-personal-assistant/thumb.webp",
+    "images": [
+      "assets/products/robocare-iman-personal-assistant/01.webp",
+      "assets/products/robocare-iman-personal-assistant/02.webp"
+    ],
+    "logo": "",
+    "datasheets": [],
+    "tags": [
+      "Healthcare Robotics",
+      "AI Humanoid Robots",
+      "Elderly care",
+      "Robocare",
+      "Humanoid assistant for care routines"
+    ],
+    "specs": {
+      "Type": "Humanoid assistant for care routines"
+    },
+    "promo": "",
+    "seller": "official",
+    "url": "",
+    "source_url": "",
+    "rank": 50
+  },
+  {
+    "id": "robocare-iman-work-buddy",
+    "name": "iMan Work Buddy Series",
+    "brand": "ASSURICH Robocare",
+    "model": "iMan Work Buddy Series",
+    "group": "Healthcare Robotics",
+    "category": "AI Humanoid Robots",
+    "description": "iMan Work Buddy Series – LLM-powered humanoid work assistant. A humanoid work assistant with LLM + AI smart control, a deformable display and depth camera, and a high-capacity battery that recharges itself at its dock. Supplied with assessment, demo, training and after-sales support by ASSURICH Robocare.",
+    "details": [
+      "Key feature: LLM + AI smart control for intelligent interaction",
+      "Key feature: Deformable display + depth camera for gesture recognition and spatial awareness",
+      "Key feature: Humanoid arms with 7 degrees of freedom",
+      "Key feature: 24+ degrees of freedom; hollow-leg design for agile squatting",
+      "Key feature: Mecanum wheel base with LiDAR and IMU",
+      "Key feature: 10+ hours runtime with auto-recharging dock",
+      "Ideal for: Nursing homes and elderly care, Hotels — greeting and guiding guests, Shopping malls and airports, Industrial and warehouse support",
+      "Specifications are provided by the manufacturer and may vary by model. Pricing on request. Not medical advice — please consult a healthcare professional."
+    ],
+    "image": "assets/products/robocare-iman-work-buddy/thumb.webp",
+    "images": [
+      "assets/products/robocare-iman-work-buddy/01.webp",
+      "assets/products/robocare-iman-work-buddy/02.webp",
+      "assets/products/robocare-iman-work-buddy/03.webp",
+      "assets/products/robocare-iman-work-buddy/04.webp",
+      "assets/products/robocare-iman-work-buddy/05.webp"
+    ],
+    "logo": "",
+    "datasheets": [],
+    "tags": [
+      "Healthcare Robotics",
+      "AI Humanoid Robots",
+      "Elderly care",
+      "Robocare",
+      "LLM-powered humanoid work assistant"
+    ],
+    "specs": {
+      "Dynamic height": "1.06 – 1.65 m",
+      "Weight": "72 kg",
+      "Speed": "47.8 m/min",
+      "Degrees of freedom": "24",
+      "Max. single-arm load": "3 – 5 kg",
+      "Single arm span": "72 cm",
+      "End effector": "Adaptive two-finger gripper",
+      "Battery life": "10 h+",
+      "Max. computing power": "140 TOPS",
+      "Vision": "3 × 180° 4K fisheye · 1 RGB-D · 2 hand cameras",
+      "Navigation": "360° dual-laser SLAM · IMU"
+    },
+    "promo": "",
+    "seller": "official",
+    "url": "",
+    "source_url": "",
+    "rank": 50
+  },
+  {
+    "id": "robocare-irehab-magic",
+    "name": "iRehab Magic Exoskeleton",
+    "brand": "ASSURICH Robocare",
+    "model": "iRehab Magic Exoskeleton",
+    "group": "Healthcare Robotics",
+    "category": "Mobility & Rehabilitation",
+    "description": "iRehab Magic Exoskeleton – AI hip-assist exoskeleton. An intelligent walking aid with AI, sensors and cameras. Two power units at the hip joints assist thigh extension and flexion, adapting to the user’s pace and giving feedback on posture and balance. Supplied with assessment, demo, training and after-sales support by ASSURICH Robocare.",
+    "details": [
+      "Key feature: Two hip power units assist thigh extension and flexion",
+      "Key feature: AI, sensors and cameras adapt to the user’s pace and movement",
+      "Key feature: Feedback on posture and balance",
+      "Key feature: Designed for people with mobility impairments — under clinical guidance",
+      "Ideal for: Rehabilitation centres, Hospitals, Home recovery under clinical guidance",
+      "Specifications are provided by the manufacturer and may vary by model. Pricing on request. Not medical advice — please consult a healthcare professional."
+    ],
+    "image": "assets/products/robocare-irehab-magic/thumb.webp",
+    "images": [
+      "assets/products/robocare-irehab-magic/01.webp"
+    ],
+    "logo": "",
+    "datasheets": [],
+    "tags": [
+      "Healthcare Robotics",
+      "Mobility & Rehabilitation",
+      "Elderly care",
+      "Robocare",
+      "AI hip-assist exoskeleton"
+    ],
+    "specs": {
+      "Type": "AI hip-assist exoskeleton"
+    },
+    "promo": "",
+    "seller": "official",
+    "url": "",
+    "source_url": "",
+    "rank": 50
+  },
+  {
+    "id": "robocare-iwalk-mobile",
+    "name": "iWalk Mobile",
+    "brand": "ASSURICH Robocare",
+    "model": "iWalk Mobile",
+    "group": "Healthcare Robotics",
+    "category": "Mobility & Rehabilitation",
+    "description": "iWalk Mobile – Wheelchair + powered walking aid. A two-in-one mobility device: an electric wheelchair that rises into a walking-aid frame with fall-proof, weightless suspension — no manual hauling. Supplied with assessment, demo, training and after-sales support by ASSURICH Robocare.",
+    "details": [
+      "Key feature: Electric wheelchair mode and walking-aid mode",
+      "Key feature: Powered lift from sitting to standing",
+      "Key feature: Fall-proof, weightless walking suspension",
+      "Key feature: Indoor and outdoor use",
+      "Ideal for: Rehabilitation centres, Hospitals, Home recovery",
+      "Specifications are provided by the manufacturer and may vary by model. Pricing on request. Not medical advice — please consult a healthcare professional."
+    ],
+    "image": "assets/products/robocare-iwalk-mobile/thumb.webp",
+    "images": [
+      "assets/products/robocare-iwalk-mobile/01.webp",
+      "assets/products/robocare-iwalk-mobile/02.webp",
+      "assets/products/robocare-iwalk-mobile/03.webp",
+      "assets/products/robocare-iwalk-mobile/04.webp"
+    ],
+    "logo": "",
+    "datasheets": [],
+    "tags": [
+      "Healthcare Robotics",
+      "Mobility & Rehabilitation",
+      "Elderly care",
+      "Robocare",
+      "Wheelchair + powered walking aid"
+    ],
+    "specs": {
+      "Max. load": "120 kg",
+      "Weight": "32 kg",
+      "Speed": "Up to 6 km/h",
+      "Range": "> 20 km per charge",
+      "Charge time": "4 h",
+      "Wheelchair mode": "1050 × 690 × 690 mm",
+      "Walking-aid mode height": "Up to 2000 mm"
+    },
+    "promo": "",
+    "seller": "official",
+    "url": "",
+    "source_url": "",
+    "rank": 50
+  },
+  {
+    "id": "robocare-ultimate-one-chair",
+    "name": "Ultimate ONE Chair",
+    "brand": "ASSURICH Robocare",
+    "model": "Ultimate ONE Chair",
+    "group": "Healthcare Robotics",
+    "category": "Care & Hygiene",
+    "description": "Ultimate ONE Chair – Self-care machine · transfer without lifting. An all-in-one care machine that transforms between wheelchair, flat-transfer, leg-lifting, bathing and hair-washing modes — a three-step process of positioning, transfer and cleaning. Supplied with assessment, demo, training and after-sales support by ASSURICH Robocare.",
+    "details": [
+      "Key feature: Easy transfer without lifting",
+      "Key feature: Sitting and lying toilet functions",
+      "Key feature: Bathing and hair-washing modes",
+      "Key feature: Leg lifting and leg-roller support",
+      "Key feature: Electric wheelchair for going out",
+      "Key feature: Accessories: safety straps, head support, table, leg rollers, transfer board, bathing mat",
+      "Ideal for: Elderly and disabled individuals, Caregivers and care facilities, At-home rehabilitation",
+      "Specifications are provided by the manufacturer and may vary by model. Pricing on request. Not medical advice — please consult a healthcare professional."
+    ],
+    "image": "assets/products/robocare-ultimate-one-chair/thumb.webp",
+    "images": [
+      "assets/products/robocare-ultimate-one-chair/01.webp",
+      "assets/products/robocare-ultimate-one-chair/02.webp"
+    ],
+    "logo": "",
+    "datasheets": [],
+    "tags": [
+      "Healthcare Robotics",
+      "Care & Hygiene",
+      "Elderly care",
+      "Robocare",
+      "Self-care machine · transfer without lifting"
+    ],
+    "specs": {
+      "Max. load": "100 kg",
+      "User height": "Up to 185 cm",
+      "Flat height": "530 – 720 mm",
+      "Max. width": "585 mm (fits 600 mm doors)",
+      "Max. height (wheelchair)": "1230 mm",
+      "Length": "155 – 172 cm",
+      "Control": "Remote-controlled",
+      "Charge time": "2 h",
+      "Range": "~15 km per charge",
+      "Power": "DC 24 V lithium battery",
+      "Waterproof": "IPX3"
+    },
+    "promo": "",
+    "seller": "official",
+    "url": "",
+    "source_url": "",
+    "rank": 50
   }
 ]

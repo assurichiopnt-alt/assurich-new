@@ -7,7 +7,8 @@ const CATEGORIES = {
   "On-site Machine Tools": ["Portable (Insitu) Machines", "Machine Tools", "Tube Expanders & Maintenance Tools"],
   "Engine Rebuilding": ["Engine Rebuilding Equipment", "Surface Technology & Coating"],
   "Material Handling": ["Scissor Lifts", "Vacuum Lifter", "Magnet Lifter", "Drum Handling", "Battery Stacker", "Material Handling Equipment"],
-  "Industrial Parts": ["Dust Collector", "Shaft Rubber Coupling"]
+  "Industrial Parts": ["Dust Collector", "Shaft Rubber Coupling"],
+  "Healthcare Robotics": ["Care & Hygiene", "Mobility & Rehabilitation", "AI Humanoid Robots"]
 };
 
 const PROMO_END = "2027-01-05T23:59:59+08:00";
@@ -183,7 +184,8 @@ function groupLabel(group) {
     "On-site Machine Tools": "On-Site",
     "Engine Rebuilding": "Engine Rebuilding",
     "Material Handling": "Material Handling",
-    "Industrial Parts": "Industrial Parts"
+    "Industrial Parts": "Industrial Parts",
+    "Healthcare Robotics": "Robocare"
   };
   return labels[group] || group;
 }

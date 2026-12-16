@@ -260,7 +260,7 @@ h1,h2,h3,.disp{font-family:Archivo,'Helvetica Neue',Arial,sans-serif;letter-spac
 
 /* ===== DETAIL ===== */
 /* หน้ารายละเอียด: เป็นหน้าเต็มจอเลื่อนขึ้นมาทับการ์ด (ไม่มีอะไรให้เลื่อนลงต่อ) */
-.detail{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;overflow-y:auto;overscroll-behavior:contain;
+.detail{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;
   background:radial-gradient(1200px 500px at 50% 0%,#0c2048 0%,transparent 70%),linear-gradient(180deg,#030a1f 0%,var(--bg) 100%);
   transform:translateY(100%);visibility:hidden;will-change:transform;
   transition:transform .75s cubic-bezier(.77,0,.18,1),visibility 0s linear .75s}
@@ -411,6 +411,7 @@ footer{display:none}
 .uromac-item{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(9,20,43,.72)}
 .uromac-item b{display:block;font-size:15px;margin-bottom:5px}
 .uromac-item span{font-size:12.5px;color:#aab5cc}
+a.uromac-item{display:block;color:inherit;text-decoration:none;transition:.2s}a.uromac-item:hover{border-color:var(--acc,#e3141f);transform:translateY(-2px)}
 @media (max-width:900px){
  .onsite-catalog{width:calc(100% - 24px);min-height:auto;padding:12px 0 24px}
  .onsite-category-layout{grid-template-columns:1fr}
@@ -455,7 +456,9 @@ footer{display:none}
 .brand-card-copy{padding:14px}
 .brand-card-copy h3{font-size:17px;margin-bottom:8px}
 .model-list{display:flex;flex-wrap:wrap;gap:6px}
-.model-list span{border:1px solid #24365c;border-radius:999px;padding:5px 8px;font-size:11.5px;color:#c9d3e6}
+.model-list span,.model-list a{border:1px solid #24365c;border-radius:999px;padding:5px 8px;font-size:11.5px;color:#c9d3e6;text-decoration:none}
+.model-list a:hover{border-color:var(--acc,#2fa86c);color:#fff}
+.care-feature .brand-card-art img{max-height:112px;border-radius:10px}
 
 /* feature card (vinyl style) */
 .feature{background:var(--bg2);border:1px solid var(--line);border-radius:30px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
@@ -1155,6 +1158,8 @@ body.intro-done :is(.showroom-carousel,.hero .status){animation:introReveal 1.1s
             <li><a href="#catalog" data-showcase="robot">Cobot Welding Robot</a></li>
             <li><a href="#catalog" data-showcase="erw">Engine Rebuild Equipment</a></li>
             <li><a href="#catalog" data-showcase="onsite">On-Site Machine Tools</a></li>
+            <li><a href="#catalog" data-showcase="care">Healthcare Robotics</a></li>
+            <li><a href="#catalog" data-showcase="valves">Pumps, Valves &amp; Couplings</a></li>
             <li><a href="marketplace.html">All Products</a></li>
           </ul>
         </li>
@@ -1419,12 +1424,12 @@ care:`<svg viewBox="0 0 300 470" preserveAspectRatio="xMidYMid slice"><defs><lin
 
 /* ---------- DATA ---------- */
 const SLIDES = [
- {key:'erw', art:'erwPoster', poster:true, title:'ERW', word:'ERW', acc:'#24466b', sub:'Engine rebuilding equipment', tag:'PILLAR 2', description:'Precision equipment and trusted brands for complete engine rebuilding workshops.'},
- {key:'onsite', art:'onsiteCard', poster:true, title:'On-Site', word:'On-Site', acc:'#e3141f', sub:'On-site machining tools', tag:'PILLAR 3', description:'Portable machining and welding solutions, supported wherever the work takes you.'},
+ {key:'erw', art:'erwPoster', poster:true, title:'ERW', word:'ERW', acc:'#24466b', sub:'Engine rebuilding equipment', tag:'ENGINE REBUILDING', description:'Precision equipment and trusted brands for complete engine rebuilding workshops.'},
+ {key:'onsite', art:'onsiteCard', poster:true, title:'On-Site', word:'On-Site', acc:'#e3141f', sub:'On-site machining tools', tag:'ON-SITE MACHINING', description:'Portable machining and welding solutions, supported wherever the work takes you.'},
  {key:'about', poster:true, title:'About Assurich', word:'Assurich', acc:'#e8b53e', sub:'43+ years · 6 countries', tag:'ABOUT ASSURICH', description:'More than 43 years of industrial expertise, serving customers across six ASEAN countries.'},
- {key:'robot', art:'robotCard', poster:true, title:'Robot A1', word:'Robot A1', acc:'#f5a623', sub:'Cobots & material handling', tag:'PILLAR 1', description:'Robotics, collaborative automation and material handling for smarter production.'},
- {key:'care', art:'robocareCard', poster:true, title:'Robocare', word:'Robocare', acc:'#2fa86c', sub:'Healthcare robotics', tag:'PILLAR 5', description:'Thoughtful healthcare robotics that support responsive care and daily operations.'},
- {key:'valves', art:'valvesCard', poster:true, title:'Valves', word:'Valves', acc:'#168dff', sub:'Industrial valve shop', tag:'PILLAR 4 · SHOP', description:'Pumps, valves and couplings with practical solutions for industrial flow control.'}
+ {key:'robot', art:'robotCard', poster:true, title:'Robot A1', word:'Robot A1', acc:'#f5a623', sub:'Cobots & material handling', tag:'ROBOTICS & HANDLING', description:'Robotics, collaborative automation and material handling for smarter production.'},
+ {key:'care', art:'robocareCard', poster:true, title:'Robocare', word:'Robocare', acc:'#2fa86c', sub:'Healthcare robotics', tag:'HEALTHCARE ROBOTICS', description:'Thoughtful healthcare robotics that support responsive care and daily operations.'},
+ {key:'valves', art:'valvesCard', poster:true, title:'Valves', word:'Valves', acc:'#168dff', sub:'Industrial valve shop', tag:'PUMPS · VALVES · COUPLINGS', description:'Pumps, valves and couplings with practical solutions for industrial flow control.'}
 ];
 
 const CAP_TITLE = {
@@ -1499,17 +1504,17 @@ const ROBOT_COBOT = [
 ];
 const ROBOT_LIFT = [
  L('Edmolift','Lift tables · Sweden','https://www.edmolift.com','edmolift'),
- L('Taiyu','Material handling','','taiyu'),
+ L('Taiyu','Drum handling · Japan',MK('Taiyu'),'taiyu'),
  L('Fezer','Vacuum lifters · Germany',MK('Fezer'),'fezer'),
- L('Noblelift','Forklifts & warehouse equipment','','noblelift')
+ L('Noblelift','Forklifts & warehouse equipment',MK('Noblelift'),'noblelift')
 ];
 const ROBOT_WALL = [...ROBOT_COBOT, ...ROBOT_LIFT].filter(x=>x.logo);
 const ERW = [
- L('Rottler','Boring, honing & machining centers',''),
- L('AZ Spa','Crankshaft & camshaft grinders',''),
- L('Averich','Engineering & service',''),
- L('Ultratecno','Engine rebuilding tools',''),
- L('Kwikway','Workshop equipment','')
+ L('Rottler','Boring, honing & machining centers',MK('Rottler')),
+ L('AZ Spa','Crankshaft & camshaft grinders',MK('AZ Spa')),
+ L('Averich','Engineering & service',MK('Averich')),
+ L('Ultratecno','Engine rebuilding tools',MK('Ultratecno')),
+ L('Kwikway','Workshop equipment',MK('Kwikway'))
 ];
 
 const ONSITE_PRODUCTS = [
@@ -1519,9 +1524,21 @@ const ONSITE_PRODUCTS = [
  {name:'Chemshell Pipe Cutting',desc:'Cold pipe cutting and bevel preparation for controlled on-site pipework.',art:'chemshell'}
 ];
 
+const ROBOCARE = [
+ {name:'Care & Hygiene',img:'assets/products/robocare-ultimate-one-chair/thumb.webp',items:[['robocare-ultimate-one-chair','Ultimate ONE Chair'],['robocare-ezlift','EzLift'],['robocare-ihygiene-bedfresh','iHygiene BedFresh'],['robocare-ihygiene-ezbath','iHygiene EzBath'],['robocare-ikeyboard','iKeyboard Transfer'],['robocare-care-bed','Nursing Bed']]},
+ {name:'Mobility & Rehabilitation',img:'assets/products/robocare-iwalk-mobile/thumb.webp',items:[['robocare-iwalk-mobile','iWalk Mobile'],['robocare-irehab-magic','iRehab Magic Exoskeleton'],['robocare-folda-go','Folda-Go Scooter']]},
+ {name:'AI Humanoid Robots',img:'assets/products/robocare-iman-work-buddy/thumb.webp',items:[['robocare-iman-humanoid','iMan Humanoid'],['robocare-iman-work-buddy','iMan Work Buddy'],['robocare-iman-personal-assistant','iMan Personal Assistant']]}
+];
+
 const PUMP_VALVE_COUPLING = [
- {name:'Sugino Pump',type:'pump',img:'assets/products/sugino-pump/thumb.webp',models:['K-Series High-pressure Pump','JCR Series','Pump Unit with Motor']},
- {name:'LarsLap® Valve Grinding Machine',type:'grinder',img:'assets/products/larslap-model-c/thumb.webp',models:['Portable Valve Grinding Unit','Valve Seat Grinding Unit','On-site Grinding Kit']},
+ {name:'Sugino Pump & Tube Maintenance Tools',type:'pump',img:'assets/products/sugino-pump/thumb.webp',models:[
+   ['High-Pressure Plunger Pump','sugino-pump'],['Flex Reel JFLXR 12-45N','sugino-pump'],['Flex Reel JFLXR 12-120','sugino-pump'],
+   ['Tube Cleaner TC / BG','sugino-tc-bg'],['Rolling Tube Cutter RC-16 to RC-31.8','sugino-rc-tb-tc'],['Tube Cutter TC / TB type','sugino-rc-tb-tc'],
+   ['Tube Puller PU30','sugino-pu-spu-qpu'],['Smart Puller SPU 0708 / 1516','sugino-pu-spu-qpu'],['Quick Puller QPU 30N / 50N','sugino-pu-spu-qpu'],
+   ['Reactor Cleaning System RCS','sugino-rcs']]},
+ {name:'LarsLap® Valve Grinding Machines',type:'grinder',img:'assets/products/larslap-model-c/thumb.webp',models:[
+   ['Model C','larslap-model-c'],['Model D','larslap-model-d'],['Model DF','larslap-model-df'],['Model FL','larslap-model-fl'],['Model FL-H','larslap-model-fl-h'],
+   ['Model G','larslap-model-g'],['Model K','larslap-model-k'],['Model S','larslap-model-s'],['Model STC','larslap-model-stc'],['Grinding Materials','larslap-grinding-materials']]},
  {name:'Goyen Dust Collecting Valve',type:'dust',img:'assets/products/goyen-rca3/thumb.webp',models:['RCAC Series','RCA Series','T Series Remote Pilot']},
  {name:'Flender Coupling',type:'coupling',img:'assets/products/flender-rupex/thumb.webp',models:['N-EUPEX','RUPEX','ELPEX']}
 ];
@@ -1625,7 +1642,7 @@ robot:()=>`
   <article class="robot-category">
    <div class="robot-category-layout">
     <div class="robot-category-head">
-     <span class="tag">PILLAR 1 · 5 BRANDS</span>
+     <span class="tag">ROBOTICS · 5 BRANDS</span>
      <div><h2>Robot<br>Automation</h2><p>Collaborative arms, industrial robots and welding automation.</p></div>
     </div>
     <div class="robot-category-list">${rows(ROBOT_COBOT)}</div>
@@ -1634,7 +1651,7 @@ robot:()=>`
   <article class="robot-category">
    <div class="robot-category-layout">
     <div class="robot-category-head">
-     <span class="tag">PILLAR 1 · 4 BRANDS</span>
+     <span class="tag">HANDLING &amp; LIFTING · 4 BRANDS</span>
      <div><h2>Handling &amp;<br>Lifting</h2><p>Lift tables, forklifts and smart material-handling equipment.</p></div>
     </div>
     <div class="robot-category-list">${rows(ROBOT_LIFT)}</div>
@@ -1646,9 +1663,10 @@ erw:()=>`
  <div class="split pane">
   <div class="cover flow erw-poster">${ART.erwPoster}</div>
   <div>
-   <div class="eyebrow">Pillar 2</div>
+   <div class="eyebrow">Engine rebuilding equipment</div>
    <p class="big">ERW</p>
    <div class="meta"><span>ASSURICH</span><span>Engine rebuilding</span><span>5 brands</span></div>
+   <p class="lead erw-lead">Complete machine shops for engine rebuilders, marine and power-plant workshops: cylinder boring and honing, crankshaft and camshaft grinding, valve and head work — supplied, installed and supported by our engineers.</p>
    <div class="btns"><button class="btn red" data-sup>Talk to an engineer</button><a class="btn ghost" href="#erw-list">Explore the brands</a></div>
    <div id="erw-list">${rows(ERW)}</div>
   </div>
@@ -1659,12 +1677,12 @@ onsite:()=>`
   <article class="onsite-category insitools-category">
    <div class="onsite-category-layout">
     <div class="onsite-category-head insitools-head">
-     <span class="tag" style="display:none">PILLAR 3 · INSITOOLS</span>
+     <span class="tag" style="display:none">INSITOOLS</span>
      <div class="onsite-brand-banner"><img src="images/insitools-banner.png" alt="INSITOOLS Portable Machining &amp; Welding Solutions"></div>
     </div>
     <div class="onsite-category-content">
      <div class="onsite-link-grid">
-      <a class="onsite-link-card" href="https://insitools.com/products.html" target="_blank" rel="noopener">
+      <a class="onsite-link-card" href="marketplace.html?brand=Insitools">
        <span class="n">01 · EQUIPMENT</span>
        <h3>Products</h3>
        <span class="go">Explore products ▶</span>
@@ -1681,15 +1699,15 @@ onsite:()=>`
   <article class="onsite-category">
    <div class="onsite-category-layout">
     <div class="onsite-category-head">
-     <span class="tag">PILLAR 3 · UROMAC</span>
-     <div><h2>Uromac</h2><p>Portable machine tools for heavy-industry field machining.</p></div>
+     <span class="tag">WORKSHOP MACHINE TOOLS · UROMAC</span>
+     <div><h2>Uromac</h2><p>Lathes, milling, drilling and sawing machines for maintenance and fabrication workshops.</p></div>
     </div>
     <div class="onsite-category-content">
      <div class="uromac-list">
-      <div class="uromac-item"><b>Portable Machining</b><span>Workshop accuracy directly on site</span></div>
-      <div class="uromac-item"><b>Field Maintenance</b><span>Machining, repair and installation support</span></div>
-      <div class="uromac-item"><b>Boring &amp; Facing</b><span>Precision equipment for demanding industries</span></div>
-      <div class="uromac-item"><b>Custom Solutions</b><span>Selected equipment for customer applications</span></div>
+      <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=lathe"><b>Lathe Machines</b><span>Universal and heavy-duty lathes ▶</span></a>
+      <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=milling"><b>Milling &amp; CNC</b><span>Universal, turret and CNC milling, machining centres ▶</span></a>
+      <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=drilling"><b>Drilling Machines</b><span>Drilling and drilling-milling machines ▶</span></a>
+      <a class="uromac-item" href="marketplace.html?brand=Uromac"><b>Saws, Grinders &amp; Presses</b><span>Bandsaws, bench grinders, hydraulic presses — all 77 models ▶</span></a>
      </div>
     </div>
    </div>
@@ -1700,16 +1718,16 @@ valves:()=>`
  <div class="feature pane valves-feature">
   <div class="media valve-poster">${ART.valvesCard}</div>
   <div>
-   <span class="badge">Pillar 4</span>
+   <span class="badge">Flow control</span>
    <h2>Pump / Valve / <em>Coupling</em></h2>
-   <p class="lead">Selected common models for pumps, valve servicing, dust collection valves and couplings.</p>
+   <p class="lead">Common models for high-pressure cleaning, heat-exchanger tube maintenance, valve grinding, dust collection valves and couplings — supplied and supported by ASSURICH. Tap a model for details and datasheets.</p>
    <div class="brand-catalog">
     ${PUMP_VALVE_COUPLING.map(b=>`
       <article class="brand-card">
        <div class="brand-card-art">${b.img?`<img src="${b.img}" alt="${b.name} - Pump / Valve / Coupling" loading="lazy" decoding="async">`:brandArt(b.type)}</div>
        <div class="brand-card-copy">
         <h3>${b.name}</h3>
-        <div class="model-list">${b.models.map(m=>`<span>${m}</span>`).join('')}</div>
+        <div class="model-list">${b.models.map(m=>Array.isArray(m)?`<a href="marketplace?product=${m[1]}">${m[0]}</a>`:`<span>${m}</span>`).join('')}</div>
        </div>
       </article>`).join('')}
    </div>
@@ -1717,8 +1735,24 @@ valves:()=>`
  </div>`,
 
 care:()=>`
- <div class="care-poster pane">
-  ${ART.robocareCard}
+ <div class="feature pane valves-feature care-feature">
+  <div class="media valve-poster">${ART.robocareCard}</div>
+  <div>
+   <span class="badge">ASSURICH Robocare</span>
+   <h2>Healthcare <em>Robotics</em></h2>
+   <p class="lead">Care, hygiene, mobility and AI humanoid solutions for nursing homes, hospitals, rehabilitation centres and home care — with assessment, demo, training and after-sales support.</p>
+   <div class="brand-catalog">
+    ${ROBOCARE.map(c=>`
+      <article class="brand-card">
+       <div class="brand-card-art"><img src="${c.img}" alt="${c.name} - ASSURICH Robocare" loading="lazy" decoding="async"></div>
+       <div class="brand-card-copy">
+        <h3>${c.name}</h3>
+        <div class="model-list">${c.items.map(([id,n])=>`<a href="marketplace?product=${id}">${n}</a>`).join('')}</div>
+       </div>
+      </article>`).join('')}
+   </div>
+   <div class="btns" style="margin-top:18px"><a class="btn red" href="marketplace.html?cat=Healthcare%20Robotics">View all 12 products →</a><button class="btn ghost" data-sup>Book a demo</button></div>
+  </div>
  </div>`
 };
 
