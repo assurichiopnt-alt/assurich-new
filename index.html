@@ -365,6 +365,31 @@ footer{display:none}
 .rb{width:min(1180px,calc(100% - 40px));margin:0 auto;padding:clamp(40px,7vh,80px) 0 40px;min-height:calc(100vh - 80px);display:flex;flex-direction:column;justify-content:center}
 .rb .tag{display:inline-block;border:1px solid color-mix(in srgb,var(--acc,#f5a623) 38%,#24365c);background:color-mix(in srgb,var(--acc,#f5a623) 10%,#24365c);color:#f3d9a4;border-radius:7px;padding:5px 9px;font:800 11px/1 Inter,system-ui,sans-serif;letter-spacing:.06em}
 .rb [hidden]{display:none!important}
+.rb-card.own,.rb-modal.own .rb-modal-in{--acc:#5cc8ff}
+.rb-card.own .rb-card-go b{background:#1e9be6}
+.rb-modal.own .btn.red,.rb-trade .btn.red{background:#1e9be6;border-color:#1e9be6}
+.rb-wm{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;font:800 13px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;color:#0b2a4a;background:#fff;border-radius:8px;padding:6px 10px}
+.rb-wm b{font-size:15px;letter-spacing:.06em;color:#1e9be6}
+.rb-badge .rb-wm{background:none;padding:0;font-size:8.5px}.rb-badge .rb-wm b{font-size:11px}
+.rb-facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:2px}
+.rb-k{display:block;color:#8e9ab3;font:800 10.5px Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.rb-facts ul{margin:0;padding-left:16px;color:#dfe6f3;font-size:13.5px;line-height:1.55}
+.rb-facts dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:0;font-size:13px}
+.rb-facts dt{color:#8e9ab3}.rb-facts dd{margin:0;color:#fff;font-weight:600}
+.rb-price{display:flex;align-items:baseline;gap:10px;border-top:1px solid #1d2d52;padding-top:10px}
+.rb-price .rb-k{margin:0}.rb-price b{color:var(--acc,#f5a623);font-size:16px}
+.rb-trade{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:22px;padding:20px 26px;border-radius:20px;border:1px dashed color-mix(in srgb,var(--acc,#5cc8ff) 60%,#24365c);background:linear-gradient(90deg,#0b1a38,#081126)}
+.rb-trade h3{font-size:clamp(20px,1.8vw,26px);margin:8px 0 4px}.rb-trade p{color:#aab5cc;font-size:14px;max-width:640px}
+.rb-sub{color:#aab5cc;margin:-6px 0 16px}
+.rb-form{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.rb-form label{display:flex;flex-direction:column;gap:6px;color:#c9d3e6;font:600 13px Inter,system-ui,sans-serif}
+.rb-form .wide{grid-column:1/-1}
+.rb-form input,.rb-form select,.rb-form textarea{font:400 15px Inter,system-ui,sans-serif;color:#fff;background:#0a1730;border:1px solid #2b3f6b;border-radius:10px;padding:11px 12px}
+.rb-form input:focus,.rb-form select:focus,.rb-form textarea:focus{outline:2px solid #5cc8ff;border-color:#5cc8ff}
+.rb-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+.rb-form-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.rb-msg{color:#ffd760;font-size:13.5px}
+.rb-done{grid-column:1/-1;font-size:18px;color:#7ee2a8;padding:30px 0;text-align:center}
+@media (max-width:900px){.rb-badge .rb-wm{font-size:6.5px}.rb-badge .rb-wm b{font-size:8.5px}.rb-facts,.rb-form{grid-template-columns:1fr}.rb-trade{flex-direction:column;align-items:flex-start}}
 .rb-card-art img,.rb-media>img{mix-blend-mode:multiply}
 .rb-home{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .rb-card{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;border:1px solid color-mix(in srgb,var(--acc,#f5a623) 42%,#24365c);border-radius:24px;overflow:hidden;
@@ -1226,7 +1251,7 @@ body.intro-done :is(.showroom-carousel,.hero .status){animation:introReveal 1.1s
             <li><a href="#catalog" data-showcase="robot">Robotics Automation</a></li>
             <li><a href="#catalog" data-showcase="robot">Cobot Welding Robot</a></li>
             <li><a href="#catalog" data-showcase="erw">Engine Rebuild Equipment</a></li>
-            <li><a href="#catalog" data-showcase="onsite">On-Site Machine Tools</a></li>
+            <li><a href="#catalog" data-showcase="onsite">Machine Tools (On-Site &amp; Workshop)</a></li>
             <li><a href="#catalog" data-showcase="care">Healthcare Robotics</a></li>
             <li><a href="#catalog" data-showcase="valves">Pumps, Valves &amp; Couplings</a></li>
             <li><a href="marketplace.html">All Products</a></li>
@@ -1493,19 +1518,19 @@ care:`<svg viewBox="0 0 300 470" preserveAspectRatio="xMidYMid slice"><defs><lin
 
 /* ---------- DATA ---------- */
 const SLIDES = [
+ {key:'robot', art:'robotCard', poster:true, title:'ASSURICH Robotics', word:'Robotics', acc:'#5cc8ff', sub:'Robots, cobots, AGVs & lifting', tag:'ASSURICH ROBOTICS', description:'Robotics, collaborative automation and material handling for smarter production.'},
  {key:'erw', art:'erwPoster', poster:true, title:'ERW', word:'ERW', acc:'#24466b', sub:'Engine rebuilding equipment', tag:'ENGINE REBUILDING', description:'Precision equipment and trusted brands for complete engine rebuilding workshops.'},
- {key:'onsite', art:'onsiteCard', poster:true, title:'On-Site', word:'On-Site', acc:'#e3141f', sub:'On-site machining tools', tag:'ON-SITE MACHINING', description:'Portable machining and welding solutions, supported wherever the work takes you.'},
- {key:'about', poster:true, title:'About Assurich', word:'Assurich', acc:'#e8b53e', sub:'43+ years · 6 countries', tag:'ABOUT ASSURICH', description:'More than 43 years of industrial expertise, serving customers across six ASEAN countries.'},
- {key:'robot', art:'robotCard', poster:true, title:'Robot A1', word:'Robot A1', acc:'#f5a623', sub:'Cobots & material handling', tag:'ROBOTICS & HANDLING', description:'Robotics, collaborative automation and material handling for smarter production.'},
+ {key:'onsite', art:'onsiteCard', poster:true, title:'Machine Tools', word:'Machine Tools', acc:'#e3141f', sub:'On-site & workshop machine tools', tag:'MACHINE TOOLS', description:'Portable machining and welding solutions, supported wherever the work takes you.'},
+ {key:'valves', art:'valvesCard', poster:true, title:'Valves', word:'Valves', acc:'#168dff', sub:'Industrial valve shop', tag:'PUMPS · VALVES · COUPLINGS', description:'Pumps, valves and couplings with practical solutions for industrial flow control.'},
  {key:'care', art:'robocareCard', poster:true, title:'Robocare', word:'Robocare', acc:'#2fa86c', sub:'Healthcare robotics', tag:'HEALTHCARE ROBOTICS', description:'Thoughtful healthcare robotics that support responsive care and daily operations.'},
- {key:'valves', art:'valvesCard', poster:true, title:'Valves', word:'Valves', acc:'#168dff', sub:'Industrial valve shop', tag:'PUMPS · VALVES · COUPLINGS', description:'Pumps, valves and couplings with practical solutions for industrial flow control.'}
+ {key:'about', poster:true, title:'About Assurich', word:'Assurich', acc:'#e8b53e', sub:'43+ years · 6 countries', tag:'ABOUT ASSURICH', description:'More than 43 years of industrial expertise, serving customers across six ASEAN countries.'}
 ];
 
 const CAP_TITLE = {
   erw: 'Engine Rebuilding',
-  onsite: 'On-Site',
+  onsite: 'Machine Tools',
   about: 'About ASSURICH',
-  robot: 'Robot A1',
+  robot: 'ASSURICH Robotics',
   care: 'Robocare',
   valves: 'Valves & Pumps'
 };
@@ -1599,18 +1624,32 @@ const ROBOCARE = [
  {name:'AI Humanoid Robots',img:'assets/products/robocare-iman-work-buddy/thumb.webp',items:[['robocare-iman-humanoid','iMan Humanoid'],['robocare-iman-work-buddy','iMan Work Buddy'],['robocare-iman-personal-assistant','iMan Personal Assistant']]}
 ];
 
+/* ROBOT_SHOW: แก้ข้อมูลได้ตรงนี้ — app = งานที่ใช้, specs = สเปกหลัก, price = ช่วงราคา ('' = Price on request), video = YouTube ID หรือ .mp4
+   หมวด Robot ใช้แบรนด์ ASSURICH Robotics ทั้งหมด (ไม่โชว์แบรนด์ผู้ผลิต) — ใส่ไฟล์โลโก้ที่ ROBOTICS_LOGO เมื่อได้มา */
+const ROBOTICS_LOGO = '';   // e.g. 'images/brands/assurich-robotics.png'
 const ROBOT_SHOW = {
- robot:{tag:'ROBOTICS · 4 BRANDS',title:'Robot Automation',sub:'Cobots, welding robots, palletizing arms and AGVs for smarter production.',items:[
-  {brand:'CRP',logo:'crp',id:'crp-rh14-06-w',count:5,model:'Industrial Welding Robot RH14-06-W',desc:'High-speed six-axis welding robot — about 20% faster cycle time, ready for MIG/TIG welding cells.',video:''},
-  {brand:'IIMT',logo:'iimt',id:'iimt-ci-05',count:15,model:'Collaborative Robot CI-05',desc:'5 kg six-axis cobot for pick and place, machine tending and packing — works safely beside your team.',video:''},
-  {brand:'GZCR',logo:'gzcr',id:'gzcr-md1750',count:3,model:'MD1750 Palletizing Robot',desc:'50 kg payload, 1.6 m reach palletizing arm for end-of-line stacking.',video:''},
-  {brand:'JATEN',logo:'jaten',id:'jaten-ln1400-r14',count:13,model:'LN1400-R14 Forklift AGV',desc:'1.4-tonne autonomous forklift that moves pallets between lines and warehouse without a driver.',video:''}]},
+ robot:{tag:'ASSURICH ROBOTICS',title:'Robot Automation',sub:'Welding robots, cobots, palletizing arms and AGVs — supplied, integrated and supported by ASSURICH Robotics.',own:true,items:[
+  {brand:'ASSURICH Robotics',id:'crp-rh14-06-w',count:0,model:'Welding Robot RH14-06-W',desc:'High-speed six-axis welding robot, ready for MIG/TIG welding cells.',
+   app:['MIG / TIG welding','Steel fabrication','Automotive parts'],specs:[['Payload','10 kg'],['Reach','1,454 mm'],['Repeatability','±0.08 mm'],['Axes','6']],price:'',video:''},
+  {brand:'ASSURICH Robotics',id:'iimt-ci-05',count:0,model:'Collaborative Robot CI-05',desc:'Six-axis cobot that works safely beside your team.',
+   app:['CNC machine tending','Pick & place, packing','Screw locking & assembly'],specs:[['Payload','5 kg'],['Reach','900 mm'],['Repeatability','±0.02 mm'],['Protection','IP54']],price:'',video:''},
+  {brand:'ASSURICH Robotics',id:'gzcr-md1750',count:0,model:'Palletizing Robot MD1750',desc:'Heavy-duty palletizing arm for end-of-line stacking.',
+   app:['Bag & carton palletizing','End-of-line stacking','Warehouse loading'],specs:[['Payload','50 kg'],['Reach','1.6 m'],['Cell','Compact, high speed']],price:'',video:''},
+  {brand:'ASSURICH Robotics',id:'jaten-ln1400-r14',count:0,model:'Forklift AGV LN1400-R14',desc:'Driverless forklift that moves pallets between lines and the warehouse.',
+   app:['Pallet transport','Line-side delivery','Warehouse automation'],specs:[['Load','1,400 kg'],['Speed','10–90 m/min'],['Size','2503 × 1390 × 2700 mm']],price:'',video:''}]},
  lift:{tag:'HANDLING & LIFTING · 4 BRANDS',title:'Handling & Lifting',sub:'Lift tables, drum handling, vacuum lifters and stackers that protect your people.',items:[
-  {brand:'Edmolift',logo:'edmolift',id:'edmolift-alt-1500',count:96,model:'Arm Lift ALT 1500',desc:'Patented arm-lift table from Sweden — ergonomic working height with free foot space. Exclusive in Southeast Asia.',video:''},
-  {brand:'Taiyu',logo:'taiyu',id:'taiyu-dm-1100-s',count:35,model:'Drum Dumper DM-1100-S',desc:'Lifts, tilts and empties 200 L drums safely with a foot-operated hydraulic lift — made in Japan.',video:''},
-  {brand:'Fezer',logo:'fezer',id:'fezer-mobilift',count:20,model:'Mobilift Vacuum Workstation',desc:'Mobile vacuum lifting unit from Germany for boxes, sacks and panels — one person, no strain.',video:''},
-  {brand:'Noblelift',logo:'noblelift',id:'noblelift-psb12-15',count:3,model:'Electric Stacker PSB12/15',desc:'1.2–1.5 t electric pallet stacker for medium-duty stacking in factories and warehouses.',video:''}]}
+  {brand:'Edmolift',logo:'edmolift',id:'edmolift-alt-1500',count:96,model:'Arm Lift ALT 1500',desc:'Patented arm-lift table from Sweden — ergonomic working height with free foot space. Exclusive in Southeast Asia.',
+   app:['Pallet & container lifting','Ergonomic workstations','Assembly lines'],specs:[['Capacity','1,500 kg'],['Lift stroke','820 mm'],['Closed height','235 mm'],['Power','0.75 kW']],price:'',video:''},
+  {brand:'Taiyu',logo:'taiyu',id:'taiyu-dm-1100-s',count:35,model:'Drum Dumper DM-1100-S',desc:'Lifts, tilts and empties drums safely with a foot-operated hydraulic lift — made in Japan.',
+   app:['Chemical & food plants','Drum decanting','Mixing tanks'],specs:[['Capacity','300 kg'],['Lift height','2,160 mm'],['Decanting point','1,100 mm'],['Weight','157 kg']],price:'',video:''},
+  {brand:'Fezer',logo:'fezer',id:'fezer-mobilift',count:20,model:'Mobilift Vacuum Workstation',desc:'Mobile vacuum lifting unit from Germany for boxes, sacks and panels — one person, no strain.',
+   app:['Box & sack handling','Panel lifting','Multi-station use'],specs:[['Type','Mobile unit on wheels'],['Load','On request']],price:'',video:''},
+  {brand:'Noblelift',logo:'noblelift',id:'noblelift-psb12-15',count:3,model:'Electric Stacker PSB12/15',desc:'Electric pallet stacker for medium-duty stacking in factories and warehouses.',
+   app:['Pallet stacking','Warehouse racking','Loading bays'],specs:[['Capacity','1.2–1.5 t'],['Drive','AC drive unit'],['Steering','EPS optional']],price:'',video:''}]}
 };
+const rbMark = (c,x) => c.own
+  ? (ROBOTICS_LOGO ? `<img src="${ROBOTICS_LOGO}" alt="ASSURICH Robotics">` : `<span class="rb-wm"><b>ASSURICH</b>ROBOTICS</span>`)
+  : `<img src="images/brands/${x.logo}.png" alt="${x.brand}">`;
 /* video: '' = show the product photo. Put a YouTube ID (e.g. 'dQw4w9WgXcQ') or an .mp4 path (e.g. 'assets/video/crp.mp4') to show a video instead. */
 const rbMedia = x => {
  const v=x.video||'';
@@ -1628,26 +1667,30 @@ function rbRender(){
   <div class="rb-stage">
    <div class="rb-media">
     ${rbMedia(x)}
-    <span class="rb-badge"><img src="images/brands/${x.logo}.png" alt="${x.brand}"></span>
+    <span class="rb-badge">${rbMark(c,x)}</span>
     <button class="rb-arr l" type="button" data-rb-step="-1" aria-label="Previous brand">‹</button>
     <button class="rb-arr r" type="button" data-rb-step="1" aria-label="Next brand">›</button>
     <i class="rb-prog"></i>
    </div>
    <div class="rb-info">
     <span class="rb-count">${String(rbIdx+1).padStart(2,'0')} / ${String(n).padStart(2,'0')}</span>
-    <span class="rb-brand">${x.brand}</span>
+    <span class="rb-brand">${c.own?'ASSURICH Robotics':x.brand}</span>
     <h3>${x.model}</h3>
     <p>${x.desc}</p>
-    <div class="btns">
-     <a class="btn red" href="marketplace?product=${x.id}">View this model →</a>
-     <a class="btn ghost" href="marketplace.html?brand=${encodeURIComponent(x.brand)}">All ${x.brand} models (${x.count})</a>
+    <div class="rb-facts">
+     <div><span class="rb-k">Applications</span><ul>${(x.app||[]).map(a=>`<li>${a}</li>`).join('')}</ul></div>
+     <div><span class="rb-k">Key specs</span><dl>${(x.specs||[]).map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div>
     </div>
-    <button class="rb-quote" type="button" data-sup>Ask our engineer about ${x.brand} ›</button>
+    <div class="rb-price"><span class="rb-k">Price range</span><b>${x.price||'Price on request'}</b></div>
+    <div class="btns">
+     <a class="btn red" href="marketplace?product=${x.id}">View details →</a>
+     ${c.own?`<button class="btn ghost" type="button" data-sup>Ask for a quote</button>`:`<a class="btn ghost" href="marketplace.html?brand=${encodeURIComponent(x.brand)}">All ${x.brand} models (${x.count})</a>`}
+    </div>
    </div>
   </div>
   <div class="rb-thumbs">${c.items.map((y,i)=>`
-   <button type="button" class="rb-th${i===rbIdx?' on':''}" data-rb-i="${i}" aria-label="${y.brand}">
-    <span class="rb-th-n">${i+1}</span><img src="assets/products/${y.id}/thumb.webp" alt=""><span class="rb-th-l"><img src="images/brands/${y.logo}.png" alt="${y.brand}"><small>${y.model}</small></span>
+   <button type="button" class="rb-th${i===rbIdx?' on':''}" data-rb-i="${i}" aria-label="${y.model}">
+    <span class="rb-th-n">${i+1}</span><img src="assets/products/${y.id}/thumb.webp" alt=""><span class="rb-th-l">${c.own?'':`<img src="images/brands/${y.logo}.png" alt="${y.brand}">`}<small>${y.model}</small></span>
    </button>`).join('')}</div>`;
  box.querySelectorAll('[data-sup]').forEach(b=>b.onclick=()=>{rbClose();openSup();}); /* close the popup first so the chat is not hidden behind it */
  rbAuto();
@@ -1666,15 +1709,47 @@ function rbBox(){
   m.addEventListener('click',e=>{if(e.target===m)rbClose();});}
  return m.querySelector('.rb-show');
 }
-function rbOpen(k,fromHistory){if(!fromHistory){try{history.pushState({pane:1,key:'robot',rb:k},'')}catch(e){}}rbCat=k;rbIdx=0;rbBox();const m=document.getElementById('rbModal');m.dataset.cat=k;m.classList.add('open');document.documentElement.classList.add('rb-lock');rbRender();m.querySelector('.rb-x').focus();}
+function rbOpen(k,fromHistory){if(!fromHistory){try{history.pushState({pane:1,key:'robot',rb:k},'')}catch(e){}}rbCat=k;rbIdx=0;rbBox();const m=document.getElementById('rbModal');m.dataset.cat=k;m.classList.toggle('own',!!ROBOT_SHOW[k].own);m.classList.add('open');document.documentElement.classList.add('rb-lock');rbRender();m.querySelector('.rb-x').focus();}
 function rbClose(){const st=history.state||{};if(st.rb){try{history.back();return;}catch(e){}}rbCloseNow();}
 function rbCloseNow(){clearTimeout(rbTimer);rbCat=null;const m=document.getElementById('rbModal');if(!m)return;m.classList.remove('open');document.documentElement.classList.remove('rb-lock');
  const v=m.querySelector('video,iframe');if(v)m.querySelector('.rb-show').innerHTML='';}
+function rbTrade(){
+ rbBox(); const m=document.getElementById('rbModal'); rbCat=null; clearTimeout(rbTimer);
+ m.classList.add('open','own'); document.documentElement.classList.add('rb-lock');
+ if((history.state||{}).rb!=='trade'){try{history.pushState({pane:1,key:'robot',rb:'trade'},'')}catch(e){}}
+ m.querySelector('.rb-show').innerHTML=`
+  <div class="rb-top"><span class="tag">USED ROBOTS · TRADE-IN</span><button class="rb-x" type="button" data-rb-back aria-label="Close">×</button></div>
+  <h2 class="rb-title">Sell or trade in your used robot</h2>
+  <p class="rb-sub">Tell us about the robot. Our team replies by email within 1–2 working days.</p>
+  <form class="rb-form" novalidate>
+   <label>Name *<input name="name" required autocomplete="name"></label>
+   <label>Company<input name="company" autocomplete="organization"></label>
+   <label>Email<input name="email" type="email" autocomplete="email"></label>
+   <label>Phone / WhatsApp<input name="phone" type="tel" autocomplete="tel"></label>
+   <label>Country<select name="country"><option>Singapore</option><option>Malaysia</option><option>Thailand</option><option>Indonesia</option><option>Vietnam</option><option>Philippines</option><option>Other</option></select></label>
+   <label>Robot brand &amp; model<input name="robot" placeholder="e.g. FANUC M-20iA"></label>
+   <label>Year / condition<input name="condition" placeholder="e.g. 2019, working, 12,000 h"></label>
+   <label class="wide">Message<textarea name="message" rows="3" placeholder="Quantity, location, want to upgrade?"></textarea></label>
+   <input name="website" tabindex="-1" autocomplete="off" class="rb-hp" aria-hidden="true">
+   <div class="wide rb-form-row"><button class="btn red" type="submit">Send to our sales team →</button><span class="rb-msg" role="status"></span></div>
+  </form>`;
+ const f=m.querySelector('form'),msg=m.querySelector('.rb-msg');
+ f.addEventListener('submit',async e=>{e.preventDefault();
+  const d=Object.fromEntries(new FormData(f)); d.type='trade-in';
+  if(!d.name.trim()||(!d.email.trim()&&!d.phone.trim())){msg.textContent='Please add your name and an email or phone number.';return;}
+  const btn=f.querySelector('button[type=submit]');btn.disabled=true;msg.textContent='Sending…';
+  try{const r=await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});const j=await r.json().catch(()=>({}));
+   if(r.ok){f.innerHTML='<p class="rb-done">✓ Thank you! Our sales team will contact you soon.</p>';}else{msg.textContent=j.error||'Could not send. Please email sales@assurich.com.';btn.disabled=false;}}
+  catch(err){msg.textContent='Could not send. Please email sales@assurich.com.';btn.disabled=false;}
+ });
+ setTimeout(()=>m.querySelector('input[name=name]').focus(),300);
+}
 addEventListener('keydown',e=>{const m=document.getElementById('rbModal');if(!m||!m.classList.contains('open'))return;
  if(e.key==='Escape'){e.stopImmediatePropagation();rbClose();}
- if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.stopImmediatePropagation();const n=ROBOT_SHOW[rbCat].items.length;rbIdx=(rbIdx+(e.key==='ArrowRight'?1:-1)+n)%n;rbRender();}},true);
+ if(rbCat&&(e.key==='ArrowRight'||e.key==='ArrowLeft')&&!e.target.closest('input,textarea,select')){e.stopImmediatePropagation();const n=ROBOT_SHOW[rbCat].items.length;rbIdx=(rbIdx+(e.key==='ArrowRight'?1:-1)+n)%n;rbRender();}},true);
 document.addEventListener('click',e=>{
- const t=e.target.closest('[data-rb-open],[data-rb-back],[data-rb-step],[data-rb-i]'); if(!t||!t.closest('#robot-boxes,#rbModal')) return;
+ const t=e.target.closest('[data-rb-open],[data-rb-back],[data-rb-step],[data-rb-i],[data-rb-trade]'); if(!t||!t.closest('#robot-boxes,#rbModal')) return;
+ if(t.hasAttribute('data-rb-trade')){rbTrade();return;}
  if(t.dataset.rbOpen){rbOpen(t.dataset.rbOpen);return;}
  if(t.hasAttribute('data-rb-back')){rbClose();return;}
  const n=ROBOT_SHOW[rbCat].items.length;
@@ -1779,7 +1854,7 @@ about:()=>`
        <div class="stat"><b>6</b><span>ASEAN countries</span></div>
        <div class="stat"><b>1-Stop</b><span>Sales &amp; service</span></div>
       </div>
-      <div class="btns"><a class="btn red" href="#" data-go="1">Explore solutions →</a><button class="btn ghost" data-offices>Contact us</button></div>
+      <div class="btns"><a class="btn red" href="#" data-go="0">Explore solutions →</a><button class="btn ghost" data-offices>Contact us</button></div>
      </div>
      <div class="about-social" aria-label="ASSURICH social media">
       <a href="https://www.facebook.com/profile.php?id=100093639996218" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-3.3 0-5 1.9-5 5v2H6v4h3v7h4v-7h3l1-4h-4V9c0-.7.3-1 1-1z"/></svg></a>
@@ -1796,16 +1871,20 @@ robot:()=>`
  <div class="rb pane" id="robot-boxes">
   <div class="rb-home">
    ${Object.entries(ROBOT_SHOW).map(([k,c])=>`
-    <button class="rb-card" type="button" data-rb-open="${k}">
+    <button class="rb-card${c.own?' own':''}" type="button" data-rb-open="${k}">
      <span class="rb-card-art">${c.items.slice(0,3).map(x=>`<img src="assets/products/${x.id}/thumb.webp" alt="" loading="lazy">`).join('')}</span>
      <span class="rb-card-copy">
       <span class="tag">${c.tag}</span>
       <span class="rb-card-t">${c.title}</span>
       <span class="rb-card-s">${c.sub}</span>
-      <span class="rb-logos">${c.items.map(x=>`<img src="images/brands/${x.logo}.png" alt="${x.brand}">`).join('')}</span>
-      <span class="rb-card-go">${c.items.length} brands · ${c.items.reduce((a,x)=>a+x.count,0)} models <b>Explore ▶</b></span>
+      <span class="rb-logos">${c.own?rbMark(c):c.items.map(x=>rbMark(c,x)).join('')}</span>
+      <span class="rb-card-go">${c.own?c.items.length+' robot types':c.items.length+' brands · '+c.items.reduce((a,x)=>a+x.count,0)+' models'} <b>Explore ▶</b></span>
      </span>
     </button>`).join('')}
+  </div>
+  <div class="rb-trade">
+   <div><span class="tag">USED ROBOTS</span><h3>Sell or trade in your used robot</h3><p>We buy back used industrial robots and cobots, and help you upgrade to a new ASSURICH Robotics cell.</p></div>
+   <button class="btn red" type="button" data-rb-trade>Get a trade-in offer →</button>
   </div>
  </div>`,
 
@@ -2047,12 +2126,12 @@ window.addEventListener('popstate',()=>{
   const st=history.state||{}, m=document.getElementById('rbModal'), rbOn=m&&m.classList.contains('open');
   if(rbOn&&!st.rb){ rbCloseNow(); return; }                       // 1) close the popup only
   if(st.pane&&st.key&&!isViewing()) paneFromState(st);           // forward again
-  if(st.rb&&!rbOn){ rbOpen(st.rb,true); return; }
+  if(st.rb&&!rbOn){ if(st.rb==='trade') rbTrade(); else rbOpen(st.rb,true); return; }
   if(!st.pane) closePane(true);                                  // 2) then back to the home cards
 });
 /* back from Marketplace etc. → return to the same section (and popup) instead of the home page */
 addEventListener('load',()=>{ const st=history.state||{};
-  if(st.pane&&st.key){ setTimeout(()=>{ if(paneFromState(st,true)&&st.rb) rbOpen(st.rb,true); },60); } });
+  if(st.pane&&st.key){ setTimeout(()=>{ if(paneFromState(st,true)&&st.rb){ if(st.rb==='trade') rbTrade(); else rbOpen(st.rb,true);} },60); } });
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(sp.classList.contains('open'))setSupportOpen(false,true); else if(offOpen())closeOffices(); else closePane(); } });
 
 

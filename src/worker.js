@@ -249,7 +249,7 @@ function cleanMessages(messages) {
   return out;
 }
 
-async function saveLead(env, lead, ip) {
+async function saveLead(env, lead, ip, source = "website-chat") {
   const clip = (v, n = 300) => (typeof v === "string" ? v.trim().slice(0, n) : "");
   const row = {
     name: clip(lead.name, 120), company: clip(lead.company, 160), phone: clip(lead.phone, 60),
@@ -264,9 +264,9 @@ async function saveLead(env, lead, ip) {
   await ensureNotifiedColumn(env);
   const ins = await env.DB.prepare(
     "INSERT INTO leads (created_at, name, company, phone, email, country, product, need, language, source, ip, notified) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, 0)"
-  ).bind(new Date().toISOString(), row.name, row.company, row.phone, row.email, row.country, row.product, row.need, row.language, "website-chat", ip).run();
+  ).bind(new Date().toISOString(), row.name, row.company, row.phone, row.email, row.country, row.product, row.need, row.language, source, ip).run();
   let emailed = false;
-  try { emailed = await notifyLead(env, row); } catch (e) { console.log("Lead email error", String(e)); }
+  try { emailed = await notifyLead(env, { ...row, source }); } catch (e) { console.log("Lead email error", String(e)); }
   try { await notifyWhatsApp(env, row); } catch (e) { console.log("Lead WhatsApp error", String(e)); }
   if (emailed && ins.meta && ins.meta.last_row_id) {
     try { await env.DB.prepare("UPDATE leads SET notified = 1 WHERE id = ?1").bind(ins.meta.last_row_id).run(); } catch (e) { console.log("Mark notified error", String(e)); }
@@ -350,14 +350,33 @@ ${results.map((r) => `<h3 style="font-family:Arial;margin:18px 0 4px">${escHtml(
   }
 }
 
+// Website forms (e.g. used-robot trade-in). Not the AI chat. Saved to D1 + emailed to the sales team.
+async function handleLeadForm(request, env) {
+  if (request.method !== "POST") return json(405, { error: "POST only." });
+  const origin = request.headers.get("Origin") || "";
+  if (origin && new URL(origin).host !== new URL(request.url).host) return json(403, { error: "Forbidden." });
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  if (rateLimited(ip)) return json(429, { error: "Too many requests. Please try again in a minute." });
+  let b; try { b = await request.json(); } catch { return json(400, { error: "Bad request." }); }
+  if (b.website) return json(200, { ok: true });                    // honeypot: bots fill the hidden field
+  const allowed = ["trade-in", "quote"];
+  const source = allowed.includes(b.type) ? b.type : "quote";
+  const need = [b.robot && `Robot: ${b.robot}`, b.condition && `Year / condition: ${b.condition}`, b.message].filter(Boolean).join("\n");
+  const r = await saveLead(env, { name: b.name, company: b.company, phone: b.phone, email: b.email, country: b.country,
+    product: source === "trade-in" ? `Used robot trade-in${b.robot ? " – " + b.robot : ""}` : b.product, need, language: "form" }, ip, source);
+  if (r !== "Saved.") return json(400, { error: "Please add your name and a phone number or email." });
+  return json(200, { ok: true });
+}
+
 async function notifyLead(env, row) {
   if (!env.RESEND_API_KEY) return false;
-  const html = `<h2 style="font-family:Arial">New website lead — ASSURICH chat</h2>
+  const form = row.source && row.source !== "website-chat";
+  const html = `<h2 style="font-family:Arial">New website lead — ${form ? "form: " + String(row.source).replace(/[<>&"]/g, "") : "ASSURICH chat"}</h2>
 ${leadTable(row)}
-<p style="font-family:Arial;font-size:12px;color:#999">Sent automatically by the website chat bot.</p>`;
+<p style="font-family:Arial;font-size:12px;color:#999">Sent automatically by the ASSURICH website.</p>`;
   return sendEmail(env, {
     reply_to: row.email || undefined,
-    subject: `New lead: ${row.name}${row.company ? " – " + row.company : ""}${row.product ? " (" + row.product + ")" : ""}`.slice(0, 180),
+    subject: `${row.source === "trade-in" ? "Used robot trade-in" : "New lead"}: ${row.name}${row.company ? " – " + row.company : ""}${row.product ? " (" + row.product + ")" : ""}`.slice(0, 180),
     html
   });
 }
@@ -623,6 +642,10 @@ export default {
     if (url.pathname === "/admin" || url.pathname.startsWith("/admin/")) {
       try { return await handleAdmin(request, env, url); }
       catch (e) { console.log("Admin error", String(e)); return new Response("Error", { status: 500, headers: adminHeaders() }); }
+    }
+    if (url.pathname === "/api/lead") {
+      try { return await handleLeadForm(request, env); }
+      catch (e) { console.log("Lead form error", String(e)); return json(500, { error: "Could not send. Please email sales@assurich.com." }); }
     }
     if (url.pathname.startsWith("/api/")) return json(404, { error: "Not found." });
     if (request.method === "GET" || request.method === "HEAD") {
