@@ -18,7 +18,7 @@ const PROMOS = [
     label: "Featured robotics offer",
     title: "Make every weld count",
     subtitle: "Bring collaborative welding automation to your production line with support from our engineering team.",
-    short: "Free installation",
+    short: "Free demo & ROI study",
     image: "images/brands/crp.png",
     accent: "#ff515b",
     productId: "crp-rh14-06-w"
@@ -38,7 +38,7 @@ const PROMOS = [
     label: "Material handling offer",
     title: "Lift smarter. Work safer.",
     subtitle: "Improve ergonomics and material flow with dependable lifting solutions for your workplace.",
-    short: "Extended warranty",
+    short: "Free site visit",
     image: "images/brands/edmolift.png",
     accent: "#e8b53e",
     productId: "edmolift-alt-1500"
@@ -567,6 +567,9 @@ function nudgePromo(direction) {
 }
 
 function updateCountdown() {
+  const box = document.getElementById("promoCountdown");
+  if (box && box.parentElement) box.parentElement.hidden = true; // approved 15 Dec 2026: no countdown
+  return;
   const remaining = new Date(PROMO_END).getTime() - Date.now();
   const output = document.getElementById("promoCountdown");
   if (!Number.isFinite(remaining) || remaining <= 0) {

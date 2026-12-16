@@ -31,6 +31,15 @@ Rules:
 
 COMPANY KNOWLEDGE (use these facts to answer questions about the company; do not add facts that are not here):
 - Name: ASSURICH Industries Pte Ltd (Singapore company, UEN 198304640M), founded 1983 — more than 43 years of industrial experience.
+- Story: established in Singapore in 1983, ASSURICH grew from an industrial equipment distributor into a trusted ASEAN partner
+  for machinery, engineering solutions and after-sales support. Journey: 1983 founded in Singapore (industrial and marine equipment);
+  1990s engineering equipment and specialised machinery for marine, fabrication and industrial sectors; 2000s regional expansion
+  (Malaysia, Indonesia, Vietnam, the Philippines); 2010s from products to solutions (on-site machining, engine rebuilding, hydraulic
+  equipment, pipe preparation, welding, turnkey engineering); 2020s industrial robotics, robotic welding, AGVs and smart manufacturing.
+- Focus: three key areas — Robotic Automation, Engine Rebuilding Equipment and On-Site Machining — helping industries improve
+  productivity and overcome manpower challenges with the latest AI-enabled equipment.
+- Vision: to be a trusted ASEAN industrial solutions partner. Mission: to serve with integrity, practical innovation and dependable
+  support, creating lasting value for customers, partners and our people.
 - What we do: one-stop solutions as manufacturer, R&D, distributor and after-sales service — on-site machine tools, machine tools,
   engine rebuilding equipment and services, hydraulic tools, pipe end preparation and turnkey project management — for marine,
   offshore, oil and gas, shipyard, mining, power plant and manufacturing customers in Southeast Asia. We supply machines and provide
@@ -48,7 +57,10 @@ COMPANY KNOWLEDGE (use these facts to answer questions about the company; do not
   - Vietnam (Assurich Vietnam Company Ltd): 3rd Floor, 41 Vu Pham Ham Street, Cau Giay Ward, Hanoi. Tel +84 24 3200 4615.
   - Philippines: 3/F La Aldea Commercial Bldg., McArthur Hwy, Tabang, Guiguinto 3016, Bulacan. Tel +63 44 762 8362.
   - Sales email sales@assurich.com, WhatsApp +65 9818 3419 (all countries). Office hours 8:00-18:00 Singapore time.
-  - Social: LinkedIn https://www.linkedin.com/company/assurich-sg/ , Facebook https://www.facebook.com/profile.php?id=100093639996218
+  - Social (main): LinkedIn https://www.linkedin.com/company/assurich-sg/ , Facebook https://www.facebook.com/profile.php?id=100093639996218 ,
+    YouTube https://www.youtube.com/@assurichindustries8008 , TikTok https://www.tiktok.com/@anhquanassurich
+  - ASSURICH Vietnam: website https://assurich.vn/ , YouTube https://www.youtube.com/@assurichvietnam and https://www.youtube.com/@AssurichVN ,
+    Facebook https://www.facebook.com/profile.php?id=100011410468531
 - ASSURICH group of companies: Averich Engineering Pte Ltd, Averich Engineering Sdn Bhd (Malaysia), ASSURICH Robotics Sdn Bhd,
   ASSURICH Vietnam Co Ltd, ASSURICH Robocare Pte Ltd (healthcare and care robotics).
 - Dealer status: exclusive Southeast Asia dealer for EdmoLift (Sweden). Dealer for GBC Industrial Tools (Italy, pipe beveling machines).
@@ -57,7 +69,7 @@ COMPANY KNOWLEDGE (use these facts to answer questions about the company; do not
   - Robotics and automation: IIMT cobots (CI series) and service robots, CRP and GSK industrial robots, GZCR palletizing robots,
     JATEN AGVs (autonomous forklifts and mobile robots), THEMA. More robotics info: robota1.com.
   - On-site / portable machining: Insitools (line boring incl. PB-300 Super, bore welding, flange facing, gantry milling,
-    pipe cutting, valve grinding, hydraulic tools; rental available), Axis, plus Uromac workshop machines, LarsLap, Sugino.
+    pipe cutting, valve grinding, hydraulic tools; rental available), plus Uromac workshop machines, LarsLap, Sugino.
   - Material handling and lifting: EdmoLift (scissor lift tables, work positioners, lift trolleys, goods lifts), Fezer vacuum lifters
     and cranes, Taiyu, Urolift, Noblelift, Tecnomagnete magnetic lifters, Armanni.
   - Engine rebuilding equipment: AZ Spa, Rottler, Berco, Sunnen, Kwikway, Ultratecno, Makino, Averich.
@@ -255,6 +267,7 @@ async function saveLead(env, lead, ip) {
   ).bind(new Date().toISOString(), row.name, row.company, row.phone, row.email, row.country, row.product, row.need, row.language, "website-chat", ip).run();
   let emailed = false;
   try { emailed = await notifyLead(env, row); } catch (e) { console.log("Lead email error", String(e)); }
+  try { await notifyWhatsApp(env, row); } catch (e) { console.log("Lead WhatsApp error", String(e)); }
   if (emailed && ins.meta && ins.meta.last_row_id) {
     try { await env.DB.prepare("UPDATE leads SET notified = 1 WHERE id = ?1").bind(ins.meta.last_row_id).run(); } catch (e) { console.log("Mark notified error", String(e)); }
   }
@@ -262,6 +275,31 @@ async function saveLead(env, lead, ip) {
 }
 
 // Email the sales team about a new lead (only when RESEND_API_KEY is set as a Worker secret).
+// WhatsApp alert via GREEN-API — runs only when GREEN_API_URL, GREEN_ID, GREEN_TOKEN and WA_NOTIFY_TO are set.
+// WA_NOTIFY_TO: comma-separated numbers with country code (66812345678) or a WhatsApp group id ending in @g.us
+async function notifyWhatsApp(env, row) {
+  if (!env.GREEN_API_URL || !env.GREEN_ID || !env.GREEN_TOKEN || !env.WA_NOTIFY_TO) return;
+  const message = [
+    "🔔 New website lead (ASSURICH chat)",
+    `Name: ${row.name || "-"}`,
+    row.company && `Company: ${row.company}`,
+    row.phone && `Phone: ${row.phone}`,
+    row.email && `Email: ${row.email}`,
+    row.country && `Country: ${row.country}`,
+    row.product && `Product: ${row.product}`,
+    row.need && `Need: ${String(row.need).slice(0, 500)}`
+  ].filter(Boolean).join("\n");
+  const base = String(env.GREEN_API_URL).replace(/\/+$/, "");
+  const targets = String(env.WA_NOTIFY_TO).split(",").map((x) => x.trim()).filter(Boolean).slice(0, 3);
+  for (const t of targets) {
+    const chatId = t.includes("@") ? t : `${t.replace(/\D/g, "")}@c.us`;
+    const res = await fetch(`${base}/waInstance${encodeURIComponent(env.GREEN_ID)}/sendMessage/${encodeURIComponent(env.GREEN_TOKEN)}`, {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ chatId, message })
+    });
+    if (!res.ok) console.log("GREEN-API error", res.status, (await res.text()).slice(0, 200));
+  }
+}
+
 // Adds the "notified" column once (existing rows count as already notified).
 let notifiedColumnReady = false;
 async function ensureNotifiedColumn(env) {
@@ -277,7 +315,7 @@ async function sendEmail(env, payload) {
     headers: { "Authorization": `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
     body: JSON.stringify({
       from: env.LEAD_FROM || "ASSURICH Website <leads@send.assurich.com>",
-      to: (env.LEAD_TO || "salesse8@assurich.com").split(",").map((x) => x.trim()),
+      to: (env.LEAD_TO || "salesse8@assurich.com,sales@assurich.com").split(",").map((x) => x.trim()),
       ...payload
     })
   });
