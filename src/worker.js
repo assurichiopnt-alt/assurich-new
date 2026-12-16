@@ -484,6 +484,8 @@ async function productPage(request, env, url) {
   if (!id || !page.ok || !(page.headers.get("content-type") || "").includes("text/html")) return page;
   const catalog = await loadCatalog(env, url.origin);
   const p = catalog.find((item) => item.id === id);
+  // Axis is no longer sold: send old Axis product links to our own Insitools range
+  if (!p && /^axis-/i.test(id)) return Response.redirect(`${url.origin}/marketplace?brand=Insitools`, 301);
   if (!p) return page;
   const base = siteOrigin(url);
   const link = `${base}/marketplace?product=${encodeURIComponent(p.id)}`;
