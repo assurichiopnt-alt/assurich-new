@@ -269,6 +269,14 @@ body.viewing .detail{transform:none;visibility:visible;transition:transform .75s
 .detail-in{margin:0 auto;width:100%;max-width:1240px;padding:12px 28px 48px}
 .detail-in:has(.feature.about){max-width:none;width:100%;padding:0 28px 28px}
 .detail-in:has(.robot-catalog){position:relative;max-width:none;width:100%;padding:0 28px 28px}
+.mt-hero{border:1px solid color-mix(in srgb,var(--acc,#e3141f) 40%,#24365c);border-radius:24px;overflow:hidden;margin-bottom:18px;background:linear-gradient(160deg,#0f1d3d,#081126 70%)}
+.mt-hero-copy{padding:22px 26px 6px}.mt-hero-copy h2{font-size:clamp(26px,2.8vw,42px);margin:8px 0 6px}.mt-hero-copy p{color:#aab5cc;font-size:15px}
+.mt-hero-row{display:grid;grid-template-columns:1fr 1.45fr 0.8fr;gap:14px;padding:16px 22px 22px}
+.mt-m{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border-radius:16px;padding:14px 12px 12px;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.mt-m:hover{transform:translateY(-3px);box-shadow:0 14px 30px -12px rgba(0,0,0,.6),0 0 0 2px var(--acc,#e3141f)}
+.mt-m img{width:100%;height:230px;object-fit:contain}
+.mt-m b{color:#0b1630;font:800 15px Inter,system-ui,sans-serif;text-align:center}
+@media (max-width:900px){.mt-hero-row{grid-template-columns:1fr 1fr}.mt-m.wide{grid-column:1/-1;order:-1}.mt-m img{height:160px}}
 .detail-in:has(.rb){position:relative;max-width:none;width:100%;padding:0 20px 28px}
 .detail-in:has(.onsite-catalog){position:relative;max-width:none;width:100%;padding:0 28px 28px}
 .detail-in:has(.robot-catalog)::before{content:"";position:absolute;left:10%;right:10%;top:8%;bottom:8%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,color-mix(in srgb,var(--acc,#f5a623) 12%,transparent),transparent 68%);filter:blur(26px)}
@@ -367,6 +375,11 @@ footer{display:none}
 .rb [hidden]{display:none!important}
 .rb-card.own,.rb-modal.own .rb-modal-in{--acc:#5cc8ff}
 .rb-card.own .rb-card-go b{background:#1e9be6}
+.rb-card.own .rb-logos img{height:84px;max-width:240px;padding:0;border-radius:0;background:none;
+ filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff) drop-shadow(0 0 1.5px #fff) drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+.rb-modal.own .rb-badge{width:auto;height:auto;border:0;border-radius:0;background:none;box-shadow:none;left:18px;bottom:14px}
+.rb-modal.own .rb-badge img{width:150px;max-height:none;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1.5px #fff) drop-shadow(0 4px 10px rgba(0,0,0,.25))}
+@media (max-width:900px){.rb-modal.own .rb-badge img{width:104px}.rb-card.own .rb-logos img{height:64px}}
 .rb-modal.own .btn.red,.rb-trade .btn.red{background:#1e9be6;border-color:#1e9be6}
 .rb-wm{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;font:800 13px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;color:#0b2a4a;background:#fff;border-radius:8px;padding:6px 10px}
 .rb-wm b{font-size:15px;letter-spacing:.06em;color:#1e9be6}
@@ -1251,7 +1264,7 @@ body.intro-done :is(.showroom-carousel,.hero .status){animation:introReveal 1.1s
             <li><a href="#catalog" data-showcase="robot">Robotics Automation</a></li>
             <li><a href="#catalog" data-showcase="robot">Cobot Welding Robot</a></li>
             <li><a href="#catalog" data-showcase="erw">Engine Rebuild Equipment</a></li>
-            <li><a href="#catalog" data-showcase="onsite">Machine Tools (On-Site &amp; Workshop)</a></li>
+            <li><a href="#catalog" data-showcase="onsite">Machine Tools / On-site Machine</a></li>
             <li><a href="#catalog" data-showcase="care">Healthcare Robotics</a></li>
             <li><a href="#catalog" data-showcase="valves">Pumps, Valves &amp; Couplings</a></li>
             <li><a href="marketplace.html">All Products</a></li>
@@ -1520,7 +1533,7 @@ care:`<svg viewBox="0 0 300 470" preserveAspectRatio="xMidYMid slice"><defs><lin
 const SLIDES = [
  {key:'robot', art:'robotCard', poster:true, title:'ASSURICH Robotics', word:'Robotics', acc:'#5cc8ff', sub:'Robots, cobots, AGVs & lifting', tag:'ASSURICH ROBOTICS', description:'Robotics, collaborative automation and material handling for smarter production.'},
  {key:'erw', art:'erwPoster', poster:true, title:'ERW', word:'ERW', acc:'#24466b', sub:'Engine rebuilding equipment', tag:'ENGINE REBUILDING', description:'Precision equipment and trusted brands for complete engine rebuilding workshops.'},
- {key:'onsite', art:'onsiteCard', poster:true, title:'Machine Tools', word:'Machine Tools', acc:'#e3141f', sub:'On-site & workshop machine tools', tag:'MACHINE TOOLS', description:'Portable machining and welding solutions, supported wherever the work takes you.'},
+ {key:'onsite', art:'onsiteCard', poster:true, title:'Machine Tools / On-site Machine', word:'Machine Tools', acc:'#e3141f', sub:'On-site & workshop machine tools', tag:'MACHINE TOOLS', description:'CNC machining centres, lathes and drills for your workshop — plus portable machining on site.'},
  {key:'valves', art:'valvesCard', poster:true, title:'Valves', word:'Valves', acc:'#168dff', sub:'Industrial valve shop', tag:'PUMPS · VALVES · COUPLINGS', description:'Pumps, valves and couplings with practical solutions for industrial flow control.'},
  {key:'care', art:'robocareCard', poster:true, title:'Robocare', word:'Robocare', acc:'#2fa86c', sub:'Healthcare robotics', tag:'HEALTHCARE ROBOTICS', description:'Thoughtful healthcare robotics that support responsive care and daily operations.'},
  {key:'about', poster:true, title:'About Assurich', word:'Assurich', acc:'#e8b53e', sub:'43+ years · 6 countries', tag:'ABOUT ASSURICH', description:'More than 43 years of industrial expertise, serving customers across six ASEAN countries.'}
@@ -1528,7 +1541,7 @@ const SLIDES = [
 
 const CAP_TITLE = {
   erw: 'Engine Rebuilding',
-  onsite: 'Machine Tools',
+  onsite: 'Machine Tools / On-site Machine',
   about: 'About ASSURICH',
   robot: 'ASSURICH Robotics',
   care: 'Robocare',
@@ -1626,7 +1639,7 @@ const ROBOCARE = [
 
 /* ROBOT_SHOW: แก้ข้อมูลได้ตรงนี้ — app = งานที่ใช้, specs = สเปกหลัก, price = ช่วงราคา ('' = Price on request), video = YouTube ID หรือ .mp4
    หมวด Robot ใช้แบรนด์ ASSURICH Robotics ทั้งหมด (ไม่โชว์แบรนด์ผู้ผลิต) — ใส่ไฟล์โลโก้ที่ ROBOTICS_LOGO เมื่อได้มา */
-const ROBOTICS_LOGO = '';   // e.g. 'images/brands/assurich-robotics.png'
+const ROBOTICS_LOGO = 'images/brands/assurich-robotics.webp';   // e.g. 'images/brands/assurich-robotics.png'
 const ROBOT_SHOW = {
  robot:{tag:'ASSURICH ROBOTICS',title:'Robot Automation',sub:'Welding robots, cobots, palletizing arms and AGVs — supplied, integrated and supported by ASSURICH Robotics.',own:true,items:[
   {brand:'ASSURICH Robotics',id:'crp-rh14-06-w',count:0,model:'Welding Robot RH14-06-W',desc:'High-speed six-axis welding robot, ready for MIG/TIG welding cells.',
@@ -1903,6 +1916,31 @@ erw:()=>`
 
 onsite:()=>`
  <div class="onsite-catalog pane" id="onsite-boxes">
+  <section class="mt-hero">
+   <div class="mt-hero-copy"><span class="tag">PILLAR 3</span><h2>Machine Tools / On-site Machine</h2>
+    <p>Workshop machine tools and portable on-site machining — supplied, installed and supported by ASSURICH.</p></div>
+   <div class="mt-hero-row">
+    <a class="mt-m" href="marketplace.html?brand=Uromac&amp;q=milling"><img src="images/machine-tools/cnc-machining-centre.webp" alt="CNC vertical machining centre" loading="lazy"><b>CNC Machining Centre</b></a>
+    <a class="mt-m wide" href="marketplace.html?brand=Uromac&amp;q=lathe"><img src="images/machine-tools/manual-lathe.webp" alt="Manual lathe 1.5 m" loading="lazy"><b>Manual Lathe 1.5 m</b></a>
+    <a class="mt-m" href="marketplace.html?brand=Uromac&amp;q=drilling"><img src="images/machine-tools/pillar-drill.webp" alt="Pillar drilling machine" loading="lazy"><b>Pillar Drill</b></a>
+   </div>
+  </section>
+  <article class="onsite-category">
+   <div class="onsite-category-layout">
+    <div class="onsite-category-head">
+     <span class="tag">WORKSHOP MACHINE TOOLS · UROMAC</span>
+     <div><h2>Uromac</h2><p>Lathes, milling, drilling and sawing machines for maintenance and fabrication workshops.</p></div>
+    </div>
+    <div class="onsite-category-content">
+     <div class="uromac-list">
+      <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=lathe"><b>Lathe Machines</b><span>Universal and heavy-duty lathes ▶</span></a>
+      <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=milling"><b>Milling &amp; CNC</b><span>Universal, turret and CNC milling, machining centres ▶</span></a>
+      <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=drilling"><b>Drilling Machines</b><span>Drilling and drilling-milling machines ▶</span></a>
+      <a class="uromac-item" href="marketplace.html?brand=Uromac"><b>Saws, Grinders &amp; Presses</b><span>Bandsaws, bench grinders, hydraulic presses — all 77 models ▶</span></a>
+     </div>
+    </div>
+   </div>
+  </article>
   <article class="onsite-category insitools-category">
    <div class="onsite-category-layout">
     <div class="onsite-category-head insitools-head">
@@ -1921,22 +1959,6 @@ onsite:()=>`
        <h3>On-Site Service</h3>
        <span class="go">Service &amp; rent ▶</span>
       </a>
-     </div>
-    </div>
-   </div>
-  </article>
-  <article class="onsite-category">
-   <div class="onsite-category-layout">
-    <div class="onsite-category-head">
-     <span class="tag">WORKSHOP MACHINE TOOLS · UROMAC</span>
-     <div><h2>Uromac</h2><p>Lathes, milling, drilling and sawing machines for maintenance and fabrication workshops.</p></div>
-    </div>
-    <div class="onsite-category-content">
-     <div class="uromac-list">
-      <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=lathe"><b>Lathe Machines</b><span>Universal and heavy-duty lathes ▶</span></a>
-      <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=milling"><b>Milling &amp; CNC</b><span>Universal, turret and CNC milling, machining centres ▶</span></a>
-      <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=drilling"><b>Drilling Machines</b><span>Drilling and drilling-milling machines ▶</span></a>
-      <a class="uromac-item" href="marketplace.html?brand=Uromac"><b>Saws, Grinders &amp; Presses</b><span>Bandsaws, bench grinders, hydraulic presses — all 77 models ▶</span></a>
      </div>
     </div>
    </div>
