@@ -276,6 +276,12 @@ body.viewing .detail{transform:none;visibility:visible;transition:transform .75s
 .mt-m:hover{transform:translateY(-3px);box-shadow:0 14px 30px -12px rgba(0,0,0,.6),0 0 0 2px var(--acc,#e3141f)}
 .mt-m img{width:100%;height:230px;object-fit:contain}
 .mt-m b{color:#0b1630;font:800 15px Inter,system-ui,sans-serif;text-align:center}
+.mt-m small{color:#55627a;font:600 12px Inter,system-ui,sans-serif;text-align:center;margin-top:-4px}
+.mt-uro{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:4px}
+.mt-uro b{font:900 clamp(26px,2.4vw,36px)/1 Inter,system-ui,sans-serif;letter-spacing:.04em;color:#fff}
+.mt-uro span{color:#aab5cc;font-size:15px;max-width:760px}
+.mt-cats{padding:0 22px 22px;grid-template-columns:repeat(4,1fr)!important}
+@media (max-width:900px){.mt-cats{grid-template-columns:1fr 1fr!important}}
 @media (max-width:900px){.mt-hero-row{grid-template-columns:1fr 1fr}.mt-m.wide{grid-column:1/-1;order:-1}.mt-m img{height:160px}}
 .detail-in:has(.rb){position:relative;max-width:none;width:100%;padding:0 20px 28px}
 .detail-in:has(.onsite-catalog){position:relative;max-width:none;width:100%;padding:0 28px 28px}
@@ -1917,30 +1923,23 @@ erw:()=>`
 onsite:()=>`
  <div class="onsite-catalog pane" id="onsite-boxes">
   <section class="mt-hero">
-   <div class="mt-hero-copy"><span class="tag">PILLAR 3</span><h2>Machine Tools / On-site Machine</h2>
-    <p>Workshop machine tools and portable on-site machining — supplied, installed and supported by ASSURICH.</p></div>
+   <div class="mt-hero-copy">
+    <span class="tag">PILLAR 3 · MACHINE TOOLS</span>
+    <h2>Machine Tools / On-site Machine</h2>
+    <div class="mt-uro"><b>UROMAC</b><span>Workshop machine tools — CNC machining centres, lathes, drilling, milling and sawing machines for maintenance and fabrication workshops.</span></div>
+   </div>
    <div class="mt-hero-row">
-    <a class="mt-m" href="marketplace.html?brand=Uromac&amp;q=milling"><img src="images/machine-tools/cnc-machining-centre.webp" alt="CNC vertical machining centre" loading="lazy"><b>CNC Machining Centre</b></a>
-    <a class="mt-m wide" href="marketplace.html?brand=Uromac&amp;q=lathe"><img src="images/machine-tools/manual-lathe.webp" alt="Manual lathe 1.5 m" loading="lazy"><b>Manual Lathe 1.5 m</b></a>
-    <a class="mt-m" href="marketplace.html?brand=Uromac&amp;q=drilling"><img src="images/machine-tools/pillar-drill.webp" alt="Pillar drilling machine" loading="lazy"><b>Pillar Drill</b></a>
+    <a class="mt-m" href="marketplace.html?brand=Uromac&amp;q=milling"><img src="images/machine-tools/cnc-machining-centre.webp" alt="CNC machining centre MC-VH 1060" loading="lazy"><b>CNC Machining Centre</b><small>MC-VH 1060 · swivel head</small></a>
+    <a class="mt-m wide" href="marketplace.html?brand=Uromac&amp;q=lathe"><img src="images/machine-tools/manual-lathe.webp" alt="Manual lathe 1.5 m" loading="lazy"><b>Manual Lathe 1.5 m</b><small>C6246V / C6256EV series</small></a>
+    <a class="mt-m" href="marketplace?product=uromac-uz5040"><img src="images/machine-tools/pillar-drill.webp" alt="Uromac pillar drill UZ5040" loading="lazy"><b>Pillar Drill</b><small>Uromac UZ5040</small></a>
+   </div>
+   <div class="uromac-list mt-cats">
+    <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=lathe"><b>Lathe Machines</b><span>Universal and heavy-duty lathes ▶</span></a>
+    <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=milling"><b>Milling &amp; CNC</b><span>CNC milling and machining centres ▶</span></a>
+    <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=drilling"><b>Drilling Machines</b><span>Pillar, drilling and drilling-milling ▶</span></a>
+    <a class="uromac-item" href="marketplace.html?brand=Uromac"><b>Saws, Grinders &amp; Presses</b><span>All 77 Uromac models ▶</span></a>
    </div>
   </section>
-  <article class="onsite-category">
-   <div class="onsite-category-layout">
-    <div class="onsite-category-head">
-     <span class="tag">WORKSHOP MACHINE TOOLS · UROMAC</span>
-     <div><h2>Uromac</h2><p>Lathes, milling, drilling and sawing machines for maintenance and fabrication workshops.</p></div>
-    </div>
-    <div class="onsite-category-content">
-     <div class="uromac-list">
-      <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=lathe"><b>Lathe Machines</b><span>Universal and heavy-duty lathes ▶</span></a>
-      <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=milling"><b>Milling &amp; CNC</b><span>Universal, turret and CNC milling, machining centres ▶</span></a>
-      <a class="uromac-item" href="marketplace.html?brand=Uromac&amp;q=drilling"><b>Drilling Machines</b><span>Drilling and drilling-milling machines ▶</span></a>
-      <a class="uromac-item" href="marketplace.html?brand=Uromac"><b>Saws, Grinders &amp; Presses</b><span>Bandsaws, bench grinders, hydraulic presses — all 77 models ▶</span></a>
-     </div>
-    </div>
-   </div>
-  </article>
   <article class="onsite-category insitools-category">
    <div class="onsite-category-layout">
     <div class="onsite-category-head insitools-head">
