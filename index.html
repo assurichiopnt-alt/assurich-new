@@ -270,6 +270,25 @@ body.viewing .detail{transform:none;visibility:visible;transition:transform .75s
 .detail-in{margin:0 auto;width:100%;max-width:1240px;padding:12px 28px 48px}
 .detail-in:has(.feature.about){max-width:none;width:100%;padding:0 28px 28px}
 .detail-in:has(.robot-catalog){position:relative;max-width:none;width:100%;padding:0 28px 28px}
+.in-sec{border:1px solid color-mix(in srgb,var(--acc,#e3141f) 40%,#24365c);border-radius:24px;overflow:hidden;background:radial-gradient(ellipse at 85% 0%,rgba(227,20,31,.18),transparent 55%),linear-gradient(160deg,#101a33,#070d1d 70%)}
+.in-top{display:grid;grid-template-columns:1.05fr 1fr;gap:26px;align-items:center;padding:24px 26px 8px}
+.in-copy{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.in-logo{width:min(260px,70%);height:auto;border-radius:10px}
+.in-copy h3{font-size:clamp(20px,1.9vw,28px);line-height:1.2;margin:0}
+.in-copy p{color:#aab5cc;font-size:15px;line-height:1.6;margin:0;max-width:560px}
+.in-copy .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.in-photo{margin:0;position:relative;border-radius:18px;overflow:hidden;aspect-ratio:16/9;border:1px solid #2b3f6b}
+.in-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.in-photo figcaption{position:absolute;left:12px;bottom:12px;background:rgba(5,12,28,.82);color:#fff;font:700 12.5px Inter,system-ui,sans-serif;padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.15)}
+.in-tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;padding:18px 22px 24px}
+.in-t{display:flex;flex-direction:column;gap:4px;text-decoration:none;border:1px solid #24365c;border-radius:16px;padding:10px;background:#0a1530;transition:transform .25s,border-color .25s,box-shadow .25s}
+.in-t:hover{transform:translateY(-3px);border-color:var(--acc,#e3141f);box-shadow:0 14px 30px -16px var(--acc,#e3141f)}
+.in-img{display:grid;place-items:center;background:#fff;border-radius:11px;height:110px;margin-bottom:6px;overflow:hidden}
+.in-img img{max-width:92%;max-height:100px;object-fit:contain}
+.in-t b{color:#fff;font:800 14.5px Inter,system-ui,sans-serif}
+.in-t small{color:#9aa6bf;font-size:12px;line-height:1.35}
+@media (max-width:1100px){.in-tiles{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.in-top{grid-template-columns:1fr}.in-tiles{grid-template-columns:repeat(2,1fr);padding:14px}.in-top{padding:18px 16px 6px}}
 .mt-hero{border:1px solid color-mix(in srgb,var(--acc,#e3141f) 40%,#24365c);border-radius:24px;overflow:hidden;margin-bottom:18px;background:linear-gradient(160deg,#0f1d3d,#081126 70%)}
 .mt-hero-copy{padding:22px 26px 6px}.mt-hero-copy h2{font-size:clamp(26px,2.8vw,42px);margin:8px 0 6px}.mt-hero-copy p{color:#aab5cc;font-size:15px}
 .mt-hero-row{display:grid;grid-template-columns:1fr 1.45fr 0.8fr;gap:14px;padding:16px 22px 22px}
@@ -1941,28 +1960,26 @@ onsite:()=>`
     <a class="uromac-item" href="marketplace.html?brand=Uromac"><b>Saws, Grinders &amp; Presses</b><span>All 77 Uromac models ▶</span></a>
    </div>
   </section>
-  <article class="onsite-category insitools-category">
-   <div class="onsite-category-layout">
-    <div class="onsite-category-head insitools-head">
-     <span class="tag" style="display:none">INSITOOLS</span>
-     <div class="onsite-brand-banner"><img src="images/insitools-banner.png" alt="INSITOOLS Portable Machining &amp; Welding Solutions"></div>
+  <section class="in-sec">
+   <div class="in-top">
+    <div class="in-copy">
+     <span class="tag">ON-SITE MACHINING · INSITOOLS</span>
+     <img class="in-logo" src="images/insitools/insitools-logo.webp" alt="INSITOOLS" width="314" height="98">
+     <h3>Portable machining &amp; welding — precision delivered on site</h3>
+     <p>Insitools machines go to your equipment, so excavators, ships, pipelines and plant don't need to be dismantled or transported. Buy the machine, or let our field team do the job with service and rental.</p>
+     <div class="btns"><a class="btn red" href="marketplace.html?brand=Insitools">Explore Insitools products →</a><a class="btn ghost" href="https://insitools.com/service-rent.html" target="_blank" rel="noopener">On-site service &amp; rent</a></div>
     </div>
-    <div class="onsite-category-content">
-     <div class="onsite-link-grid">
-      <a class="onsite-link-card" href="marketplace.html?brand=Insitools">
-       <span class="n">01 · EQUIPMENT</span>
-       <h3>Products</h3>
-       <span class="go">Explore products ▶</span>
-      </a>
-      <a class="onsite-link-card" href="https://insitools.com/service-rent.html" target="_blank" rel="noopener">
-       <span class="n">02 · FIELD SUPPORT</span>
-       <h3>On-Site Service</h3>
-       <span class="go">Service &amp; rent ▶</span>
-      </a>
-     </div>
-    </div>
+    <figure class="in-photo"><img src="images/insitools/line-boring-on-site.webp" alt="Insitools portable line boring on site" loading="lazy"><figcaption>Line boring on site — no dismantling</figcaption></figure>
    </div>
-  </article>
+   <div class="in-tiles">
+     <a class="in-t" href="marketplace.html?brand=Insitools&amp;q=line%20boring"><span class="in-img"><img src="assets/products/insitools-pb300-super/thumb.webp" alt="Insitools line boring machine" loading="lazy"></span><b>Line Boring</b><small>Excavator pins, engine blocks, stern tubes</small></a>
+     <a class="in-t" href="marketplace.html?brand=Insitools&amp;q=bore%20welder"><span class="in-img"><img src="assets/products/insitools-bw350-automated-bore-welder/thumb.webp" alt="Insitools bore welding machine" loading="lazy"></span><b>Bore Welding</b><small>Build up worn bores before boring</small></a>
+     <a class="in-t" href="marketplace.html?brand=Insitools&amp;q=flange%20facer"><span class="in-img"><img src="assets/products/insitools-flange-facer-pff-150-610/thumb.webp" alt="Insitools flange facing machine" loading="lazy"></span><b>Flange Facing</b><small>Re-face flanges and seal faces on site</small></a>
+     <a class="in-t" href="marketplace.html?brand=Insitools&amp;q=pipe%20cutters"><span class="in-img"><img src="assets/products/insitools-clamshell-pipe-cutters-cp-20/thumb.webp" alt="Insitools pipe cutting machine" loading="lazy"></span><b>Pipe Cutting</b><small>Cold cut and bevel pipe in one setup</small></a>
+     <a class="in-t" href="marketplace.html?brand=Insitools&amp;q=bevel"><span class="in-img"><img src="assets/products/insitools-portable-plate-bevel-machine/thumb.webp" alt="Insitools plate beveling machine" loading="lazy"></span><b>Plate Beveling</b><small>Weld-prep bevels on plate edges</small></a>
+     <a class="in-t" href="marketplace.html?brand=Insitools&amp;q=gantry%20milling"><span class="in-img"><img src="assets/products/insitools-gantry-milling-machine-gm-2000/thumb.webp" alt="Insitools gantry milling machine" loading="lazy"></span><b>Gantry Milling</b><small>Mill large bases and foundations</small></a>
+   </div>
+  </section>
  </div>`,
 
 valves:()=>`
