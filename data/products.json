@@ -3484,7 +3484,7 @@
     "model": "CA45T010-300",
     "group": "Industrial Parts",
     "category": "Dust Collector",
-    "description": "Dust collertor application, in particular for reverse pulse jet fiter cleaning and its variations including bag filters, cartridge The product has a remote solenoid valve.",
+    "description": "Dust collector application, in particular for reverse pulse jet filter cleaning and its variations including bag filters and cartridges. The product has a remote solenoid valve.",
     "details": [],
     "image": "assets/products/goyen-ca45t010-300/thumb.webp",
     "images": [
@@ -3730,7 +3730,7 @@
       "Min distance from bed to centerline": "450-650mm",
       "Max distance from bed to centerline": "650-850mm",
       "Variable spindle speed": "100-600mm/min",
-      "Continuos automatic feed": "0-80mm/min"
+      "Continuous automatic feed": "0-80mm/min"
     },
     "promo": "",
     "seller": "official",
@@ -3937,7 +3937,7 @@
       "Model": "RUA3600",
       "Height centers": "from 270 to 300mm",
       "Swing over table": "from 500 to 540mm",
-      "Max lenght of external grinding": "from 600 to 4000mm",
+      "Max length of external grinding": "from 600 to 4000mm",
       "Max diameter of grinding wheel": "from 508 to 760mm",
       "Width of grinding wheel": "from 10 to 100mm"
     },
@@ -3954,7 +3954,7 @@
     "model": "CG260",
     "group": "Engine Rebuilding",
     "category": "Engine Rebuilding Equipment",
-    "description": "Four indexing locations on the head stock with the air operated index pins make it faster to dial in the crankshaft properly. Easily adjusted outboard counterweights never need to be supplemented by inboard weights. The CG260-1500 are built very heavy with widely spaced ways to assure positive alignment of the wheel head to the table. Moreover, the controls are easier to use. Precision Incremental In-Feed Lever is much easier to use than a hand wheel to achieve the precise desired journal size. The superior accuracy of this machine allows double plunge grinding precisely to the same size leaving no lap line. CG260-1500 provides longe machine life, longer grinding wheel life and greater safet",
+    "description": "Four indexing locations on the head stock with the air operated index pins make it faster to dial in the crankshaft properly. Easily adjusted outboard counterweights never need to be supplemented by inboard weights. The CG260-1500 are built very heavy with widely spaced ways to assure positive alignment of the wheel head to the table. Moreover, the controls are easier to use. Precision Incremental In-Feed Lever is much easier to use than a hand wheel to achieve the precise desired journal size. The superior accuracy of this machine allows double plunge grinding precisely to the same size leaving no lap line. CG260-1500 provides longer machine life, longer grinding wheel life and greater safet",
     "details": [
       "Electronical variable speed of the headstock",
       "Oil-hydraulic system and coolant system",
@@ -4866,7 +4866,7 @@
       "Spindle reciprocating speed (steplessly variable)": "0-20mm/min",
       "Max table inclination": "±45°",
       "Max head longitudinal travel": "1100mm",
-      "Max head trasversal travel": "105mm"
+      "Max head transversal travel": "105mm"
     },
     "promo": "",
     "seller": "official",
@@ -4903,7 +4903,7 @@
       "Spindle reciprocating speed (steplessly variable)": "0-20mm/min",
       "Max table inclination": "±45°",
       "Max head longitudinal travel": "1100mm",
-      "Max head trasversal travel": "105mm"
+      "Max head transversal travel": "105mm"
     },
     "promo": "",
     "seller": "official",
@@ -4940,7 +4940,7 @@
       "Spindle reciprocating speed (steplessly variable)": "0-20mm/min",
       "Max table inclination": "±45°",
       "Max head longitudinal travel": "1250mm",
-      "Max head trasversal travel": "105mm"
+      "Max head transversal travel": "105mm"
     },
     "promo": "",
     "seller": "official",
@@ -5020,7 +5020,7 @@
     "model": "VGX",
     "group": "Engine Rebuilding",
     "category": "Engine Rebuilding Equipment",
-    "description": "- Valve variable rotation speed - Grinding wheel variable speed - Valve headstock adjustement from 15° to 60° - Valve clamping by collet - V-support and valve stop for repeatable valve stem grinding - Coolant system",
+    "description": "- Valve variable rotation speed - Grinding wheel variable speed - Valve headstock adjustment from 15° to 60° - Valve clamping by collet - V-support and valve stop for repeatable valve stem grinding - Coolant system",
     "details": [],
     "image": "assets/products/az-spa-vgx/thumb.webp",
     "images": [
@@ -6708,7 +6708,7 @@
       "Supporting spindle with strong high load tapered bearing",
       "The spindle can be locked and the head can be elevated and lowered electronically",
       "Adjustment of workbench gap insert",
-      "Limited postion of workbench is adjustable",
+      "Limited position of workbench is adjustable",
       "Gear gearbox drive",
       "Accurate positioning, strong rigidity and high cutting force"
     ],
@@ -7049,7 +7049,7 @@
       "Supporting spindle of tapered roller bearing with high load",
       "Lockable spindle at any position",
       "Adjustment of workbench gap insert",
-      "Gear transmision, low noise"
+      "Gear transmission, low noise"
     ],
     "image": "assets/products/uromac-uz5040/thumb.webp",
     "images": [
@@ -7087,7 +7087,7 @@
       "Supporting spindle of tapered roller bearing with high load",
       "Lockable spindle at any position",
       "Adjustment of workbench gap insert",
-      "Gear transmision, low noise"
+      "Gear transmission, low noise"
     ],
     "image": "assets/products/uromac-uz5050/thumb.webp",
     "images": [
@@ -7125,7 +7125,7 @@
       "Supporting spindle of tapered roller bearing with high load",
       "Lockable spindle at any position",
       "Adjustment of workbench gap insert",
-      "Gear transmision, low noise"
+      "Gear transmission, low noise"
     ],
     "image": "assets/products/uromac-uzs30h/thumb.webp",
     "images": [
@@ -7163,7 +7163,7 @@
       "Supporting spindle of tapered roller bearing with high load",
       "Lockable spindle at any position",
       "Adjustment of workbench gap insert",
-      "Gear transmision, low noise"
+      "Gear transmission, low noise"
     ],
     "image": "assets/products/uromac-uzs40h/thumb.webp",
     "images": [
@@ -7228,7 +7228,7 @@
       "Supporting spindle of tapered roller bearing with high load",
       "Lockable spindle at any position",
       "Adjustment of workbench gap insert",
-      "Gear transmision, low noise",
+      "Gear transmission, low noise",
       "Standard Accessories :",
       "Reduction sleeves MT5/3#"
     ],
@@ -7302,7 +7302,7 @@
       "Features :",
       "No change gear in tool box",
       "The thread category complete, not only cutting metric thread and imperial thread, but also cutting diametral thread and module thread",
-      "Minimum Cross feed 0.01mm/rev; Mimimum Longitudinal feed 0.046mm/rev",
+      "Minimum Cross feed 0.01mm/rev; Minimum Longitudinal feed 0.046mm/rev",
       "Standard Accessories :",
       "Reduction sleeves MT5/3#",
       "Centers",
@@ -7483,7 +7483,7 @@
       "Spindle Speed": "36/20/11 RPM.",
       "Front Chuck": "Hammer type with replaceable rocker action jaw inserts.",
       "Rear Centering Device": "Cam action.",
-      "Oiling System": "Through die head, with intergral oil reservoir.",
+      "Oiling System": "Through die head, with integral oil reservoir.",
       "Cutter": "Capacity: 1/4”-2”(6mm-50mm) pipe",
       "Reamer": "Positive-locking, right-hand1/4”-2”(6mm-50mm)."
     },
@@ -7641,7 +7641,7 @@
       "Features :",
       "Manual metal shaper machine can turning angle of the table with horizontal and lift moving mechanism, for the planning the inclined plane, thereby expanding the scope of use",
       "Planer feed system uses a cam mechanism to adjust the feed rate. convenient to change the feeding rate",
-      "Manual metal shaper machine equipped with cutting system overload safetly agencies. Once occur careless operation, external influences or cutting overload, it will shift to self-skid, and non-destructive the machine",
+      "Manual metal shaper machine equipped with cutting system overload safety devices. Once occur careless operation, external influences or cutting overload, it will shift to self-skid, and non-destructive the machine",
       "Gap between the ram and the bed rail, the speed gear and the main sliding guide surface, will be lubricated by the pump shot oil",
       "Standard Accessories :",
       "Transmission belt",
@@ -8342,7 +8342,7 @@
   },
   {
     "id": "tecnomagnete-maxx2000",
-    "name": "Tecnomagnete Light Lifting Magent MaxX2000",
+    "name": "Tecnomagnete Light Lifting Magnet MaxX2000",
     "brand": "Tecnomagnete",
     "model": "MaxX2000",
     "group": "Material Handling",
