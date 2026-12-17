@@ -519,7 +519,7 @@ function promoCardMarkup({ product, offer, accent }, clone) {
       <span class="promo-item-brand">${escapeHTML(product.brand)} · ${escapeHTML(product.group)}</span>
       <strong class="promo-item-name">${escapeHTML(product.name)}</strong>
     </button>
-    <a class="promo-item-claim" href="${escapeHTML(quoteUrl(product, offer))}" target="_blank" rel="noopener"${clone ? ' tabindex="-1"' : ""}>Claim offer →</a>
+    <a class="promo-item-claim" href="${escapeHTML(quoteUrl(product, offer))}" target="_blank" rel="noopener"${clone ? ' tabindex="-1"' : ""}>Ask Promo Price →</a>
   </article>`;
 }
 
