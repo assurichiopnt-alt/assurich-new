@@ -20,9 +20,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/marketplace.css?v=20261215">
+  <link rel="stylesheet" href="assets/css/marketplace.css?v=20261220">
   <script src="js/ars.js?v=20261211" defer></script>
-  <script src="js/marketplace.js?v=20261217" defer></script>
+  <script src="js/marketplace.js?v=20261220" defer></script>
 </head>
 <body>
   <div class="market-watermark" aria-hidden="true">AVISION · Rev5</div>
@@ -56,6 +56,7 @@
 
   <nav class="category-nav" aria-label="Marketplace categories">
     <div class="category-chips" id="categoryChips"></div>
+    <div class="category-chips type-chips" id="typeChips" role="group" aria-label="Product types" hidden></div>
   </nav>
 
   <main class="page-shell">
@@ -66,7 +67,6 @@
           <p class="eyebrow">ASSURICH OFFERS</p>
           <h2 id="promotionsTitle">🔥 Featured Promotions</h2>
         </div>
-        <p class="countdown" hidden><span aria-hidden="true">⏳</span> <span id="promoCountdown"></span></p>
       </div>
       <div class="promo-rail" id="promoRail" aria-label="Promotion products">
         <button class="promo-arrow promo-prev" id="promoPrev" type="button" aria-label="Previous promotions">‹</button>
@@ -110,7 +110,7 @@
         <div class="empty-state" id="emptyState" hidden>
           <span class="empty-icon" aria-hidden="true">⌕</span>
           <h3 id="emptyTitle">No matching products found</h3>
-          <p>Tell us what you need and our team can help source it.</p>
+          <p id="emptyText">Tell us what you need and our team can help source it.</p>
           <div class="empty-actions">
             <a class="button button-ghost" id="sourceRequest" href="https://wa.me/6598183419" target="_blank" rel="noopener noreferrer">WhatsApp our team</a>
             <a class="button button-primary" id="emptyQuote" href="https://wa.me/6598183419" target="_blank" rel="noopener noreferrer">Get quote →</a>

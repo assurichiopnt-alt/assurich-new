@@ -3,12 +3,26 @@ const ARS_DEFAULT_RATE = 5;                         // % used when a product has
 
 /* Edit CATEGORIES and PROMOS here; add or update listings in data/products.json. */
 const CATEGORIES = {
-  "Robotics / Automation": ["AGV", "Cobot", "Manipulator", "Service Robot"],
-  "On-site Machine Tools": ["Portable (Insitu) Machines", "Machine Tools", "Tube Expanders & Maintenance Tools"],
-  "Engine Rebuilding": ["Engine Rebuilding Equipment", "Surface Technology & Coating"],
-  "Material Handling": ["Scissor Lifts", "Vacuum Lifter", "Magnet Lifter", "Drum Handling", "Battery Stacker", "Material Handling Equipment"],
+  "Robotics": ["Robot Automation", "Welding Robots", "Palletizing Robots", "Service Robots", "Healthcare Robotics"],
+  "AGV": ["Forklift AGV", "Towing AGV", "Goods-to-person AGV"],
+  "Material Handling": ["Scissor Lifts", "Vacuum Lifter", "Magnet Lifter", "Drum Handling", "Battery Stacker", "Manipulators", "Material Handling Equipment"],
+  "Engine Rebuilding Equipment": ["Engine Rebuilding Machines", "Machine Tools", "Surface Technology & Coating"],
+  "On-site Machines": ["Portable (Insitu) Machines", "Tube Expanders & Maintenance Tools"],
   "Industrial Parts": ["Dust Collector", "Shaft Rubber Coupling"],
-  "Healthcare Robotics": ["Care & Hygiene", "Mobility & Rehabilitation", "AI Humanoid Robots"]
+  "Used Machinery": ["Used Machines"]
+};
+
+/* Old category names in links that are already shared or indexed */
+const CATEGORY_ALIASES = {
+  "Robotics / Automation": "Robotics",
+  "On-site Machine Tools": "On-site Machines",
+  "Engine Rebuilding": "Engine Rebuilding Equipment",
+  "Cobot": "Robot Automation",
+  "Manipulator": "Manipulators",
+  "Service Robot": "Service Robots",
+  "Care & Hygiene": "Healthcare Robotics",
+  "Mobility & Rehabilitation": "Healthcare Robotics",
+  "AI Humanoid Robots": "Healthcare Robotics"
 };
 
 const PROMO_END = "2027-01-05T23:59:59+08:00";
@@ -133,7 +147,13 @@ function productRegions(product) {
   return regions.length ? regions : Object.keys(COUNTRIES);
 }
 
+/* "Unbranded" products show only their category */
+function productMeta(product) {
+  return product.brand === "Unbranded" ? product.category : `${product.brand} · ${product.category}`;
+}
+
 function productAlt(product) {
+  if (product.brand === "Unbranded") return `${product.name} - ${product.category}`;
   const label = product.model ? `${product.brand} ${product.model}` :
     product.name.toLowerCase().startsWith(product.brand.toLowerCase()) ? product.name : `${product.brand} ${product.name}`;
   return `${label} - ${product.category}`;
@@ -180,12 +200,8 @@ function safeExternalUrl(value) {
 
 function groupLabel(group) {
   const labels = {
-    "Robotics / Automation": "Robot A1",
-    "On-site Machine Tools": "On-Site",
-    "Engine Rebuilding": "Engine Rebuilding",
-    "Material Handling": "Material Handling",
-    "Industrial Parts": "Industrial Parts",
-    "Healthcare Robotics": "Robocare"
+    "On-site Machines": "On-Site",
+    "Engine Rebuilding Equipment": "Engine Rebuilding"
   };
   return labels[group] || group;
 }
@@ -362,7 +378,7 @@ function productCard(product) {
       ${product.promo ? `<span class="promo-ribbon">🔥 ${escapeHTML(product.promo)}</span>` : ""}
     </div>
     <div class="product-body">
-      <p class="product-meta">${escapeHTML(product.brand)} · ${escapeHTML(product.category)}</p>
+      <p class="product-meta">${escapeHTML(productMeta(product))}</p>
       <h3 class="product-title">${escapeHTML(product.name)}</h3>
       <p class="product-description${description ? "" : " is-empty"}">${escapeHTML(description || "Description coming soon")}</p>
       ${priceMarkup(product)}
@@ -415,8 +431,10 @@ function renderProducts() {
   productGrid.hidden = empty;
   if (empty) {
     productGrid.innerHTML = "";
-    document.getElementById("emptyTitle").textContent = text ? `No products found for “${text}”` : "No matching products found";
-    document.getElementById("sourceRequest").href = `https://wa.me/6598183419?text=${encodeURIComponent(text ? `Hello ASSURICH, I am looking for: ${text}` : "Hello ASSURICH, I need help finding a product.")}`;
+    const used = !text && filterState.group.has("Used Machinery");
+    document.getElementById("emptyTitle").textContent = used ? "Used machinery: ask for current stock" : text ? `No products found for “${text}”` : "No matching products found";
+    document.getElementById("emptyText").textContent = used ? "No used machines are listed online right now. Tell us the machine you need, or the one you want to sell, and our team will check." : "Tell us what you need and our team can help source it.";
+    document.getElementById("sourceRequest").href = `https://wa.me/6598183419?text=${encodeURIComponent(used ? "Hello ASSURICH, I would like to ask about used machinery." : text ? `Hello ASSURICH, I am looking for: ${text}` : "Hello ASSURICH, I need help finding a product.")}`;
     document.getElementById("emptyQuote").href = quoteUrl(text ? { name: text } : null);
     return;
   }
@@ -482,6 +500,16 @@ function renderCategoryChips() {
       chip.type === "promotions" ? promoOnly :
       filterState.group.size === 1 && filterState.group.has(chip.value);
     return `<button class="category-chip" type="button" data-chip-type="${escapeHTML(chip.type)}"${chip.value ? ` data-chip-value="${escapeHTML(chip.value)}"` : ""} aria-pressed="${active}">${escapeHTML(chip.label)}</button>`;
+  }).join("");
+  /* Second row: the types inside the chosen group */
+  const row = document.getElementById("typeChips");
+  const group = filterState.group.size === 1 ? [...filterState.group][0] :
+    filterState.group.size === 0 && filterState.category.size === 1 ? MAIN_GROUPS.find(name => CATEGORIES[name].includes([...filterState.category][0])) : "";
+  const types = group ? CATEGORIES[group].filter(type => products.some(product => product.group === group && product.category === type && inCountry(product))) : [];
+  row.hidden = types.length < 2;
+  row.innerHTML = row.hidden ? "" : [{ value: "", label: `All ${group}` }, ...types.map(type => ({ value: type, label: type }))].map(type => {
+    const active = type.value ? filterState.category.has(type.value) : filterState.category.size === 0;
+    return `<button class="category-chip type-chip" type="button" data-type-group="${escapeHTML(group)}" data-type-value="${escapeHTML(type.value)}" aria-pressed="${active}">${escapeHTML(type.label)}</button>`;
   }).join("");
 }
 
@@ -665,7 +693,7 @@ function openDetails(id) {
   content.innerHTML = `<div class="detail-layout">
     <div class="detail-visual">${detailVisual(product)}</div>
     <div class="detail-copy">
-      <p class="product-meta">${escapeHTML(product.brand)} · ${escapeHTML(product.category)}</p>
+      <p class="product-meta">${escapeHTML(productMeta(product))}</p>
       <h2 id="detailTitle">${escapeHTML(product.name)}</h2>
       ${priceMarkup(product, true)}
       <p class="${description ? "" : "is-empty"}">${escapeHTML(description || "Description coming soon")}</p>
@@ -733,11 +761,14 @@ function clearAllFilters() {
 
 function applyDeepLink() {
   const params = new URLSearchParams(window.location.search);
-  const category = params.get("cat");
+  const category = CATEGORY_ALIASES[params.get("cat")] || params.get("cat");
   const query = params.get("q");
   if (category) {
     if (MAIN_GROUPS.includes(category)) filterState.group.add(category);
-    else if (Object.values(CATEGORIES).flat().includes(category)) filterState.category.add(category);
+    else {
+      const parent = MAIN_GROUPS.find(name => CATEGORIES[name].includes(category));
+      if (parent) { filterState.group.add(parent); filterState.category.add(category); }
+    }
   }
   const brand = params.get("brand");
   if (brand) {
@@ -797,7 +828,7 @@ function renderStructuredData() {
           "@type": "Product",
           name: product.name,
           url: `${page}?product=${encodeURIComponent(product.id)}`,
-          brand: { "@type": "Brand", name: product.brand },
+          ...(product.brand === "Unbranded" ? {} : { brand: { "@type": "Brand", name: product.brand } }),
           category: `${product.group} > ${product.category}`,
           ...(product.model ? { model: product.model } : {}),
           ...(image ? { image: new URL(image, page).href } : {})
@@ -823,8 +854,9 @@ async function loadProducts() {
     updateResults();
     refreshPromos();
     renderStructuredData();
-    const linked = new URLSearchParams(window.location.search).get("product");
+    const linked = (new URLSearchParams(window.location.search).get("product") || "").replace(/^thema-/i, "manipulator-");
     if (linked && products.some(product => product.id === linked)) openDetails(linked);
+    else if (filterState.group.size || filterState.brand.size) showResults();
     updateCountdown();
     window.setInterval(updateCountdown, 60000);
     schedulePromo();
@@ -896,11 +928,33 @@ document.getElementById("categoryChips").addEventListener("click", event => {
     updateResults();
   } else {
     filterState.group.clear();
+    filterState.category.clear();
     if (!chip.getAttribute("aria-pressed").includes("true")) filterState.group.add(chip.dataset.chipValue);
     promoOnly = false;
-    filterGroups.querySelectorAll('input[data-filter-type="group"]').forEach(input => { input.checked = filterState.group.has(input.value); });
+    syncFilterChecks();
     updateResults();
+    if (filterState.group.has("Used Machinery")) showResults();
   }
+});
+
+/* Links to a category or brand land on the products, below the promotions */
+function showResults() {
+  const top = document.getElementById("resultsCount").getBoundingClientRect().top + window.scrollY;
+  const bar = document.getElementById("categoryChips").parentElement.getBoundingClientRect();
+  window.scrollTo(0, top - Math.max(150, bar.height + 130));
+}
+
+function syncFilterChecks() {
+  filterGroups.querySelectorAll('input[type="checkbox"]').forEach(input => { input.checked = filterState[input.dataset.filterType].has(input.value); });
+}
+
+document.getElementById("typeChips").addEventListener("click", event => {
+  const chip = event.target.closest(".type-chip");
+  if (!chip) return;
+  filterState.group = new Set([chip.dataset.typeGroup]);
+  filterState.category = new Set(chip.dataset.typeValue ? [chip.dataset.typeValue] : []);
+  syncFilterChecks();
+  updateResults();
 });
 
 /* A photo that fails to load falls back to the brand logo or placeholder */

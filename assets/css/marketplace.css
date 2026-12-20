@@ -51,6 +51,10 @@ h1, h2, h3 { font-family: Archivo, Inter, sans-serif; letter-spacing: -.025em; }
 .category-nav { border-bottom: 1px solid rgba(50, 72, 111, .36); background: #050b1a; }
 .category-chips { display: flex; width: min(100% - 40px, 1440px); gap: 9px; margin: 0 auto; padding: 12px 0; overflow-x: auto; scrollbar-width: none; }
 .category-chips::-webkit-scrollbar { display: none; }
+.type-chips { padding-top: 0; }
+.type-chips[hidden] { display: none; }
+.type-chips .category-chip { padding: 6px 12px; background: transparent; font-weight: 500; }
+.type-chips .category-chip[aria-pressed="true"] { border-color: #45b7ff; background: rgba(69, 183, 255, .14); }
 .category-chip { flex: 0 0 auto; padding: 8px 14px; border: 1px solid #243556; border-radius: 999px; background: #0a1429; color: #c5cfe3; cursor: pointer; font-size: 12px; font-weight: 600; transition: .18s; }
 .category-chip:hover, .category-chip[aria-pressed="true"] { border-color: rgba(227, 20, 31, .72); background: rgba(227, 20, 31, .14); color: #fff; }
 .category-chip[data-category="promotions"] { border-color: rgba(227, 20, 31, .4); }

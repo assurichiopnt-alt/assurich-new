@@ -91,6 +91,8 @@
   display: block; padding: 10px 14px; border-radius: 8px;
   color: var(--ah-muted); text-decoration: none; font-size: 15px;
 }
+.ah-drop .ah-sub a { padding: 6px 14px 6px 30px; font-size: 13.5px; }
+.ah-drop .ah-sub a::before { content: "–"; margin-left: -14px; padding-right: 7px; opacity: .6; }
 .ah-drop a:hover, .ah-drop a:focus-visible { background: rgba(26, 107, 255, .22); color: #fff; outline: none; }
 
 /* ---------- Actions ---------- */

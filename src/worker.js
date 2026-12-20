@@ -67,7 +67,7 @@ COMPANY KNOWLEDGE (use these facts to answer questions about the company; do not
   Insitools is ASSURICH's own brand of on-site / portable machining tools (website insitools.com).
 - Product areas and brands on this website:
   - Robotics and automation: IIMT cobots (CI series) and service robots, CRP and GSK industrial robots, GZCR palletizing robots,
-    JATEN AGVs (autonomous forklifts and mobile robots), THEMA. More robotics info: robota1.com.
+    JATEN AGVs (autonomous forklifts and mobile robots). More robotics info: robota1.com.
   - On-site / portable machining: Insitools (line boring incl. PB-300 Super, bore welding, flange facing, gantry milling,
     pipe cutting, valve grinding, hydraulic tools; rental available), plus Uromac workshop machines, LarsLap, Sugino.
   - Material handling and lifting: EdmoLift (scissor lift tables, work positioners, lift trolleys, goods lifts), Fezer vacuum lifters
@@ -180,7 +180,7 @@ async function loadCatalog(env, origin) {
     const legacy = String(p.source_url || "").match(/\/(\d+)-[^/]+\.html$/);
     return {
       legacy: legacy ? legacy[1] : "",
-      id: p.id, name: p.name, brand: p.brand, model: p.model, group: p.group, category: p.category,
+      id: p.id, name: p.name, brand: p.brand === "Unbranded" ? "" : p.brand, model: p.model, group: p.group, category: p.category,
       summary: (p.description || details).slice(0, 300), specs: specs.slice(0, 300), text,
       image: String(p.image || "")
     };
@@ -505,6 +505,8 @@ async function productPage(request, env, url) {
   const p = catalog.find((item) => item.id === id);
   // Axis is no longer sold: send old Axis product links to our own Insitools range
   if (!p && /^axis-/i.test(id)) return Response.redirect(`${url.origin}/marketplace?brand=Insitools`, 301);
+  // THEMA brand removed: the manipulators are now listed without a brand
+  if (!p && /^thema-/i.test(id)) return Response.redirect(`${url.origin}/marketplace?product=${encodeURIComponent(id.replace(/^thema-/i, "manipulator-"))}`, 301);
   if (!p) return page;
   const base = siteOrigin(url);
   const link = `${base}/marketplace?product=${encodeURIComponent(p.id)}`;
@@ -515,7 +517,7 @@ async function productPage(request, env, url) {
   const image = p.image ? `${base}/${p.image.replace(/^\/+/, "")}` : `${base}/images/og-marketplace.jpg`;
   const schema = {
     "@context": "https://schema.org", "@type": "Product",
-    name: p.name, brand: { "@type": "Brand", name: p.brand }, model: p.model || undefined,
+    name: p.name, brand: p.brand ? { "@type": "Brand", name: p.brand } : undefined, model: p.model || undefined,
     category: p.category, description: desc, image, url: link,
     seller: { "@type": "Organization", name: "ASSURICH Industries Pte Ltd", url: base }
   };
