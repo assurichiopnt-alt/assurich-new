@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ASSURICH 3D Showroom – Cobots, Welding Robots &amp; Machine Tools</title>
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://www.assurich.com/">
+<meta name="claude:search" content="A bright studio homepage concept for an industrial equipment supplier in one colour theme: on desktop six pillar cards float on a curved 3D wall over a glowing pedestal; on phones a glowing orb on a pedestal leads a scroll story where real product photos rise onto the stage. Both end in a product highlights gallery. Similar to a scroll-driven 3D product story or storytelling landing page.">
+<style>
+@font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Manrope;src:url(fonts/manrope-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:Manrope;src:url(fonts/manrope-latin-800-normal.woff2) format("woff2");font-weight:800}
+:root{--cx:62%;--bg:#0c0d10;--ink:#f3f1ec;--mute:rgba(243,241,236,.62);--acc:#04aeee;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+
+<style>
+/* ===== LIGHT THEME (C+ light) ===== */
+:root{--bg:#f3f4f7;--ink:#0e1a33;--mute:rgba(14,26,51,.62);--acc:#04aeee;--line:rgba(14,26,51,.12)}
+body{background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(180deg,rgba(243,244,247,.95),rgba(243,244,247,0))}
+.logo{filter:none;background:#0e1a33;border-radius:10px;padding:4px 10px}
+.dd{background:#fff;box-shadow:0 18px 40px rgba(14,26,51,.14)}.dd a:hover{background:#f1f3f7}
+.enq,.b1,.bmore,.ars{color:#fff}
+.room{background:
+ radial-gradient(60% 55% at var(--cx) 28%,#ffffff,rgba(255,255,255,0) 70%),
+ radial-gradient(90% 45% at 50% 100%,#e3e6ec,transparent 70%),
+ linear-gradient(180deg,#eef0f4 0%,#f7f8fa 55%,#e9ecf1 100%)!important}
+.room:before{background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(255,255,255,0) 85%)!important;opacity:.9}
+.lamp{background:#fff;box-shadow:0 0 40px 14px rgba(255,255,255,.9),0 0 0 1px rgba(14,26,51,.08)}
+.ped,.deskB .bped{background:radial-gradient(ellipse at 50% 40%,#ffffff,#dfe3ea 72%)!important;box-shadow:0 30px 50px rgba(14,26,51,.18),inset 0 -6px 12px rgba(14,26,51,.06)!important}
+.ped:after,.deskB .bped:after{opacity:.75;box-shadow:0 0 18px rgba(4,174,238,.55)!important}
+.orb{box-shadow:0 0 50px 12px rgba(4,174,238,.45),0 0 120px 30px rgba(4,174,238,.18)}
+.p{filter:drop-shadow(0 24px 20px rgba(14,26,51,.25))}
+.scr,.bcard,.g{background:#fff;box-shadow:0 18px 40px rgba(14,26,51,.12)}
+.scr b,.bcard b,.g b{color:var(--ink)}
+.bcard .pic,.g .im{background:radial-gradient(circle at 50% 62%,#ffffff,#eceff4 75%)}
+.bcard .pic img,.g .im img{filter:drop-shadow(0 14px 12px rgba(14,26,51,.22))}
+.bcard .pic.ab{background:radial-gradient(circle at 50% 40%,#13254c,#0e1a33 75%)}.bcard .pic.ab .n,.bcard .pic.ab .n b{color:#fff}
+.bcard.on{box-shadow:0 30px 60px rgba(14,26,51,.18),0 0 0 2px var(--acc)}
+.bcap{background:rgba(255,255,255,.85);box-shadow:0 18px 40px rgba(14,26,51,.12)}
+.bnums button.on{color:#fff}
+.gallery{background:linear-gradient(180deg,#f3f4f7,#e9ecf1)}
+.msg{background:rgba(255,255,255,.8)}
+.bubble{background:#0e1a33;color:#fff}.bubble b{color:#7fd6f7}
+.aibtn{background:#fff}
+.certs img{box-shadow:0 2px 8px rgba(14,26,51,.12)}
+.dots button i{background:rgba(14,26,51,.2)}
+.icon{border-color:var(--line)}
+.stamp{color:rgba(14,26,51,.3)}
+.copy h1,.copy h2,.bintro h1{color:var(--ink)}
+</style>
+</head>
+<body>
+
+<style>
+header{position:fixed;top:0;left:0;right:0;height:72px;display:flex;align-items:center;gap:24px;padding:0 clamp(16px,3.4vw,48px);z-index:40;background:linear-gradient(180deg,rgba(12,13,16,.9),rgba(12,13,16,0))}
+.logo{height:44px}
+nav{display:flex;gap:2px;margin-left:auto}
+.item{position:relative}
+.item>a,.item>button{display:flex;align-items:center;gap:5px;height:38px;padding:0 12px;border-radius:8px;font-weight:500;font-size:14px;color:var(--mute)}
+.item>a:hover,.item>button:hover,.item.on>a{color:var(--ink)}
+.item .hot{color:var(--acc)}.item svg{width:12px;height:12px}
+.dd{position:absolute;top:42px;left:0;min-width:230px;padding:8px;border-radius:12px;background:#15171c;border:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.5);opacity:0;visibility:hidden;transform:translateY(6px);transition:.18s}
+.item:hover .dd,.item:focus-within .dd{opacity:1;visibility:visible;transform:none}
+.dd a{display:block;padding:9px 12px;border-radius:8px;font-size:14px;color:var(--mute)}.dd a:hover{background:rgba(255,255,255,.06);color:var(--ink)}
+.tools{display:flex;gap:10px;align-items:center}
+.icon{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line)}
+.enq{height:40px;padding:0 18px;border-radius:999px;background:var(--acc);color:#121212;font-weight:600;font-size:14px;display:flex;align-items:center;gap:6px}
+.burger,.shop{display:none}
+.certs{position:fixed;right:clamp(16px,3.4vw,48px);top:84px;display:flex;gap:8px;z-index:30}
+.certs img{height:28px;background:#fff;border-radius:6px;padding:3px 7px}
+</style>
+<header>
+ <a href="#top"><img class="logo" src="img/logo-color.png" alt="ASSURICH Industries Pte Ltd – Home"></a>
+ <nav aria-label="Main">
+  <div class="item on"><a href="#top">Home</a></div>
+  <div class="item"><button>About Us <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+   <div class="dd"><a href="#">Company Profile</a><a href="#">43 Years of History</a><a href="#">ASEAN Service Network</a><a href="#">Brand Partners</a><a href="#">FAQ</a></div></div>
+  <div class="item"><button>Products <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+   <div class="dd"><a href="#">Robotics Automation</a><a href="#">Cobot Welding Robot</a><a href="#">Engine Rebuild Equipment</a><a href="#">Machine Tools / On-site Machine</a><a href="#">Healthcare Robotics</a><a href="#">Pumps, Valves &amp; Couplings</a><a href="#">All Products</a></div></div>
+  <div class="item"><a class="hot" href="../marketplace.html">Marketplace</a></div>
+  <div class="item"><button>Support <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+   <div class="dd"><a href="#">Technical Support</a><a href="#">After-Sales Service</a><a href="#">Catalogs &amp; Downloads</a></div></div>
+  <div class="item"><a href="#">Contact Us</a></div>
+ </nav>
+ <div class="tools">
+  <button class="icon" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+  <a class="icon shop" href="../marketplace.html" aria-label="Browse the ASSURICH Marketplace"><svg viewBox="0 0 24 24"><path d="M3 10h18l-1.6-6H4.6zM5 10v10h14V10M9 20v-6h6v6"/></svg></a>
+  <a class="enq" href="#">Enquiry <svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></a>
+  <button class="icon burger" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+<div class="certs" aria-label="ISO 9001 and BizSAFE certifications"><img src="img/iso.png" alt="ISO 9001"><img src="img/bizsafe.png" alt="bizSAFE Level 4"></div>
+
+<style>
+.track{position:relative}
+.stage{position:sticky;top:0;height:100vh;overflow:hidden}
+.room{position:absolute;inset:0;background:
+ radial-gradient(60% 55% at 50% 30%,rgba(255,255,255,.07),transparent 70%),
+ radial-gradient(90% 40% at 50% 100%,#1b1c21,transparent 70%),
+ linear-gradient(180deg,#0b0c0f 0%,#121318 55%,#0d0e11 100%)}
+.room:before{content:"";position:absolute;left:var(--cx);top:0;width:44vw;height:70vh;transform:translateX(-50%);background:linear-gradient(180deg,rgba(255,255,255,.10),transparent 85%);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%);filter:blur(10px)}
+.lamp{position:absolute;left:var(--cx);top:76px;width:180px;height:10px;transform:translateX(-50%);border-radius:50%;background:#fff;box-shadow:0 0 40px 12px rgba(255,255,255,.35)}
+.floor{position:absolute;left:0;right:0;bottom:0;height:38vh;background:linear-gradient(180deg,transparent,rgba(255,255,255,.02));transform-origin:bottom;opacity:.9}
+.ped{position:absolute;left:var(--cx);bottom:16vh;width:min(46vw,620px);aspect-ratio:4/1;transform:translateX(-50%);border-radius:50%;
+ background:radial-gradient(ellipse at 50% 40%,#2a2c33,#15161a 70%);box-shadow:0 30px 60px rgba(0,0,0,.6),inset 0 4px 0 rgba(255,255,255,.05)}
+.ped:after{content:"";position:absolute;inset:6% 8%;border-radius:50%;border:2px solid var(--acc);opacity:.55;box-shadow:0 0 24px var(--acc),inset 0 0 24px rgba(4,174,238,.35)}
+.orb{position:absolute;left:var(--cx);bottom:calc(16vh + min(46vw,620px)/8);width:120px;height:120px;transform:translate(-50%,0);border-radius:50%;
+ background:radial-gradient(circle at 40% 35%,#dff6ff,#04aeee 38%,#0077b3 70%,#003355);box-shadow:0 0 60px 18px rgba(4,174,238,.55),0 0 160px 40px rgba(4,174,238,.25);transition:opacity .6s,transform .8s}
+.orb:after{content:"";position:absolute;inset:-14px;border-radius:50%;border:1px solid rgba(4,174,238,.5);animation:spin 9s linear infinite;border-style:dashed}
+@keyframes spin{to{transform:rotate(360deg)}}
+.scene{position:absolute;inset:0;pointer-events:none;transform-origin:var(--cx) calc(100% - 16vh)}
+.p{position:absolute;bottom:calc(16vh + min(46vw,620px)/9);opacity:0;transform:translateY(60px) scale(.9);transition:opacity .7s,transform .9s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 26px 22px rgba(0,0,0,.6))}
+.scr{position:absolute;opacity:0;transform:translateY(30px) rotateY(-14deg);transition:opacity .7s .15s,transform .9s .15s cubic-bezier(.2,.8,.2,1);
+ width:190px;border-radius:12px;overflow:hidden;background:#17191e;border:1px solid var(--line);box-shadow:0 20px 40px rgba(0,0,0,.55)}
+.scr img{display:block;width:100%;height:118px;object-fit:cover}
+.scr div{padding:9px 12px;font-size:12px;color:var(--mute)}.scr b{display:block;color:var(--ink);font-size:13px}
+.scr.r{transform:translateY(30px) rotateY(14deg)}
+.scene.on .p,.scene.on .scr{opacity:1;transform:none}
+.scene.on .scr{transform:rotateY(-8deg)}.scene.on .scr.r{transform:rotateY(8deg)}
+.stage.lit .orb{opacity:.25;transform:translate(-50%,-40px) scale(.6)}
+</style>
+
+<style>
+.copy{position:absolute;left:clamp(18px,5vw,72px);bottom:clamp(90px,14vh,140px);z-index:10;max-width:520px}
+.copy small{font:600 12px Inter;letter-spacing:2px;color:var(--acc)}
+.copy h1,.copy h2{font:800 clamp(30px,3.6vw,54px)/1.04 Manrope;letter-spacing:-.8px;margin:10px 0 12px;text-transform:uppercase}
+.copy p{color:var(--mute);max-width:440px}
+.copy .btns{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.b1{height:44px;padding:0 20px;border-radius:999px;background:var(--acc);color:#121212;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.b2{height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);display:inline-flex;align-items:center}
+.feat{display:flex;gap:18px;margin-top:16px;color:var(--mute);font-size:12.5px;flex-wrap:wrap}
+.feat span:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--acc);margin-right:7px;vertical-align:middle}
+.copy>*{transition:opacity .4s,transform .5s}.copy.swap>*{opacity:0;transform:translateY(12px)}
+.dots{position:absolute;right:clamp(16px,3vw,40px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:10}
+.dots button{display:flex;align-items:center;gap:10px;justify-content:flex-end;font-size:12px;color:var(--mute)}
+.dots button i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.25);transition:.3s}
+.dots button.on{color:var(--ink)}.dots button.on i{background:var(--acc);box-shadow:0 0 10px var(--acc);transform:scale(1.3)}
+.dots button span{opacity:0;transition:.3s}.dots:hover button span,.dots button.on span{opacity:1}
+.scrollhint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:11.5px;letter-spacing:2px;color:var(--mute);z-index:10}
+.bar{position:absolute;left:0;top:0;height:2px;background:var(--acc);z-index:50}
+</style>
+
+<style>
+.deskB{--cx:50%;position:relative;height:100vh;min-height:680px;overflow:hidden;display:none}
+.deskB .room{position:absolute;inset:0}
+.deskB .bped{position:absolute;left:50%;bottom:17vh;width:min(54vw,760px);aspect-ratio:5/1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(ellipse at 50% 40%,#24262c,#131418 70%);box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.deskB .bped:after{content:"";position:absolute;inset:8% 6%;border-radius:50%;border:2px solid var(--acc);opacity:.5;box-shadow:0 0 26px var(--acc)}
+.bintro{position:absolute;left:clamp(18px,4vw,64px);top:112px;z-index:12;max-width:760px}
+.bintro small{font:600 12px Inter;letter-spacing:2px;color:var(--acc)}
+.bintro h1{font:800 clamp(26px,2.5vw,38px)/1.05 Manrope;letter-spacing:-.6px;text-transform:uppercase;margin:8px 0 8px}
+.bintro p{color:var(--mute);font-size:14px}
+.bstage{position:absolute;left:0;right:0;top:262px;height:400px;perspective:1200px;z-index:6;cursor:grab;touch-action:pan-y}
+.bstage:active{cursor:grabbing}
+.bring{position:absolute;left:50%;top:0;transform-style:preserve-3d}
+.bcard{position:absolute;left:-125px;top:0;width:250px;height:330px;border-radius:16px;overflow:hidden;background:#17191e;border:1px solid var(--line);box-shadow:0 26px 50px rgba(0,0,0,.6);user-select:none;transition:border-color .3s,box-shadow .3s}
+.bcard .pic{height:206px;display:grid;place-items:center;background:radial-gradient(circle at 50% 62%,#2b2d35,#17191e 72%)}
+.bcard .pic img{max-width:84%;max-height:86%;filter:drop-shadow(0 14px 14px rgba(0,0,0,.55));pointer-events:none}
+.bcard .pic.cover img{max-width:none;max-height:none;width:100%;height:100%;object-fit:cover;filter:none}
+.bcard .pic.ab{display:flex;flex-direction:column;gap:12px;background:radial-gradient(circle at 50% 40%,#2b2d35,#17191e 72%)}
+.bcard .pic.ab img{height:60px;filter:none}.bcard .pic.ab .n{display:flex;gap:18px;text-align:center;font-size:11px;color:var(--mute)}.bcard .pic.ab .n b{display:block;font:800 24px Manrope;color:var(--ink)}
+.bcard .t{padding:14px 16px}.bcard small{font:600 10.5px Inter;letter-spacing:1.5px;color:var(--acc)}
+.bcard b{display:block;font:700 17px/1.25 Manrope;margin-top:4px}.bcard i{display:block;font-style:normal;font-size:12px;color:var(--mute);margin-top:4px}
+.bcard.on{border-color:var(--acc);box-shadow:0 30px 70px rgba(0,0,0,.7),0 0 30px rgba(4,174,238,.25)}
+.bcap{position:absolute;left:50%;transform:translateX(-50%);bottom:26px;z-index:12;width:min(800px,58vw);display:flex;gap:18px;align-items:center;padding:16px 20px;border-radius:16px;background:rgba(20,21,26,.82);border:1px solid var(--line);backdrop-filter:blur(12px)}
+.bcap .tt{flex:1}.bcap small{font:600 11px Inter;letter-spacing:1.6px;color:var(--acc)}
+.bcap h2{font:700 21px Manrope;margin:2px 0}.bcap p{font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:400px}
+.brow{display:flex;align-items:center;gap:8px;margin-top:10px}
+.bmore{height:38px;padding:0 16px;border-radius:999px;background:var(--acc);color:#121212;font-weight:600;font-size:13.5px;display:flex;align-items:center;gap:6px}
+.bnums{display:flex;gap:5px;margin-left:6px}
+.bnums button,.barr{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);font-size:12px;display:grid;place-items:center;color:var(--mute)}
+.bnums button.on{background:var(--acc);color:#121212;border-color:var(--acc)}
+.bfeat{display:flex;gap:4px;border-left:1px solid var(--line);padding-left:18px}
+.bfeat div{width:86px;text-align:center;font-size:11.5px;color:var(--mute)}
+.bfeat i{width:40px;height:40px;margin:0 auto 6px;border-radius:50%;border:1px solid rgba(4,174,238,.5);display:grid;place-items:center;color:var(--acc)}
+@media (min-width:901px){.deskB{display:block}.track{display:none}.grp{bottom:auto;top:calc(100vh - 0px);display:none}.scrollhint{display:none}}
+</style>
+<section class="deskB" aria-label="Explore the six ASSURICH pillars">
+ <div class="room"></div><div class="lamp"></div><div class="bped"></div>
+ <div class="bintro"><small>ASSURICH · SINCE 1983</small><h1>Cobots, welding robots &amp; machine tools</h1>
+  <p>Industrial equipment supplier in Singapore &amp; ASEAN — Assurich Industries (SG) · Averich Engineering (MY) · Assurich Robotics</p></div>
+ <div class="bstage" id="bstage"><div class="bring" id="bring"></div></div>
+ <model-viewer id="m3d" aria-label="3D product preview" disable-zoom disable-pan disable-tap interaction-prompt="none" auto-rotate auto-rotate-delay="0" rotation-per-second="22deg" shadow-intensity="1" shadow-softness="0.9" exposure="1.05" camera-orbit="-25deg 78deg 105%" field-of-view="26deg" loading="eager"></model-viewer><div id="m3name" aria-live="polite"></div>
+ <div class="bcap"><div class="tt"><small id="bTag"></small><h2 id="bTitle"></h2><p id="bText"></p>
+  <div class="brow"><a class="bmore" href="#">Explore More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   <button class="barr" id="bprev" aria-label="Previous pillar"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+   <div class="bnums" id="bnums"></div>
+   <button class="barr" id="bnext" aria-label="Next pillar"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div></div>
+  <div class="bfeat" id="bfeat"></div></div>
+</section>
+
+<div class="track" id="top">
+ <div class="stage" id="stage"><div class="mpost" id="mpost"><img src="img/pillar-01-robotics.webp" alt="" data-k="1"><img src="img/pillar-02-engine.webp" alt="" data-k="2"><img src="img/pillar-03-machine.webp" alt="" data-k="3"><img src="img/pillar-04-flow.webp" alt="" data-k="4"><img src="img/pillar-05-robocare.webp" alt="" data-k="5"><img src="img/pillar-06-about.webp" alt="" data-k="0"></div>
+  <div class="room"></div><div class="lamp"></div><div class="floor"></div>
+  <div class="ped"></div><div class="orb"></div>
+  <div id="scenes"></div>
+  <div class="copy" id="copy"></div>
+  <div class="dots" id="dots" aria-label="Choose a pillar"></div>
+  <div class="scrollhint" id="hint">SCROLL TO EXPLORE ↓</div>
+  <div class="bar" id="bar"></div>
+ </div>
+</div>
+
+<style>
+.gallery{position:relative;padding:110px clamp(18px,5vw,72px) 140px;background:linear-gradient(180deg,#0d0e11,#121318)}
+.gallery small{font:600 12px Inter;letter-spacing:2px;color:var(--acc)}
+.gallery h2{font:800 clamp(28px,3vw,44px)/1.05 Manrope;text-transform:uppercase;margin:10px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;max-width:1240px}
+.g{border-radius:14px;overflow:hidden;background:#17191e;border:1px solid var(--line);transition:transform .3s,border-color .3s}
+.g:hover{transform:translateY(-4px);border-color:rgba(4,174,238,.6)}
+.g .im{height:170px;display:grid;place-items:center;background:radial-gradient(circle at 50% 60%,#262830,#17191e 70%)}
+.g .im img{max-width:82%;max-height:84%;filter:drop-shadow(0 12px 12px rgba(0,0,0,.5))}
+.g div:last-child{padding:12px 14px}.g small{font-size:10.5px;letter-spacing:1.5px}.g b{display:block;font:700 15px Manrope;margin-top:3px}
+.more{margin-top:26px}
+</style>
+
+
+<style>
+.ars{position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:45;display:flex;align-items:center;gap:8px;height:50px;padding:0 14px 0 12px;border-radius:0 999px 999px 0;background:var(--acc);color:#121212;font-weight:600;font-size:13px;width:50px;overflow:hidden;white-space:nowrap;transition:width .25s}
+.ars span{opacity:0;transition:opacity .2s}.ars:hover{width:200px}.ars:hover span{opacity:1}.ars svg{width:24px;height:24px;flex:none}
+.ai{position:fixed;right:clamp(16px,3vw,40px);bottom:86px;z-index:45;display:flex;align-items:flex-end;gap:10px}
+.bubble{background:#f3f1ec;color:#141414;border-radius:14px 14px 4px 14px;padding:10px 14px;font-size:13px;max-width:220px}
+.bubble b{color:#d6283a}
+.aibtn{width:52px;height:52px;border-radius:50%;background:#17191e;border:2px solid var(--acc);display:grid;place-items:center;position:relative;flex:none}
+.aibtn svg{width:24px;height:24px;color:var(--acc)}
+.aibtn em{position:absolute;top:-5px;right:-5px;font:700 10px Inter;font-style:normal;background:var(--acc);color:#121212;border-radius:6px;padding:1px 5px}
+.wa{position:fixed;right:clamp(16px,3vw,40px);bottom:22px;z-index:45;height:50px;padding:0 18px 0 14px;border-radius:999px;background:#1fa855;display:flex;align-items:center;gap:8px;font-weight:600}
+.wa svg{width:22px;height:22px}
+.msg{position:fixed;left:50%;top:80px;transform:translateX(-50%);z-index:30;font-size:12.5px;color:var(--mute);padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(20,21,26,.7);backdrop-filter:blur(8px);white-space:nowrap}
+.msg b{color:var(--acc)}.msg a{color:var(--ink);text-decoration:underline}
+.grp{position:fixed;left:clamp(18px,5vw,72px);bottom:22px;z-index:30;font-size:11px;color:rgba(243,241,236,.45)}
+.stamp{position:fixed;left:50%;transform:translateX(-50%);bottom:4px;font:600 9px Inter;letter-spacing:1px;color:rgba(255,255,255,.25);z-index:46}
+</style>
+<a class="ars" href="#" aria-label="ARS – ASSURICH Referrer Scheme: refer and earn"><svg viewBox="0 0 24 24"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg><span>ARS · Refer &amp; Earn</span></a>
+<div class="msg" aria-label="Message from ASSURICH"><b>NEW</b> · Browse 450+ industrial products in our <a href="../marketplace.html">Marketplace</a></div>
+<div class="ai"><div class="bubble"><b>Hi there!</b> I’m ASSURICH’s AI assistant. Need a product or a quote?</div>
+ <button class="aibtn" aria-label="Open AI customer support"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16h5"/></svg><em>AI</em></button></div>
+<a class="wa" href="#" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1-1 2 .8c-.3 1.3-1.3 2-2.5 1.9C10.6 15.4 8.6 13.4 8.3 10c0-1.2.6-2.2 1.9-2.5l.8 2z"/></svg>WhatsApp</a>
+<div class="grp" aria-label="ASSURICH GROUP companies">ASSURICH GROUP: Assurich Industries (SG) · Averich Engineering (MY) · Assurich Robotics</div>
+<div class="stamp">AVISION · Concept C+ navy/sky · desktop B / mobile C · Rev21</div>
+
+<style>
+@media (max-width:900px){
+ :root{--cx:50%}
+ nav,.msg,.bubble,.grp,.dots span,.tools .icon[aria-label=Search]{display:none}
+ .burger,.shop{display:grid}.shop{color:var(--acc);border-color:rgba(4,174,238,.6)}
+ .logo{height:38px}.enq{height:36px;padding:0 14px;font-size:13px}
+ .certs{top:78px}.certs img{height:22px}
+ .ped{width:80vw;bottom:52vh}.orb{bottom:calc(52vh + 80vw/8);width:80px;height:80px}
+ .scene{transform:translateY(-36vh) scale(.42);transform-origin:50% calc(100% - 16vh)}
+ .scene .p{bottom:calc(16vh + 620px/9)}
+ .scr{width:230px}
+ .copy h1,.copy h2{font-size:28px}
+ .copy{left:18px;right:18px;bottom:96px}.copy p{font-size:14px}
+ .dots{right:10px}
+ .ai{bottom:16px;right:84px}.aibtn{width:50px;height:50px}
+ .wa{bottom:16px;right:16px;width:50px;padding:0;justify-content:center;font-size:0}
+ .ars{top:auto;bottom:16px;transform:none;left:16px;border-radius:999px}
+ .scrollhint{display:none}
+}
+</style>
+
+<script>
+{
+const S=[
+ {tag:'ASSURICH · SINCE 1983 · ABOUT US',h:'43 years. Six countries. One partner.',p:'Headquartered in Singapore, with offices in Malaysia, Indonesia, Vietnam, Thailand and the Philippines.',feat:['Assurich Industries (SG)','Averich Engineering (MY)','Assurich Robotics'],dot:'About',about:true,intro:true,items:[['p','about-cut','left:calc(var(--cx) - 340px);width:680px;height:auto']]},
+ {tag:'STEP 01 · ASSURICH ROBOTICS',h:'We automate your production line',p:'Robotics, collaborative automation and material handling for smarter production.',feat:['Welding cobots','AGV logistics','Local integration'],dot:'Robotics',
+  items:[['p','crp-rh14-06-w','left:calc(var(--cx) - 150px);height:46vh'],['p','gsk-rb08a3','left:calc(var(--cx) - 360px);height:34vh'],['p','jaten-ln1400-mb1416-jts','left:calc(var(--cx) + 110px);height:30vh']]},
+ {tag:'STEP 02 · ENGINE REBUILDING',h:'Complete engine rebuilding workshops',p:'Precision equipment and trusted brands for complete engine rebuilding workshops.',feat:['Precision machining','Proven OEM brands','Training &amp; service'],dot:'Engine',
+  items:[['p','rottler-h85ax','left:calc(var(--cx) - 160px);height:44vh'],['p','az-spa-cg270','left:calc(var(--cx) - 330px);height:16vh'],['p','larslap-model-c','left:calc(var(--cx) + 170px);height:34vh']]},
+ {tag:'STEP 03 · MACHINE TOOLS / ON-SITE',h:'We bring the workshop to your site',p:'CNC machining centres, lathes and drills for your workshop — plus portable machining on site with Insitools, our OEM brand.',feat:['Line boring','Flange facing','Fast response'],dot:'On-site',
+  items:[['p','insitools-pff2000','left:calc(var(--cx) - 230px);height:42vh']]},
+ {tag:'STEP 04 · PUMPS · VALVES · COUPLINGS',h:'Reliable flow control, genuine parts',p:'Pumps, valves and couplings with practical solutions for industrial flow control.',feat:['Pumps &amp; valves','Genuine brands','Spare parts supply'],dot:'Valves',
+  items:[['p','flender-rupex','left:calc(var(--cx) - 200px);height:30vh'],['p','goyen-ca45dd010-300','left:calc(var(--cx) + 150px);height:26vh']]},
+ {tag:'STEP 05 · ROBOCARE',h:'Healthcare robotics that support care',p:'Thoughtful healthcare robotics that support responsive care and daily operations.',feat:['Elderly care','Safety first','Smart monitoring'],dot:'Robocare',
+  items:[['p','robocare-iman-humanoid','left:calc(var(--cx) - 300px);width:600px;height:auto;border-radius:28px;box-shadow:0 30px 60px rgba(11,42,99,.2)']]},
+];
+const G=[['Robotics','CRP RH14 welding robot','crp-rh14-06-w'],['Robotics','GSK RB08 robot','gsk-rb08a3'],['AGV','Jaten LN1400 stacker','jaten-ln1400-mb1416-jts'],['Lifting','EdmoLift TL 2000','edmolift-tl-2000'],
+ ['Engine Rebuilding','Rottler H85AX','rottler-h85ax'],['Engine Rebuilding','AZ Spa CG270','az-spa-cg270'],['On-site','Insitools PB-300 Super','insitools-pb300-super'],['Couplings','Flender RUPEX','flender-rupex']];
+const scenes=document.getElementById('scenes'),copy=document.getElementById('copy'),dots=document.getElementById('dots'),stage=document.getElementById('stage');
+scenes.innerHTML=S.map(s=>`<div class="scene">${s.items.map(it=>it[0]==='p'
+ ?`<img class="p" src="img/${it[1]}.webp" style="${it[2]}" alt="">`
+ :`<div class="scr${it[5]?' r':''}" style="${it[4]}"><img src="img/${it[1]}.webp" alt=""><div><b>${it[2]}</b>${it[3]}</div></div>`).join('')}</div>`).join('');
+dots.innerHTML=S.map((s,i)=>`<button aria-label="${s.dot}"><span>${s.dot}</span><i></i></button>`).join('');
+
+const track=document.getElementById('top');track.style.height=(S.length*90+10)+'vh';
+const sc=[...scenes.children],db=[...dots.children];let cur=-1;
+function show(i){if(i===cur)return;cur=i;const s=S[i];
+ sc.forEach((e,k)=>e.classList.toggle('on',k===i));document.querySelectorAll('#mpost img').forEach(m=>m.classList.toggle('on',+m.dataset.k===i));document.getElementById('stage').classList.toggle('hasposter',true);document.body.classList.toggle('hp',true);db.forEach((b,k)=>b.classList.toggle('on',k===i));
+ stage.classList.toggle('lit',!s.intro&&!s.about);
+ copy.classList.add('swap');
+ setTimeout(()=>{copy.innerHTML=`<small>${s.tag}</small>${s.intro?`<h1>${s.h}</h1>`:`<h2>${s.h}</h2>`}<p>${s.p}</p><div class="feat">${s.feat.map(f=>`<span>${f}</span>`).join('')}</div>`+
+  (s.intro?`<div class="btns"><a class="b1" href="#">Explore products →</a><a class="b2" href="#">Get a quote</a></div>`:`<div class="btns"><a class="b1" href="#">Explore more →</a></div>`);copy.classList.remove('swap')},s===S[0]&&cur===0&&!copy.innerHTML?0:220);
+ document.getElementById('hint').style.opacity=i===0?1:0;}
+db.forEach((b,i)=>b.onclick=()=>scrollTo({top:track.offsetTop+i*innerHeight*.9,behavior:'smooth'}));
+function onScroll(){const r=track.getBoundingClientRect(),h=track.offsetHeight-innerHeight;const t=Math.min(1,Math.max(0,-r.top/h));
+ document.getElementById('bar').style.width=(t*100)+'%';show(Math.min(S.length-1,Math.floor(t*S.length*0.999)));}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+}
+</script>
+
+<script>
+{
+const P=[
+ {tag:'ABOUT ASSURICH',title:'About ASSURICH',sub:'Since 1983 · Singapore HQ',text:'More than 43 years of industrial expertise, serving customers across six ASEAN countries.',about:true,feat:[['43+ Years','M12 3 14.6 8.6 21 9.3l-4.7 4.2 1.3 6.3L12 16.7 6.4 19.8l1.3-6.3L3 9.3l6.4-.7z'],['6 ASEAN Countries','M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18'],['ISO 9001 Certified','M7 3h10v18l-5-3-5 3z']]},
+ {tag:'ASSURICH ROBOTICS',title:'ASSURICH Robotics',sub:'Robots, cobots, AGVs & lifting',text:'Robotics, collaborative automation and material handling for smarter production.',img:'crp-rh14-06-w',feat:[['Welding Cobots','M4 20h16M7 20V9l5-5 5 5v11'],['Higher Productivity','M4 18 10 12l4 4 6-8'],['Local Integration','M12 3v18M3 12h18']]},
+ {tag:'ENGINE REBUILDING',title:'Engine Rebuilding',sub:'Rottler · AZ Spa · LarsLap',text:'Precision equipment and trusted brands for complete engine rebuilding workshops.',img:'rottler-em105h',feat:[['Precision Machining','M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8'],['Proven OEM Brands','M12 3 19 6v5c0 4.7-3.1 8-7 10-3.9-2-7-5.3-7-10V6z'],['Training & Service','M4 6c3-1 5-1 8 1v12c-3-2-5-2-8-1zM20 6c-3-1-5-1-8 1v12c3-2 5-2 8-1z']]},
+ {tag:'MACHINE TOOLS',title:'Machine Tools / On-site Machine',sub:'Insitools · CNC · lathes',text:'CNC machining centres, lathes and drills for your workshop — plus portable machining on site.',img:'insitools-pff2000',feat:[['Expert Support','M4 13a8 8 0 0 1 16 0M4 13h3v6H5zM20 13h-3v6h2'],['Reliable Quality','m5 12 4 4 10-10'],['Fast Response','M13 3 5 14h6l-1 7 8-11h-6z']]},
+ {tag:'PUMPS · VALVES · COUPLINGS',title:'Valves & Pumps',sub:'Goyen · Flender · Sugino',text:'Pumps, valves and couplings with practical solutions for industrial flow control.',img:'goyen-ca45dd010-300',feat:[['Pumps & Valves','M4 12h16M8 8v8M16 8v8'],['Genuine Brands','M12 3 19 6v5c0 4.7-3.1 8-7 10-3.9-2-7-5.3-7-10V6z'],['Spare Parts Supply','M4 7h16v13H4zM9 7V4h6v3']]},
+ {tag:'HEALTHCARE ROBOTICS',title:'Robocare',sub:'Mobility & care robots',text:'Thoughtful healthcare robotics that support responsive care and daily operations.',img:'robocare-iman-humanoid',feat:[['Elderly Care','M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z'],['Safety First','M12 3 19 6v5c0 4.7-3.1 8-7 10-3.9-2-7-5.3-7-10V6z'],['Smart Monitoring','M3 12h4l2-5 4 10 2-5h6']]},
+];
+const POST=['pillar-01-robotics','pillar-02-engine','pillar-03-machine','pillar-04-flow','pillar-05-robocare','pillar-06-about'];
+const ring=document.getElementById('bring'),stage=document.getElementById('bstage'),N=P.length,GAP=24,R=820;
+const cards=P.map((p,i)=>{const c=document.createElement('div');c.className='bcard';
+ c.innerHTML=(p.about?`<div class="pic ab43c"><img src="img/about-cut.webp" alt="ASSURICH 43th Anniversary"></div>`
+  :`<div class="pic${p.cover?' cover':''}"><img src="img/${p.img}.webp" alt="${p.title}"></div>`)+`<div class="t"><small>${p.tag}</small><b>${p.title}</b><i>${p.sub}</i></div>`;
+ c.addEventListener('click',()=>{if(!moved)go(i)});ring.appendChild(c);return c});
+const nums=document.getElementById('bnums');nums.innerHTML=P.map((p,i)=>`<button aria-label="Show ${p.title}">${i+1}</button>`).join('');
+[...nums.children].forEach((b,i)=>b.onclick=()=>go(i));
+let pos=0,target=0,drag=false,lastX=0,moved=false,idle=-1e9,shown=-1;
+const wrap=d=>((d%N)+N+N/2)%N-N/2;
+function go(i){idle=0;target+=wrap(i-((Math.round(target)%N+N)%N))}
+function layout(){cards.forEach((c,i)=>{const d=wrap(i-pos),a=d*GAP,f=Math.cos(a*Math.PI/180),pop=Math.max(0,1-Math.abs(d))*120;
+ c.style.transform=`rotateY(${-a}deg) translateZ(${-R+pop}px) translateY(${(1-f)*80}px)`;
+ const sk=(i===m3i)?f3:0;c.style.opacity=(Math.abs(d)>2.3?0:Math.min(1,1.6-Math.abs(d)*0.42))*(1-sk);if(sk>0.001)c.style.transform+=` translateY(${sk*60}px) scale(${1-0.25*sk})`;c.style.filter=`brightness(${0.84+0.16*Math.max(0,1-Math.abs(d)*0.45)})`;
+ c.style.zIndex=100-Math.round(Math.abs(d)*10);c.classList.toggle('on',Math.abs(d)<.5)});ring.style.transform=`translateZ(${R-140}px)`}
+function cap(){const k=((Math.round(pos)%N)+N)%N;if(k===shown)return;shown=k;const p=P[k];
+ bTag.textContent=p.tag;bTitle.textContent=p.title;bText.textContent=p.text;
+ bfeat.innerHTML=p.feat.map(f=>`<div><i><svg viewBox="0 0 24 24"><path d="${f[1]}"/></svg></i>${f[0]}</div>`).join('');
+ [...nums.children].forEach((b,i)=>b.classList.toggle('on',i===k))}
+
+let f3=0,m3i=-1;
+const M3D=[[],
+ [['models/01_robotics_iimt_ci_w05.glb','IIMT CI-W05 welding cobot'],['models/06_robotics_crp_rh14_06_w.glb','CRP RH14-06-W welding robot'],['models/10_robotics_jaten_ln1400_r14.glb','Jaten LN1400 AGV stacker']],
+ [['models/02_erw_az_spa_vbx500.glb','AZ Spa VBX500'],['models/07_erw_rottler_h85ax.glb','Rottler H85AX'],['models/11_erw_az_spa_cgx270_1600.glb','AZ Spa CGX270-1600']],
+ [['models/03_onsite_insitools_pb300_super.glb','Insitools PB-300 Super'],['models/08_onsite_insitools_pff_150_610.glb','Insitools PFF 150-610'],['models/12_onsite_uromac_cw6263e.glb','Uromac CW6263E lathe']],
+ [['models/13_pumps_goyen_ca45t010_300.glb','Goyen CA45T010-300 valve'],['models/14_pumps_flender_rupex.glb','Flender RUPEX coupling'],['models/05_pumps_sugino_pump.glb','Sugino pump unit']],
+ [['models/04_robocare_iman_humanoid.glb','iMan humanoid care assistant'],['models/09_robocare_iwalk_mobile.glb','iWalk Mobile'],['models/15_robocare_ultimate_one_chair.glb','Ultimate One chair']]];
+const HOLD=250;
+const mv=document.getElementById('m3d'),mvn=document.getElementById('m3name');let m3k=-1,m3j=0,m3t=0,m3sunk=false;
+function m3load(k,j){m3j=j;mv.classList.remove('ready','show');mvn.classList.remove('show');mv.src=M3D[k][j][0];mvn.textContent=M3D[k][j][1];m3t=0;
+ const nx=M3D[k][(j+1)%M3D[k].length];if(nx&&nx[0]!==M3D[k][j][0]){const l=document.createElement('link');l.rel='prefetch';l.href=nx[0];document.head.appendChild(l)}}
+function m3d(){if(innerWidth<901||!mv)return;
+ const settled=!drag&&Math.abs(target-pos)<0.02;const k=((Math.round(pos)%N)+N)%N;
+ const want=settled&&M3D[k].length>0;
+ if(!want){if(m3k!==-1){m3k=-1;m3sunk=false;mv.classList.remove('show');mvn.classList.remove('show')}}
+ else if(m3k!==k){m3k=k;m3sunk=false;m3load(k,0)}
+ const ready=want&&mv.classList.contains('ready');
+ if(ready){m3sunk=true;mv.classList.add('show');mvn.classList.add('show');
+  if(++m3t>HOLD&&M3D[k].length>1)m3load(k,(m3j+1)%M3D[k].length)}
+ const on=want&&m3sunk;
+ if(on)m3i=k;f3+=((on?1:0)-f3)*(on?0.12:0.35);if(f3<0.01&&!on){f3=0;m3i=-1}if(f3>0.97&&on)f3=1;
+ const ped=document.querySelector('.deskB .bped');if(!ped)return;const r=ped.getBoundingClientRect();
+ const bi=document.querySelector('.bintro'),top0=bi?bi.getBoundingClientRect().bottom+14:200,cx=r.left+r.width/2,base=r.top+r.height*0.80,h=Math.max(220,Math.min(base-top0-26,520)),w=h*1.05;
+ mv.style.left=(cx-w/2)+'px';mv.style.top=(base-26-h)+'px';mv.style.width=w+'px';mv.style.height=h+'px';
+ mvn.style.left=cx+'px';mvn.style.top=(base-24)+'px'}
+if(mv)mv.addEventListener('load',()=>mv.classList.add('ready'));
+function tick(){if(!drag){idle++;const kk=((Math.round(pos)%N)+N)%N,lim=M3D[kk]&&M3D[kk].length?HOLD*M3D[kk].length+120:300;if(idle>lim){target+=1;idle=0}pos+=(target-pos)*0.07}layout();cap();m3d();requestAnimationFrame(tick)}
+stage.addEventListener('pointerdown',e=>{drag=true;moved=false;lastX=e.clientX;idle=0;stage.setPointerCapture(e.pointerId)});
+stage.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-lastX;if(Math.abs(dx)>3)moved=true;lastX=e.clientX;pos-=dx/260;target=pos});
+stage.addEventListener('pointerup',()=>{drag=false;idle=0;target=Math.round(pos)});
+bprev.onclick=()=>{idle=0;target=Math.round(target)-1};bnext.onclick=()=>{idle=0;target=Math.round(target)+1};
+addEventListener('keydown',e=>{if(innerWidth<901)return;if(e.key==='ArrowRight')bnext.onclick();if(e.key==='ArrowLeft')bprev.onclick()});
+tick();
+}
+</script>
+
+<style>
+/* ===== LIGHT THEME (C+ light) ===== */
+:root{--bg:#f3f4f7;--ink:#0e1a33;--mute:rgba(14,26,51,.62);--acc:#04aeee;--line:rgba(14,26,51,.12)}
+body{background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(180deg,rgba(243,244,247,.95),rgba(243,244,247,0))}
+.logo{filter:none;background:#0e1a33;border-radius:10px;padding:4px 10px}
+.dd{background:#fff;box-shadow:0 18px 40px rgba(14,26,51,.14)}.dd a:hover{background:#f1f3f7}
+.enq,.b1,.bmore,.ars{color:#fff}
+.room{background:
+ radial-gradient(60% 55% at var(--cx) 28%,#ffffff,rgba(255,255,255,0) 70%),
+ radial-gradient(90% 45% at 50% 100%,#e3e6ec,transparent 70%),
+ linear-gradient(180deg,#eef0f4 0%,#f7f8fa 55%,#e9ecf1 100%)!important}
+.room:before{background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(255,255,255,0) 85%)!important;opacity:.9}
+.lamp{background:#fff;box-shadow:0 0 40px 14px rgba(255,255,255,.9),0 0 0 1px rgba(14,26,51,.08)}
+.ped,.deskB .bped{background:radial-gradient(ellipse at 50% 40%,#ffffff,#dfe3ea 72%)!important;box-shadow:0 30px 50px rgba(14,26,51,.18),inset 0 -6px 12px rgba(14,26,51,.06)!important}
+.ped:after,.deskB .bped:after{opacity:.75;box-shadow:0 0 18px rgba(4,174,238,.55)!important}
+.orb{box-shadow:0 0 50px 12px rgba(4,174,238,.45),0 0 120px 30px rgba(4,174,238,.18)}
+.p{filter:drop-shadow(0 24px 20px rgba(14,26,51,.25))}
+.scr,.bcard,.g{background:#fff;box-shadow:0 18px 40px rgba(14,26,51,.12)}
+.scr b,.bcard b,.g b{color:var(--ink)}
+.bcard .pic,.g .im{background:radial-gradient(circle at 50% 62%,#ffffff,#eceff4 75%)}
+.bcard .pic img,.g .im img{filter:drop-shadow(0 14px 12px rgba(14,26,51,.22))}
+.bcard .pic.ab{background:radial-gradient(circle at 50% 40%,#13254c,#0e1a33 75%)}.bcard .pic.ab .n,.bcard .pic.ab .n b{color:#fff}
+.bcard.on{box-shadow:0 30px 60px rgba(14,26,51,.18),0 0 0 2px var(--acc)}
+.bcap{background:rgba(255,255,255,.85);box-shadow:0 18px 40px rgba(14,26,51,.12)}
+.bnums button.on{color:#fff}
+.gallery{background:linear-gradient(180deg,#f3f4f7,#e9ecf1)}
+.msg{background:rgba(255,255,255,.8)}
+.bubble{background:#0e1a33;color:#fff}.bubble b{color:#7fd6f7}
+.aibtn{background:#fff}
+.certs img{box-shadow:0 2px 8px rgba(14,26,51,.12)}
+.dots button i{background:rgba(14,26,51,.2)}
+.icon{border-color:var(--line)}
+.stamp{color:rgba(14,26,51,.3)}
+.copy h1,.copy h2,.bintro h1{color:var(--ink)}
+</style>
+
+<style>
+/* ===== Brand theme from logo: blue #04AEEE + black ===== */
+:root{--acc:#04aeee;--ink:#0a0a0c;--mute:rgba(10,10,12,.62)}
+.logo{background:none!important;padding:0!important;height:52px!important;filter:none!important}
+.enq,.b1,.bmore{background:#0a0a0c!important;color:#fff!important}
+.enq:hover,.b1:hover,.bmore:hover{background:#04aeee!important;color:#0a0a0c!important}
+.ars{background:#04aeee!important;color:#0a0a0c!important}
+.bnums button.on{background:#04aeee!important;color:#0a0a0c!important;border-color:#04aeee!important}
+.item .hot{color:#0390c6!important;font-weight:600}
+.copy small,.bintro small,.bcard small,.bcap small,.gallery small,.g small{color:#0390c6!important}
+.bubble{background:#0a0a0c!important}.bubble b{color:#7fd6f7!important}
+.bcard .pic.ab{background:radial-gradient(circle at 50% 40%,#ffffff,#e6f6fd 75%)!important}.bcard .pic.ab .n,.bcard .pic.ab .n b{color:#0a0a0c!important}
+@media (max-width:900px){.logo{height:42px!important}}
+</style>
+
+<style>
+/* ===== Rev3: bigger logo + navy/sky/white palette ===== */
+:root{--navy:#0b2a63;--sky:#04aeee;--acc:#04aeee;--ink:#0b2a63;--mute:rgba(11,42,99,.68)}
+header{height:124px!important;background:linear-gradient(180deg,rgba(255,255,255,.96) 70%,rgba(255,255,255,0))!important}
+.logo{height:96px!important}
+.enq,.b1,.bmore{background:var(--navy)!important;color:#fff!important}
+.enq:hover,.b1:hover,.bmore:hover{background:var(--sky)!important;color:#fff!important}
+.ars{background:var(--navy)!important;color:#fff!important}
+.bnums button.on{background:var(--navy)!important;color:#fff!important;border-color:var(--navy)!important}
+.item>a,.item>button{color:var(--navy)!important;font-weight:500}.item .hot{color:var(--sky)!important;font-weight:700}
+.copy small,.bintro small,.bcard small,.bcap small,.gallery small,.g small{color:var(--sky)!important}
+.copy h1,.copy h2,.bintro h1,.bcap h2,.bcard b,.g b,.gallery h2{color:var(--navy)!important}
+.bintro{top:132px!important;max-width:980px!important}
+.bintro h1{font-size:clamp(24px,2.3vw,34px)!important}
+.bstage{top:290px!important}
+.msg{top:132px!important;left:auto!important;right:clamp(16px,3.4vw,48px)!important;transform:none!important;background:var(--navy)!important;color:#dbeaff!important;border-color:var(--navy)!important}
+.msg b{color:var(--sky)!important}.msg a{color:#fff!important}
+.certs{top:176px!important}
+.bubble{background:var(--navy)!important}
+.bcard .pic.ab{background:linear-gradient(160deg,var(--navy),#123a85)!important}.bcard .pic.ab .n,.bcard .pic.ab .n b{color:#fff!important}
+.bcard .pic.ab img{content:url(img/logo-white.png);height:64px!important}
+.bcard.on{box-shadow:0 30px 60px rgba(11,42,99,.18),0 0 0 2px var(--sky)!important}
+.wa{background:#1fa855!important}
+.gallery{background:linear-gradient(180deg,#f3f6fb,#e6edf7)!important}
+.gallery .more .b1{background:var(--navy)!important}
+footer,.band{background:var(--navy)}
+@media (max-width:900px){
+ header{height:84px!important;gap:10px!important}.logo{height:46px!important}.tools{gap:6px!important}
+ .certs{top:96px!important}.msg{display:none!important}
+}
+</style>
+<style>.bcard .pic img{mix-blend-mode:multiply}</style>
+<style>.bcard .pic.ab43{background:#fff!important}.bcard .pic.ab43::before,.bcard .pic.ab43::after{display:none!important;content:none!important}.bcard .pic.ab43 img{mix-blend-mode:normal!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 30%!important;padding:0!important}</style>
+<style>@media(max-width:900px){.orb{display:none!important}}</style>
+<style>
+@media (max-width:900px) and (max-height:760px){
+ .copy{bottom:84px}.copy h1,.copy h2{font-size:22px;margin:6px 0 6px}
+ .copy p{font-size:13px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ .copy .feat{display:none}.copy .btns{margin-top:10px}.copy .btns a{padding:10px 18px;font-size:14px}
+ .certs{display:none}
+ .ped{bottom:262px}
+ .scene{transform:translateY(calc(16vh - 274px)) scale(.36)}
+ .scene img.p[src*="robocare-iman"]{width:440px!important;left:calc(var(--cx) - 220px)!important}
+ .scene img.p[src*="about-cut"]{width:700px!important;left:calc(var(--cx) - 350px)!important}
+}
+@media (max-width:900px) and (max-height:600px){
+ .scene img.p[src*="about-cut"],.scene img.p[src*="robocare-iman"]{width:360px!important;left:calc(var(--cx) - 180px)!important}
+}
+</style>
+<style>.bcard .pic.ab43c img{mix-blend-mode:normal!important;object-fit:contain!important;object-position:center bottom!important}</style>
+<style>
+.mpost{display:none}
+@media (max-width:900px){
+ .mpost{display:block;position:absolute;inset:0;z-index:4;pointer-events:none}
+ .mpost img{position:absolute;left:50%;top:92px;height:calc(48vh - 5vw - 92px);aspect-ratio:2/3;object-fit:cover;border-radius:14px;box-shadow:0 24px 40px rgba(11,42,99,.28),0 0 0 1px rgba(255,255,255,.6);opacity:0;transform:translate(-50%,30px) scale(.94);transition:opacity .6s,transform .8s cubic-bezier(.2,.8,.2,1)}
+ .mpost img.on{opacity:1;transform:translate(-50%,0)}
+ .stage.hasposter .scene{opacity:0!important}
+ body.hp .certs{opacity:0;transition:opacity .3s}
+}
+@media (max-width:900px) and (max-height:760px){
+ .mpost img{top:84px;height:calc(100vh - 262px - 5vw - 84px)}
+}
+</style>
+<style>
+@media (max-width:900px){
+ .ped{transition:bottom .6s cubic-bezier(.2,.8,.2,1)}
+ body.hp .copy .feat{display:none}
+ body.hp .ped{bottom:330px}
+ body.hp .mpost img{top:84px;height:min(calc(100vh - 330px - 5vw - 84px),calc(88vw * 1.5))}
+}
+@media (max-width:900px) and (max-height:760px){
+ body.hp .copy p{display:none}
+ body.hp .ped{bottom:206px}
+ body.hp .mpost img{top:80px;height:calc(100vh - 206px - 5vw - 80px)}
+}
+</style>
+<style>
+/* Rev21 bigger */
+@media (min-width:901px){
+ .deskB .bstage{top:236px!important;transform:scale(1.22);transform-origin:50% 0}
+ .deskB .bcap{bottom:14px!important;padding:12px 18px!important}
+}
+@media (min-width:901px) and (max-height:800px){
+ .deskB .bstage{top:226px!important;transform:scale(1.02)}
+}
+@media (min-width:1500px) and (min-height:950px){
+ .deskB .bstage{top:250px!important;transform:scale(1.55)}
+}
+@media (max-width:900px){
+ body.hp .copy p{display:none}
+ body.hp .ped{bottom:272px}
+ body.hp .mpost img{top:78px;height:min(calc(100vh - 272px - 5vw - 78px),calc(90vw * 1.5))}
+}
+@media (max-width:900px) and (max-height:760px){
+ body.hp .ped{bottom:198px}
+ body.hp .mpost img{top:76px;height:calc(100vh - 198px - 5vw - 76px)}
+}
+</style>
+<style>
+#m3d{position:fixed;z-index:11;pointer-events:none;opacity:0;transform:translateY(14px) scale(.96);transition:opacity .45s ease,transform .6s cubic-bezier(.2,.8,.2,1);background:transparent;--poster-color:transparent;--progress-bar-height:0px}
+#m3d.show{opacity:1;transform:none}
+.deskB .bcard .pic img{transition:opacity .35s}
+#m3name{position:fixed;z-index:11;transform:translate(-50%,6px);opacity:0;transition:opacity .4s,transform .5s;pointer-events:none;background:#0b2a63;color:#fff;font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.02em;padding:7px 14px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 18px rgba(11,42,99,.25)}
+#m3name.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){#m3d,#m3name{display:none}}
+</style>
+<script type="module" src="js-model-viewer.min.js"></script>
+<script src="../js/view-switch.js" data-view="showroom" data-classic="../" data-showroom="./"></script>
+</body>
+</html>

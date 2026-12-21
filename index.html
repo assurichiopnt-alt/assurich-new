@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<script>try{if(localStorage.getItem('assurich-view')==='showroom'&&!/[?&]view=classic/.test(location.search))location.replace('showroom/')}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Industrial Equipment Supplier Singapore &amp; ASEAN | ASSURICH</title>
 <meta name="description" content="Cobots, welding robots, AGV forklifts, engine rebuilding equipment, lathes &amp; machine tools, line boring machines and industrial valves in ASEAN since 1983.">
@@ -2655,5 +2656,7 @@ selectProduct(0);
 </script>
 <script src="js/ai-greet.js" defer></script>
 <script src="js/news.js" defer></script>
+<style>/* view switch: keep clear of the caption box (desktop) and the header Shop icon (mobile) */@media (min-width:901px){.avs{left:3.4%;bottom:calc(3svh + 132px)}}@media (max-width:900px){.avs{top:auto;right:auto;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom))}}</style>
+<script src="js/view-switch.js" data-view="classic" data-classic="./" data-showroom="showroom/"></script>
 </body>
 </html>
