@@ -18,5 +18,11 @@
   ],
   // Daily 08:00 Thailand: email any chat leads whose alert did not go out
   "triggers": { "crons": ["0 1 * * *"] },
-  "observability": { "enabled": true }
+  "observability": { "enabled": true },
+  // WhatsApp lead alerts via GREEN-API (token is a Cloudflare secret: GREEN_TOKEN — never put it here)
+  "vars": {
+    "GREEN_API_URL": "https://7107.api.greenapi.com",
+    "GREEN_ID": "710722862926",
+    "WA_NOTIFY_TO": "6598183419,66907685559"
+  }
 }
