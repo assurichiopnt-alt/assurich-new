@@ -1,0 +1,30 @@
+# ASSURICH Industries
+
+> ASSURICH Industries Pte Ltd is an industrial equipment supplier founded in 1983 and headquartered in Singapore, serving factories and workshops in six ASEAN countries (Singapore, Malaysia, Indonesia, Vietnam, the Philippines and Thailand) with technical and after-sales teams in the region. ISO 9001:2015 and bizSAFE Level 4. UEN 198304640M.
+
+ASSURICH supplies four product pillars, all with installation and after-sales support in ASEAN:
+1. Robotics (ASSURICH Robotics): cobots (collaborative robots), welding robots, palletizing robots and AGV forklifts, plus handling and lifting equipment (EdmoLift lift tables — ASSURICH is the exclusive Southeast Asia dealer — drum handling, vacuum lifters, stackers). ASSURICH Robotics also buys back used robots (trade-in).
+2. Engine rebuilding equipment: cylinder boring and honing, crankshaft and camshaft grinding, valve and head machines (Rottler, AZ Spa, Kwikway and others).
+3. Machine tools / on-site machining: Uromac workshop machine tools (CNC machining centres, lathes incl. 1.5 m bed, pillar drills, milling, bandsaws, presses) and Insitools portable line boring, bore welding, flange facing and pipe cutting machines, with on-site service and rental.
+4. Pumps, valves and couplings: Sugino high-pressure pumps and heat-exchanger tube tools, LarsLap valve grinding machines, dust-collector valves and couplings.
+Also: ASSURICH Robocare healthcare robotics (care, hygiene, mobility and AI humanoid robots).
+
+## Main pages
+- [Home](https://www.assurich.com/): company overview, the four pillars and offices
+- [Marketplace](https://www.assurich.com/marketplace): 450+ products with specifications, datasheets and quote requests
+- [FAQ](https://www.assurich.com/faq): cobot cost, welding robot vs cobot, AGV forklifts, line boring, on-site machining, engine rebuilding workshop equipment, lift tables, machine tools, used robot trade-in, offices and quotations
+- [IIMT CI series cobots](https://www.assurich.com/iimt-cobot): collaborative robots 3–20 kg, models, specs and applications
+- [Insitools PB-300 Super](https://www.assurich.com/insitools-pb300-super): portable line boring and bore welding, 40–300 mm
+- [EdmoLift for data centers](https://www.assurich.com/edmolift-data-center): work positioners, lift trolleys and goods lifts from EdmoLift (Sweden)
+
+## Quick answers
+- Cobot vs industrial robot: cobots work safely next to people, usually without a full fence; industrial robots are faster and need guarding.
+- Cobot price: depends on payload, reach, tooling and integration; ASSURICH Robotics quotes the full cell with a free ROI study.
+- Line boring: machining worn or misaligned bores back to size and in line (excavator pins, engine blocks, stern tubes); can be done on site with portable machines.
+- Lift tables raise loads to a safe working height to prevent bending and manual lifting.
+
+## Contact
+- Singapore HQ: 9 Tagore Lane #04-28, 9@Tagore, Singapore 787472 · +65 6459 1069
+- Thailand branch: 69/5 11/1 Soi, Sukhaphiban 2 Road, Prawet, Bangkok 10250 · +66 2 029 9378
+- Offices also in Malaysia, Indonesia (Jakarta, Balikpapan), Vietnam and the Philippines
+- Sales: sales@assurich.com · WhatsApp +65 9818 3419
