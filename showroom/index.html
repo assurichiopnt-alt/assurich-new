@@ -246,7 +246,7 @@ nav{display:flex;gap:2px;margin-left:auto}
  <button class="aibtn" aria-label="Open AI customer support"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16h5"/></svg><em>AI</em></button></div>
 <a class="wa" href="#" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1-1 2 .8c-.3 1.3-1.3 2-2.5 1.9C10.6 15.4 8.6 13.4 8.3 10c0-1.2.6-2.2 1.9-2.5l.8 2z"/></svg>WhatsApp</a>
 <div class="grp" aria-label="ASSURICH GROUP companies">ASSURICH GROUP: Assurich Industries (SG) · Averich Engineering (MY) · Assurich Robotics</div>
-<div class="stamp">AVISION · Concept C+ navy/sky · desktop B / mobile C · Rev21</div>
+<div class="stamp">AVISION · Concept C+ navy/sky · desktop B / mobile C · Rev23</div>
 
 <style>
 @media (max-width:900px){
@@ -341,13 +341,13 @@ function cap(){const k=((Math.round(pos)%N)+N)%N;if(k===shown)return;shown=k;con
 let f3=0,m3i=-1;
 const M3D=[[],
  [['models/01_robotics_iimt_ci_w05.glb','IIMT CI-W05 welding cobot'],['models/06_robotics_crp_rh14_06_w.glb','CRP RH14-06-W welding robot'],['models/10_robotics_jaten_ln1400_r14.glb','Jaten LN1400 AGV stacker']],
- [['models/02_erw_az_spa_vbx500.glb','AZ Spa VBX500'],['models/07_erw_rottler_h85ax.glb','Rottler H85AX'],['models/11_erw_az_spa_cgx270_1600.glb','AZ Spa CGX270-1600']],
- [['models/03_onsite_insitools_pb300_super.glb','Insitools PB-300 Super'],['models/08_onsite_insitools_pff_150_610.glb','Insitools PFF 150-610'],['models/12_onsite_uromac_cw6263e.glb','Uromac CW6263E lathe']],
+ [['models/02_erw_az_spa_vbx500.glb','AZ Spa VBX500',1],['models/07_erw_rottler_h85ax.glb','Rottler H85AX',1],['models/11_erw_az_spa_cgx270_1600.glb','AZ Spa CGX270-1600',1]],
+ [['models/03_onsite_insitools_pb300_super.glb','Insitools PB-300 Super'],['models/08_onsite_insitools_pff_150_610.glb','Insitools PFF 150-610']],
  [['models/13_pumps_goyen_ca45t010_300.glb','Goyen CA45T010-300 valve'],['models/14_pumps_flender_rupex.glb','Flender RUPEX coupling'],['models/05_pumps_sugino_pump.glb','Sugino pump unit']],
- [['models/04_robocare_iman_humanoid.glb','iMan humanoid care assistant'],['models/09_robocare_iwalk_mobile.glb','iWalk Mobile'],['models/15_robocare_ultimate_one_chair.glb','Ultimate One chair']]];
+ [['models/04_robocare_iman_humanoid.glb','iMan humanoid care assistant'],['models/15_robocare_ultimate_one_chair.glb','Ultimate One chair']]];
 const HOLD=250;
 const mv=document.getElementById('m3d'),mvn=document.getElementById('m3name');let m3k=-1,m3j=0,m3t=0,m3sunk=false;
-function m3load(k,j){m3j=j;mv.classList.remove('ready','show');mvn.classList.remove('show');mv.src=M3D[k][j][0];mvn.textContent=M3D[k][j][1];m3t=0;
+function m3load(k,j){m3j=j;mv.autoRotate=!M3D[k][j][2];if(M3D[k][j][2])mv.cameraOrbit='-25deg 75deg 105%';mv.classList.remove('ready','show');mvn.classList.remove('show');mv.src=M3D[k][j][0];mvn.textContent=M3D[k][j][1];m3t=0;
  const nx=M3D[k][(j+1)%M3D[k].length];if(nx&&nx[0]!==M3D[k][j][0]){const l=document.createElement('link');l.rel='prefetch';l.href=nx[0];document.head.appendChild(l)}}
 function m3d(){if(innerWidth<901||!mv)return;
  const settled=!drag&&Math.abs(target-pos)<0.02;const k=((Math.round(pos)%N)+N)%N;
@@ -356,7 +356,7 @@ function m3d(){if(innerWidth<901||!mv)return;
  else if(m3k!==k){m3k=k;m3sunk=false;m3load(k,0)}
  const ready=want&&mv.classList.contains('ready');
  if(ready){m3sunk=true;mv.classList.add('show');mvn.classList.add('show');
-  if(++m3t>HOLD&&M3D[k].length>1)m3load(k,(m3j+1)%M3D[k].length)}
+  if(M3D[k][m3j][2])mv.cameraOrbit=(-20+38*Math.sin(m3t/55))+'deg 75deg 105%';if(++m3t>HOLD&&M3D[k].length>1)m3load(k,(m3j+1)%M3D[k].length)}
  const on=want&&m3sunk;
  if(on)m3i=k;f3+=((on?1:0)-f3)*(on?0.12:0.35);if(f3<0.01&&!on){f3=0;m3i=-1}if(f3>0.97&&on)f3=1;
  const ped=document.querySelector('.deskB .bped');if(!ped)return;const r=ped.getBoundingClientRect();
@@ -503,7 +503,7 @@ footer,.band{background:var(--navy)}
 }
 </style>
 <style>
-/* Rev21 bigger */
+/* Rev23 bigger */
 @media (min-width:901px){
  .deskB .bstage{top:236px!important;transform:scale(1.22);transform-origin:50% 0}
  .deskB .bcap{bottom:14px!important;padding:12px 18px!important}
