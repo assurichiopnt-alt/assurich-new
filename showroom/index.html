@@ -189,7 +189,7 @@ nav{display:flex;gap:2px;margin-left:auto}
  <div class="bintro"><small>ASSURICH · SINCE 1983</small><h1>Cobots, welding robots &amp; machine tools</h1>
   <p>Industrial equipment supplier in Singapore &amp; ASEAN — Assurich Industries (SG) · Averich Engineering (MY) · Assurich Robotics</p></div>
  <div class="bstage" id="bstage"><div class="bring" id="bring"></div></div>
- <model-viewer id="m3d" aria-label="3D product preview" disable-zoom disable-pan disable-tap interaction-prompt="none" auto-rotate auto-rotate-delay="0" rotation-per-second="22deg" shadow-intensity="1" shadow-softness="0.9" exposure="1.05" camera-orbit="-25deg 78deg 105%" field-of-view="26deg" loading="eager"></model-viewer><div id="m3name" aria-live="polite"></div>
+ <div id="m3d" aria-hidden="true"><div class="pf"><img class="ph" alt=""><img class="rf" alt=""><svg class="cl"></svg><div class="cot"></div></div><div class="sh"></div></div><div id="m3name" aria-live="polite"></div>
  <div class="bcap"><div class="tt"><small id="bTag"></small><h2 id="bTitle"></h2><p id="bText"></p>
   <div class="brow"><a class="bmore" href="#">Explore More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
    <button class="barr" id="bprev" aria-label="Previous pillar"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
@@ -246,7 +246,7 @@ nav{display:flex;gap:2px;margin-left:auto}
  <button class="aibtn" aria-label="Open AI customer support"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16h5"/></svg><em>AI</em></button></div>
 <a class="wa" href="#" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1-1 2 .8c-.3 1.3-1.3 2-2.5 1.9C10.6 15.4 8.6 13.4 8.3 10c0-1.2.6-2.2 1.9-2.5l.8 2z"/></svg>WhatsApp</a>
 <div class="grp" aria-label="ASSURICH GROUP companies">ASSURICH GROUP: Assurich Industries (SG) · Averich Engineering (MY) · Assurich Robotics</div>
-<div class="stamp">AVISION · Concept C+ navy/sky · desktop B / mobile C · Rev23</div>
+<div class="stamp">AVISION · Concept C+ navy/sky · desktop B / mobile C · Rev28</div>
 
 <style>
 @media (max-width:900px){
@@ -326,7 +326,7 @@ const cards=P.map((p,i)=>{const c=document.createElement('div');c.className='bca
  c.addEventListener('click',()=>{if(!moved)go(i)});ring.appendChild(c);return c});
 const nums=document.getElementById('bnums');nums.innerHTML=P.map((p,i)=>`<button aria-label="Show ${p.title}">${i+1}</button>`).join('');
 [...nums.children].forEach((b,i)=>b.onclick=()=>go(i));
-let pos=0,target=0,drag=false,lastX=0,moved=false,idle=-1e9,shown=-1;
+let pos=0,target=0,drag=false,lastX=0,moved=false,idle=-180,shown=-1;
 const wrap=d=>((d%N)+N+N/2)%N-N/2;
 function go(i){idle=0;target+=wrap(i-((Math.round(target)%N+N)%N))}
 function layout(){cards.forEach((c,i)=>{const d=wrap(i-pos),a=d*GAP,f=Math.cos(a*Math.PI/180),pop=Math.max(0,1-Math.abs(d))*120;
@@ -340,30 +340,60 @@ function cap(){const k=((Math.round(pos)%N)+N)%N;if(k===shown)return;shown=k;con
 
 let f3=0,m3i=-1;
 const M3D=[[],
- [['models/01_robotics_iimt_ci_w05.glb','IIMT CI-W05 welding cobot'],['models/06_robotics_crp_rh14_06_w.glb','CRP RH14-06-W welding robot'],['models/10_robotics_jaten_ln1400_r14.glb','Jaten LN1400 AGV stacker']],
- [['models/02_erw_az_spa_vbx500.glb','AZ Spa VBX500',1],['models/07_erw_rottler_h85ax.glb','Rottler H85AX',1],['models/11_erw_az_spa_cgx270_1600.glb','AZ Spa CGX270-1600',1]],
- [['models/03_onsite_insitools_pb300_super.glb','Insitools PB-300 Super'],['models/08_onsite_insitools_pff_150_610.glb','Insitools PFF 150-610']],
- [['models/13_pumps_goyen_ca45t010_300.glb','Goyen CA45T010-300 valve'],['models/14_pumps_flender_rupex.glb','Flender RUPEX coupling'],['models/05_pumps_sugino_pump.glb','Sugino pump unit']],
- [['models/04_robocare_iman_humanoid.glb','iMan humanoid care assistant'],['models/15_robocare_ultimate_one_chair.glb','Ultimate One chair']]];
+ [['stand/crp-rh14-06-w.webp','CRP RH14-06-W welding robot'],['stand/iimt-ci-w05.webp','IIMT CI-W05 welding cobot',.8],['stand/jaten-ln1400.webp','Jaten LN1400 AGV stacker']],
+ [['stand/rottler-h85ax.webp','Rottler H85AX'],['stand/az-spa-vbx500.webp','AZ Spa VBX500'],['stand/az-spa-cgx270-1600.webp','AZ Spa CGX270-1600']],
+ [['stand/insitools-pff-610.webp','Insitools PFF 150-610'],['stand/insitools-pb300-super.webp','Insitools PB-300 Super'],['stand/uromac-cw6263e.webp','Uromac CW6263E lathe']],
+ [['stand/goyen-ca45t010-300.webp','Goyen CA45T010-300 valve',.6],['stand/flender-rupex.webp','Flender RUPEX coupling',.68],['stand/sugino-pump.webp','Sugino pump unit']],
+ [['stand/robocare-iman-humanoid.webp','iMan humanoid care assistant',.95],['stand/robocare-ultimate-one-chair.webp','Ultimate One chair']]];
+const CO={
+'stand/crp-rh14-06-w.webp':[[.47,.1,'r','Reach 1,454 mm · payload 10 kg'],[.62,.24,'r','Hollow wrist, built-in torch cable'],[.06,.27,'l','Repeatability ±0.08 mm'],[.4,.88,'l','Dust-proof axes 1 & 2']],
+'stand/iimt-ci-w05.webp':[[.6,.12,'r','Payload 5 kg · reach 900 mm'],[.35,.45,'l','Drag-to-teach, no coding'],[.6,.62,'r','Works safely beside people'],[.5,.95,'l','Repeatability ±0.02 mm']],
+'stand/jaten-ln1400.webp':[[.42,.05,'l','Laser navigation, no floor tape'],[.88,.85,'r','Payload 1,400 kg'],[.18,.55,'l','Lift height 1,600 mm']],
+'stand/rottler-h85ax.webp':[[.86,.3,'r','Touch-screen CNC control'],[.45,.28,'l','Automatic tool positioning'],[.5,.62,'l','Precision cylinder honing']],
+'stand/az-spa-vbx500.webp':[[.5,.14,'r','4-tool automatic changer'],[.42,.42,'l','Boring Ø30–500 mm'],[.85,.72,'r','3,500 mm table travel']],
+'stand/az-spa-cgx270-1600.webp':[[.28,.35,'l','Grinding wheel Ø710 mm'],[.55,.5,'r','1,600 mm between centres'],[.12,.2,'l','Accurate, repeatable regrinds']],
+'stand/insitools-pff-610.webp':[[.78,.45,'r','Faces flanges Ø150–610 mm'],[.4,.85,'l','Machines on site, no pipe removal'],[.52,.1,'l','Servo, air or hydraulic drive']],
+'stand/insitools-pb300-super.webp':[[.03,.35,'l','Line boring Ø40–300 mm'],[.76,.12,'r','5 functions in one setup'],[.3,.75,'l','Repairs bores without dismantling']],
+'stand/uromac-cw6263e.webp':[[.18,.38,'l','Universal heavy-duty lathe'],[.62,.3,'r','Turning, drilling, knurling']],
+'stand/goyen-ca45t010-300.webp':[[.25,.75,'l','For bag & cartridge dust filters'],[.88,.45,'r','Pulse-jet filter cleaning'],[.45,.08,'r','Remote solenoid pilot']],
+'stand/flender-rupex.webp':[[.42,.2,'r','Maintenance-free buffers'],[.12,.5,'l','Simple plug-in assembly'],[.88,.62,'r','Reliable torque in harsh duty']],
+'stand/sugino-pump.webp':[[.3,.6,'l','High-pressure water-jet pump'],[.62,.15,'r','Sugino, Japan · since 1964']],
+'stand/robocare-iman-humanoid.webp':[[.5,.06,'r','AI conversation · 24 DOF'],[.3,.45,'l','Two arms, adaptive grippers'],[.5,.72,'r','10 h+ battery'],[.5,.95,'l','360° laser navigation']],
+'stand/robocare-ultimate-one-chair.webp':[[.55,.5,'r','Wheelchair to bed, no lifting'],[.12,.6,'l','Bath & hair-wash modes'],[.6,.92,'r','Fits 600 mm doors']]};
 const HOLD=250;
-const mv=document.getElementById('m3d'),mvn=document.getElementById('m3name');let m3k=-1,m3j=0,m3t=0,m3sunk=false;
-function m3load(k,j){m3j=j;mv.autoRotate=!M3D[k][j][2];if(M3D[k][j][2])mv.cameraOrbit='-25deg 75deg 105%';mv.classList.remove('ready','show');mvn.classList.remove('show');mv.src=M3D[k][j][0];mvn.textContent=M3D[k][j][1];m3t=0;
- const nx=M3D[k][(j+1)%M3D[k].length];if(nx&&nx[0]!==M3D[k][j][0]){const l=document.createElement('link');l.rel='prefetch';l.href=nx[0];document.head.appendChild(l)}}
+const mv=document.getElementById('m3d'),mvn=document.getElementById('m3name'),mph=mv.querySelector('.ph'),mrf=mv.querySelector('.rf'),mpf=mv.querySelector('.pf');let m3k=-1,m3j=0,m3t=0,m3sunk=false,tx=0,ty=0,cx2=0,cy2=0;
+addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5)*2;ty=(e.clientY/innerHeight-.5)*2});
+
+const mcot=mv.querySelector('.cot'),mcl=mv.querySelector('.cl');let coItems=[];
+function coBuild(src){mcot.innerHTML='';mcl.innerHTML='';coItems=(CO[src]||[]).map((c,i)=>{const d=document.createElement('div');d.className='co '+c[2];d.textContent=c[3];d.style.transitionDelay=(0.25+i*0.18)+'s';mcot.appendChild(d);
+ const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.innerHTML='<line/><circle r="4"/><circle class="rg" r="8"/>';g.style.transitionDelay=(0.15+i*0.18)+'s';mcl.appendChild(g);return {c,d,g}})}
+function coLayout(w,h){if(!mph.naturalWidth)return;const sc=parseFloat(getComputedStyle(mv).getPropertyValue('--sc'))||1,rs=parseFloat(mv.style.getPropertyValue('--res'))||1;
+ const s=Math.min(w/mph.naturalWidth,h/mph.naturalHeight)*sc*rs,iw=mph.naturalWidth*s,ih=mph.naturalHeight*s,ix=(w-iw)/2,iy=h-ih;mcl.setAttribute('viewBox',`0 0 ${w} ${h}`);
+ const used={l:[],r:[]};
+ coItems.forEach(o=>{const ax=ix+o.c[0]*iw,ay=iy+o.c[1]*ih;let ly=Math.max(10,Math.min(h-24,ay-11));
+  used[o.c[2]].forEach(u=>{if(Math.abs(u-ly)<30)ly=u+30});used[o.c[2]].push(ly);
+  const lw=o.d.offsetWidth;let lx=o.c[2]==='l'?-46:w+46-lw;o.d.style.left=lx+'px';o.d.style.top=ly+'px';
+  const ex=o.c[2]==='l'?lx+lw:lx,ey=ly+11;const L=o.g.querySelector('line');L.setAttribute('x1',ex);L.setAttribute('y1',ey);L.setAttribute('x2',ax);L.setAttribute('y2',ay);
+  o.g.querySelectorAll('circle').forEach(c=>{c.setAttribute('cx',ax);c.setAttribute('cy',ay)})})}
+function m3load(k,j){m3j=j;m3t=0;mv.classList.remove('ready','show');mvn.classList.remove('show');const it=M3D[k][j];
+ setTimeout(()=>{coBuild(it[0]);mph.onload=()=>mv.classList.add('ready');mph.src=it[0];mrf.src=it[0];mv.style.setProperty('--sc',it[2]||1);mvn.textContent=it[1];if(mph.complete&&mph.naturalWidth)mv.classList.add('ready')},m3sunk?380:0);
+ const nx=M3D[k][(j+1)%M3D[k].length];if(nx){const im=new Image();im.src=nx[0]}}
 function m3d(){if(innerWidth<901||!mv)return;
  const settled=!drag&&Math.abs(target-pos)<0.02;const k=((Math.round(pos)%N)+N)%N;
  const want=settled&&M3D[k].length>0;
  if(!want){if(m3k!==-1){m3k=-1;m3sunk=false;mv.classList.remove('show');mvn.classList.remove('show')}}
  else if(m3k!==k){m3k=k;m3sunk=false;m3load(k,0)}
  const ready=want&&mv.classList.contains('ready');
- if(ready){m3sunk=true;mv.classList.add('show');mvn.classList.add('show');
-  if(M3D[k][m3j][2])mv.cameraOrbit=(-20+38*Math.sin(m3t/55))+'deg 75deg 105%';if(++m3t>HOLD&&M3D[k].length>1)m3load(k,(m3j+1)%M3D[k].length)}
+ if(ready){m3sunk=true;mv.classList.add('show');mvn.classList.add('show');if(++m3t>HOLD&&M3D[k].length>1)m3load(k,(m3j+1)%M3D[k].length)}
  const on=want&&m3sunk;
  if(on)m3i=k;f3+=((on?1:0)-f3)*(on?0.12:0.35);if(f3<0.01&&!on){f3=0;m3i=-1}if(f3>0.97&&on)f3=1;
+ cx2+=(tx-cx2)*.06;cy2+=(ty-cy2)*.06;const fl=Math.sin(performance.now()/900)*5;
+ mpf.style.transform=`translateY(${fl}px) rotateY(${cx2*12}deg) rotateX(${-cy2*5}deg)`;
  const ped=document.querySelector('.deskB .bped');if(!ped)return;const r=ped.getBoundingClientRect();
- const bi=document.querySelector('.bintro'),top0=bi?bi.getBoundingClientRect().bottom+14:200,cx=r.left+r.width/2,base=r.top+r.height*0.80,h=Math.max(220,Math.min(base-top0-26,520)),w=h*1.05;
- mv.style.left=(cx-w/2)+'px';mv.style.top=(base-26-h)+'px';mv.style.width=w+'px';mv.style.height=h+'px';
- mvn.style.left=cx+'px';mvn.style.top=(base-24)+'px'}
-if(mv)mv.addEventListener('load',()=>mv.classList.add('ready'));
+ const bi=document.querySelector('.bintro'),top0=bi?bi.getBoundingClientRect().bottom+14:200,cx=r.left+r.width/2,base=r.top+r.height*0.62,h=Math.max(220,Math.min(base-top0-10,520)),w=Math.min(r.width*.62,h*1.5);
+ mv.style.left=(cx-w/2)+'px';mv.style.top=(base-h)+'px';mv.style.width=w+'px';mv.style.height=h+'px';if(mph.naturalWidth){const fit=Math.min(w/mph.naturalWidth,h/mph.naturalHeight);mv.style.setProperty('--res',Math.min(1,1.25/fit).toFixed(3))}coLayout(w,h);mv.classList.toggle('coin',mv.classList.contains('show')&&m3t>40);
+ mvn.style.left=cx+'px';mvn.style.top=(r.top+r.height*0.80-24)+'px'}
+
 function tick(){if(!drag){idle++;const kk=((Math.round(pos)%N)+N)%N,lim=M3D[kk]&&M3D[kk].length?HOLD*M3D[kk].length+120:300;if(idle>lim){target+=1;idle=0}pos+=(target-pos)*0.07}layout();cap();m3d();requestAnimationFrame(tick)}
 stage.addEventListener('pointerdown',e=>{drag=true;moved=false;lastX=e.clientX;idle=0;stage.setPointerCapture(e.pointerId)});
 stage.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-lastX;if(Math.abs(dx)>3)moved=true;lastX=e.clientX;pos-=dx/260;target=pos});
@@ -503,7 +533,7 @@ footer,.band{background:var(--navy)}
 }
 </style>
 <style>
-/* Rev23 bigger */
+/* Rev28 bigger */
 @media (min-width:901px){
  .deskB .bstage{top:236px!important;transform:scale(1.22);transform-origin:50% 0}
  .deskB .bcap{bottom:14px!important;padding:12px 18px!important}
@@ -525,14 +555,29 @@ footer,.band{background:var(--navy)}
 }
 </style>
 <style>
-#m3d{position:fixed;z-index:11;pointer-events:none;opacity:0;transform:translateY(14px) scale(.96);transition:opacity .45s ease,transform .6s cubic-bezier(.2,.8,.2,1);background:transparent;--poster-color:transparent;--progress-bar-height:0px}
+#m3d{position:fixed;z-index:11;pointer-events:none;opacity:0;transform:translateY(26px) scale(.94);transition:opacity .38s ease,transform .7s cubic-bezier(.2,.8,.2,1);perspective:900px}
 #m3d.show{opacity:1;transform:none}
+#m3d .pf{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+#m3d .ph{position:absolute;left:50%;bottom:0;max-width:100%;max-height:100%;transform:translateX(-50%) scale(calc(var(--sc,1) * var(--res,1)));transform-origin:50% 100%;object-fit:contain;filter:drop-shadow(0 18px 22px rgba(11,42,99,.22)) drop-shadow(0 2px 4px rgba(11,42,99,.18))}
+#m3d .rf{position:absolute;left:50%;top:100%;max-width:100%;max-height:100%;transform:translateX(-50%) scale(calc(var(--sc,1) * var(--res,1))) translateY(100%) scaleY(-1);transform-origin:50% 0;opacity:.12;-webkit-mask-image:linear-gradient(to top,rgba(0,0,0,.9),transparent 38%);mask-image:linear-gradient(to top,rgba(0,0,0,.9),transparent 38%);filter:blur(1.5px)}
+
+#m3d .cl{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;transform:translateZ(30px)}
+#m3d .cl g{opacity:0;transition:opacity .45s}
+#m3d .cl line{stroke:#04aeee;stroke-width:1.5;stroke-dasharray:4 3}
+#m3d .cl circle{fill:#fff;stroke:#04aeee;stroke-width:2}
+#m3d .cl circle.rg{fill:none;stroke:rgba(4,174,238,.45);stroke-width:1.5;animation:coPulse 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes coPulse{0%{transform:scale(.5);opacity:1}100%{transform:scale(1.6);opacity:0}}
+#m3d .cot{position:absolute;inset:0;transform:translateZ(40px)}
+#m3d .co{position:absolute;padding:6px 11px;border-radius:10px;background:rgba(255,255,255,.95);color:#0b2a63;font:600 12px/1.25 Inter,system-ui,sans-serif;box-shadow:0 6px 18px rgba(11,42,99,.14),0 0 0 1px rgba(4,174,238,.35);white-space:nowrap;opacity:0;transform:translateY(6px);transition:opacity .45s,transform .45s}
+#m3d .co::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#04aeee;margin-right:7px;vertical-align:1px}
+#m3d.coin .co{opacity:1;transform:none}
+#m3d.coin .cl g{opacity:1}
+#m3d .sh{position:absolute;left:12%;right:12%;bottom:-14px;height:28px;border-radius:50%;background:radial-gradient(closest-side,rgba(11,42,99,.32),rgba(11,42,99,0));z-index:-1}
 .deskB .bcard .pic img{transition:opacity .35s}
 #m3name{position:fixed;z-index:11;transform:translate(-50%,6px);opacity:0;transition:opacity .4s,transform .5s;pointer-events:none;background:#0b2a63;color:#fff;font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.02em;padding:7px 14px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 18px rgba(11,42,99,.25)}
 #m3name.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:900px){#m3d,#m3name{display:none}}
 </style>
-<script type="module" src="js-model-viewer.min.js"></script>
 <script src="../js/view-switch.js" data-view="showroom" data-classic="../" data-showroom="./"></script>
 </body>
 </html>
