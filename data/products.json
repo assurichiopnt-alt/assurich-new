@@ -760,12 +760,12 @@
   },
   {
     "id": "iimt-ci-03",
-    "name": "IIMT Collaborative Robot CI-03",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics Collaborative Robot CI-03",
+    "brand": "ASSURICH Robotics",
     "model": "CI-03",
     "group": "Robotics",
     "category": "Robot Automation",
-    "description": "Compact cobot for small parts, screw locking and electronics assembly. Six-axis collaborative robot (cobot) from the IIMT CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
+    "description": "Compact cobot for small parts, screw locking and electronics assembly. Six-axis collaborative robot (cobot) from the ASSURICH Robotics CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
     "details": [
       "Applications: welding, CNC machine tending, packing and palletizing, screw locking, assembly, spraying and polishing.",
       "Landing page: /iimt-cobot"
@@ -777,7 +777,7 @@
     "logo": "",
     "datasheets": [
       {
-        "label": "IIMT CI Series Datasheet",
+        "label": "ASSURICH Robotics CI Series Datasheet",
         "file": "https://drive.google.com/file/d/1W5fvlI41TcS7RJVkRYb36Er6NYWNuMsG/view"
       }
     ],
@@ -785,7 +785,7 @@
       "Robot Automation",
       "Cobot",
       "Collaborative robot",
-      "IIMT",
+      "ASSURICH Robotics",
       "Robot arm"
     ],
     "specs": {
@@ -809,12 +809,12 @@
   },
   {
     "id": "iimt-ci-05",
-    "name": "IIMT Collaborative Robot CI-05",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics Collaborative Robot CI-05",
+    "brand": "ASSURICH Robotics",
     "model": "CI-05",
     "group": "Robotics",
     "category": "Robot Automation",
-    "description": "General-purpose cobot for pick and place, machine tending and packing. Six-axis collaborative robot (cobot) from the IIMT CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
+    "description": "General-purpose cobot for pick and place, machine tending and packing. Six-axis collaborative robot (cobot) from the ASSURICH Robotics CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
     "details": [
       "Applications: welding, CNC machine tending, packing and palletizing, screw locking, assembly, spraying and polishing.",
       "Landing page: /iimt-cobot"
@@ -826,7 +826,7 @@
     "logo": "",
     "datasheets": [
       {
-        "label": "IIMT CI Series Datasheet",
+        "label": "ASSURICH Robotics CI Series Datasheet",
         "file": "https://drive.google.com/file/d/1W5fvlI41TcS7RJVkRYb36Er6NYWNuMsG/view"
       }
     ],
@@ -834,7 +834,7 @@
       "Robot Automation",
       "Cobot",
       "Collaborative robot",
-      "IIMT",
+      "ASSURICH Robotics",
       "Robot arm"
     ],
     "specs": {
@@ -858,12 +858,12 @@
   },
   {
     "id": "iimt-ci-w05",
-    "name": "IIMT Collaborative Robot CI-W05",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics Collaborative Robot CI-W05",
+    "brand": "ASSURICH Robotics",
     "model": "CI-W05",
     "group": "Robotics",
     "category": "Welding Robots",
-    "description": "Welding version of the CI-05 for repeatable cobot welding. Six-axis collaborative robot (cobot) from the IIMT CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
+    "description": "Welding version of the CI-05 for repeatable cobot welding. Six-axis collaborative robot (cobot) from the ASSURICH Robotics CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
     "details": [
       "Applications: welding, CNC machine tending, packing and palletizing, screw locking, assembly, spraying and polishing.",
       "Landing page: /iimt-cobot"
@@ -883,7 +883,7 @@
       "Welding Robots",
       "Cobot",
       "Collaborative robot",
-      "IIMT",
+      "ASSURICH Robotics",
       "Robot arm",
       "Welding robot"
     ],
@@ -908,12 +908,12 @@
   },
   {
     "id": "iimt-ci-10",
-    "name": "IIMT Collaborative Robot CI-10",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics Collaborative Robot CI-10",
+    "brand": "ASSURICH Robotics",
     "model": "CI-10",
     "group": "Robotics",
     "category": "Robot Automation",
-    "description": "Mid-size cobot for CNC machine tending, palletizing and assembly lines. Six-axis collaborative robot (cobot) from the IIMT CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
+    "description": "Mid-size cobot for CNC machine tending, palletizing and assembly lines. Six-axis collaborative robot (cobot) from the ASSURICH Robotics CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
     "details": [
       "Applications: welding, CNC machine tending, packing and palletizing, screw locking, assembly, spraying and polishing.",
       "Landing page: /iimt-cobot"
@@ -925,7 +925,7 @@
     "logo": "",
     "datasheets": [
       {
-        "label": "IIMT CI Series Datasheet",
+        "label": "ASSURICH Robotics CI Series Datasheet",
         "file": "https://drive.google.com/file/d/1W5fvlI41TcS7RJVkRYb36Er6NYWNuMsG/view"
       }
     ],
@@ -933,7 +933,7 @@
       "Robot Automation",
       "Cobot",
       "Collaborative robot",
-      "IIMT",
+      "ASSURICH Robotics",
       "Robot arm"
     ],
     "specs": {
@@ -957,12 +957,12 @@
   },
   {
     "id": "iimt-ci-16",
-    "name": "IIMT Collaborative Robot CI-16",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics Collaborative Robot CI-16",
+    "brand": "ASSURICH Robotics",
     "model": "CI-16",
     "group": "Robotics",
     "category": "Robot Automation",
-    "description": "Heavy-payload cobot for larger parts, packing and palletizing. Six-axis collaborative robot (cobot) from the IIMT CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
+    "description": "Heavy-payload cobot for larger parts, packing and palletizing. Six-axis collaborative robot (cobot) from the ASSURICH Robotics CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
     "details": [
       "Applications: welding, CNC machine tending, packing and palletizing, screw locking, assembly, spraying and polishing.",
       "Landing page: /iimt-cobot"
@@ -974,7 +974,7 @@
     "logo": "",
     "datasheets": [
       {
-        "label": "IIMT CI Series Datasheet",
+        "label": "ASSURICH Robotics CI Series Datasheet",
         "file": "https://drive.google.com/file/d/1W5fvlI41TcS7RJVkRYb36Er6NYWNuMsG/view"
       }
     ],
@@ -982,7 +982,7 @@
       "Robot Automation",
       "Cobot",
       "Collaborative robot",
-      "IIMT",
+      "ASSURICH Robotics",
       "Robot arm"
     ],
     "specs": {
@@ -1006,12 +1006,12 @@
   },
   {
     "id": "iimt-ci-20",
-    "name": "IIMT Collaborative Robot CI-20",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics Collaborative Robot CI-20",
+    "brand": "ASSURICH Robotics",
     "model": "CI-20",
     "group": "Robotics",
     "category": "Robot Automation",
-    "description": "Largest standard CI model for heavy pick and place and palletizing. Six-axis collaborative robot (cobot) from the IIMT CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
+    "description": "Largest standard CI model for heavy pick and place and palletizing. Six-axis collaborative robot (cobot) from the ASSURICH Robotics CI series. Collision detection, safety zone settings and 5 safety configurations referring to EN ISO 13849-1 PLd let it work next to operators. Drag teaching, graphical teach pendant or tablet, plus Lua, C/C++, Python, SDK and ROS. IP54, CE certified, 100–240 VAC. Supplied with local support by ASSURICH in six ASEAN countries.",
     "details": [
       "Applications: welding, CNC machine tending, packing and palletizing, screw locking, assembly, spraying and polishing.",
       "Landing page: /iimt-cobot"
@@ -1023,7 +1023,7 @@
     "logo": "",
     "datasheets": [
       {
-        "label": "IIMT CI Series Datasheet",
+        "label": "ASSURICH Robotics CI Series Datasheet",
         "file": "https://drive.google.com/file/d/1W5fvlI41TcS7RJVkRYb36Er6NYWNuMsG/view"
       }
     ],
@@ -1031,7 +1031,7 @@
       "Robot Automation",
       "Cobot",
       "Collaborative robot",
-      "IIMT",
+      "ASSURICH Robotics",
       "Robot arm"
     ],
     "specs": {
@@ -1103,13 +1103,13 @@
   {
     "id": "jaten-ln2000-mb2035",
     "name": "Forklift Truck LN2000-MB2035",
-    "brand": "JATEN",
+    "brand": "ASSURICH Robotics",
     "model": "LN2000-MB2035",
     "group": "AGV",
     "category": "Forklift AGV",
     "description": "LN2000-MB20, a laser navigation forklift truck which can automatically complete the handling and stacking work and using MIMA MB2035 forklift body.",
     "details": [
-      "1. Main controller of Laser navigation and use reflector as a positioning aid development by Jaten",
+      "1. Main controller of Laser navigation and use reflector as a positioning aid development by ASSURICH Robotics",
       "2. Large-capacity lithium battery, Intelligent automatic online fast charging",
       "3. Maximum payload is 2000kg and lifting height is 3500mm",
       "4. Mainly used in warehousing, home appliances, electronics, publishing and printing automobiles, medicine, electricity, tobacco and other industries"
@@ -1118,7 +1118,7 @@
     "images": [
       "assets/products/jaten-ln2000-mb2035/01.webp"
     ],
-    "logo": "jaten",
+    "logo": "",
     "datasheets": [
       {
         "label": "LN2000-MB2035 Specification",
@@ -1153,11 +1153,11 @@
   {
     "id": "jaten-ln2500-mfz25sqc",
     "name": "Forward Forklift Track LN2500-MFZ25SQC",
-    "brand": "JATEN",
+    "brand": "ASSURICH Robotics",
     "model": "LN2500-MFZ25SQC",
     "group": "AGV",
     "category": "Forklift AGV",
-    "description": "JATEN Forward Forklift Track LN2500-MFZ25SQC (AGV) – Laser navigation, forward forklift track, online side charging. On the basis of retaining the main structure of the original car, carry out intelligent automatic electrical transformation and the technical index parameters consistent with the original car. Supplied and supported in ASEAN by ASSURICH.",
+    "description": "ASSURICH Robotics Forward Forklift Track LN2500-MFZ25SQC (AGV) – Laser navigation, forward forklift track, online side charging. On the basis of retaining the main structure of the original car, carry out intelligent automatic electrical transformation and the technical index parameters consistent with the original car. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "1. On the basis of retaining the main structure of the original car, carry out intelligent automatic electrical transformation and the technical index parameters consistent with the original car",
       "2. Danaher Motion NDC8 Laser/Natural Navigation System, switchable between Laser Navigation and Natural Navigation",
@@ -1168,7 +1168,7 @@
     "images": [
       "assets/products/jaten-ln2500-mfz25sqc/01.webp"
     ],
-    "logo": "jaten",
+    "logo": "",
     "datasheets": [
       {
         "label": "LN2500-MFZ25SQC-NDC Specification",
@@ -1203,14 +1203,14 @@
   {
     "id": "jaten-ln1400-mb1416-jts",
     "name": "Pallet Stacker LN1400-MB1416-JTS",
-    "brand": "JATEN",
+    "brand": "ASSURICH Robotics",
     "model": "LN1400-MB1416-JTS",
     "group": "AGV",
     "category": "Forklift AGV",
     "description": "Laser-guided pallet stacker AGV that moves and stacks loads up to 1,400 kg to a height of 1,600 mm without a driver. Lithium battery with automatic online charging.",
     "details": [
       "1. On the basis of retaining the main structure of the original car, carry out intelligent automatic electrical transformation and the technical index parameters consistent with the original car",
-      "2. Main controller of Laser navigation and use reflector as a positioning aid development by Jaten",
+      "2. Main controller of Laser navigation and use reflector as a positioning aid development by ASSURICH Robotics",
       "3. Large-capacity lithium battery, side side-wireless automatic charging",
       "4. Maximum payload 1400KG and lift height 1600mm"
     ],
@@ -1218,7 +1218,7 @@
     "images": [
       "assets/products/jaten-ln1400-mb1416-jts/01.webp"
     ],
-    "logo": "jaten",
+    "logo": "",
     "datasheets": [
       {
         "label": "LN1400-MB1416-JTS Specification",
@@ -1295,11 +1295,11 @@
   {
     "id": "gsk-rmd160",
     "name": "High Efficiency Automation Industrial Palletizing Robot RMD160",
-    "brand": "GSK",
+    "brand": "ASSURICH Robotics",
     "model": "RMD160",
     "group": "Robotics",
     "category": "Palletizing Robots",
-    "description": "GSK High Efficiency Automation Industrial Palletizing Robot RMD160 (Cobot). Widely used in stacking, unstacking, transferring, stamping, loading and unloading in packing, drinking, chemical industry and food industry. Key specs: Payload 8-300 kg; Reach 562-3,400 mm; Repeat ±0.05-±0.10. Supplied and supported in ASEAN by ASSURICH.",
+    "description": "ASSURICH Robotics High Efficiency Automation Industrial Palletizing Robot RMD160 (Cobot). Widely used in stacking, unstacking, transferring, stamping, loading and unloading in packing, drinking, chemical industry and food industry. Key specs: Payload 8-300 kg; Reach 562-3,400 mm; Repeat ±0.05-±0.10. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Widely used in stacking, unstacking, transferring, stamping, loading and unloading in packing, drinking, chemical industry and food industry."
     ],
@@ -1332,11 +1332,11 @@
   {
     "id": "gsk-rb165a1",
     "name": "High Performance Multifunctional Industrial Handling Robot RB165A1-2790",
-    "brand": "GSK",
+    "brand": "ASSURICH Robotics",
     "model": "RB165A1",
     "group": "Robotics",
     "category": "Robot Automation",
-    "description": "GSK High Performance Multifunctional Industrial Handling Robot RB165A1-2790 (Cobot). Widely used in burnishing, polishing, machine loading/unloading and automatic transport on punching automation production lines. Supplied and supported in ASEAN by ASSURICH.",
+    "description": "ASSURICH Robotics High Performance Multifunctional Industrial Handling Robot RB165A1-2790 (Cobot). Widely used in burnishing, polishing, machine loading/unloading and automatic transport on punching automation production lines. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Widely used in burnishing, polishing, machine loading/unloading and automatic transport on punching automation production lines."
     ],
@@ -1370,11 +1370,11 @@
   {
     "id": "gsk-rb08a3",
     "name": "Industrial Handling Robot RB08A3-1700",
-    "brand": "GSK",
+    "brand": "ASSURICH Robotics",
     "model": "RB08A3",
     "group": "Robotics",
     "category": "Robot Automation",
-    "description": "GSK Industrial Handling Robot RB08A3-1700 (Cobot). Widely used in burnishing, polishing, machine loading/unloading and automatic transport on punching automation production lines. Supplied and supported in ASEAN by ASSURICH.",
+    "description": "ASSURICH Robotics Industrial Handling Robot RB08A3-1700 (Cobot). Widely used in burnishing, polishing, machine loading/unloading and automatic transport on punching automation production lines. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Widely used in burnishing, polishing, machine loading/unloading and automatic transport on punching automation production lines."
     ],
@@ -1409,7 +1409,7 @@
   {
     "id": "crp-ra09a-07",
     "name": "Industrial Robot Manipulator CRP-RA09A-07",
-    "brand": "CRP",
+    "brand": "ASSURICH Robotics",
     "model": "CRP-RA09A-07",
     "group": "Robotics",
     "category": "Robot Automation",
@@ -1419,7 +1419,7 @@
     "images": [
       "assets/products/crp-ra09a-07/01.webp"
     ],
-    "logo": "crp",
+    "logo": "",
     "datasheets": [
       {
         "label": "CRP-RA09A-07",
@@ -1444,7 +1444,7 @@
   {
     "id": "crp-rp24-130",
     "name": "Industrial Robot Manipulator CRP-RP24-130",
-    "brand": "CRP",
+    "brand": "ASSURICH Robotics",
     "model": "CRP-RP24-130",
     "group": "Robotics",
     "category": "Robot Automation",
@@ -1454,7 +1454,7 @@
     "images": [
       "assets/products/crp-rp24-130/01.webp"
     ],
-    "logo": "crp",
+    "logo": "",
     "datasheets": [
       {
         "label": "CRP-RP24-130",
@@ -1479,7 +1479,7 @@
   {
     "id": "crp-rh14-06-w",
     "name": "Industrial Welding Robot CRP-RH14-06-W",
-    "brand": "CRP",
+    "brand": "ASSURICH Robotics",
     "model": "CRP-RH14-06-W",
     "group": "Robotics",
     "category": "Welding Robots",
@@ -1489,7 +1489,7 @@
     "images": [
       "assets/products/crp-rh14-06-w/01.webp"
     ],
-    "logo": "crp",
+    "logo": "",
     "datasheets": [
       {
         "label": "CRP-RH14-06-W",
@@ -1514,11 +1514,11 @@
   {
     "id": "gsk-rh06a2",
     "name": "Industrial Welding Robot Motion Radius RH06A2-1490",
-    "brand": "GSK",
+    "brand": "ASSURICH Robotics",
     "model": "RH06A2",
     "group": "Robotics",
     "category": "Welding Robots",
-    "description": "GSK Industrial Welding Robot Motion Radius RH06A2-1490 (Cobot). Widely used in automobiles and their accessories, motorcycles and their accessories, agricultural machines, engineering machines and other hardware welding fields. Key specs: Payload 6 kg; Reach 1,389 mm; Repeat ±0.05. Supplied and supported in ASEAN by ASSURICH.",
+    "description": "ASSURICH Robotics Industrial Welding Robot Motion Radius RH06A2-1490 (Cobot). Widely used in automobiles and their accessories, motorcycles and their accessories, agricultural machines, engineering machines and other hardware welding fields. Key specs: Payload 6 kg; Reach 1,389 mm; Repeat ±0.05. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Widely used in automobiles and their accessories, motorcycles and their accessories, agricultural machines, engineering machines and other hardware welding fields."
     ],
@@ -1551,7 +1551,7 @@
   {
     "id": "crp-rs06a-06z20",
     "name": "Scara Robot CRP-RS06A-06Z20",
-    "brand": "CRP",
+    "brand": "ASSURICH Robotics",
     "model": "CRP-RS06A-06Z20",
     "group": "Robotics",
     "category": "Robot Automation",
@@ -1561,7 +1561,7 @@
     "images": [
       "assets/products/crp-rs06a-06z20/01.webp"
     ],
-    "logo": "crp",
+    "logo": "",
     "datasheets": [
       {
         "label": "CRP-RS06A-06Z20",
@@ -1586,11 +1586,11 @@
   {
     "id": "gsk-rsp600b22",
     "name": "SCARA Robot RSP600B22",
-    "brand": "GSK",
+    "brand": "ASSURICH Robotics",
     "model": "RSP600B22",
     "group": "Robotics",
     "category": "Robot Automation",
-    "description": "GSK SCARA Robot RSP600B22 (Cobot). Widely used in electronics, plastic, drug and food industry, used to perform grasp, assembly, gluing and other operations. Supplied and supported in ASEAN by ASSURICH.",
+    "description": "ASSURICH Robotics SCARA Robot RSP600B22 (Cobot). Widely used in electronics, plastic, drug and food industry, used to perform grasp, assembly, gluing and other operations. Supplied and supported in ASEAN by ASSURICH.",
     "details": [
       "Widely used in electronics, plastic, drug and food industry, used to perform grasp, assembly, gluing and other operations."
     ],
@@ -14944,12 +14944,12 @@
   },
   {
     "id": "crp-rc09",
-    "name": "CRP RC09 – Robot Welding",
-    "brand": "CRP",
+    "name": "ASSURICH Robotics RC09 – Robot Welding",
+    "brand": "ASSURICH Robotics",
     "model": "RC09",
     "group": "Robotics",
     "category": "Welding Robots",
-    "description": "CRP RC09 – Robot Welding by CRP (Robot Welding). Payload: 5 kg; Reach: 1,360 mm; Repeat: ±0.02. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics RC09 – Robot Welding by ASSURICH Robotics (Robot Welding). Payload: 5 kg; Reach: 1,360 mm; Repeat: ±0.02. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/crp-rc09/"
     ],
@@ -14957,7 +14957,7 @@
     "images": [
       "assets/products/crp-rc09/01.webp"
     ],
-    "logo": "crp",
+    "logo": "",
     "datasheets": [],
     "tags": [
       "Welding Robots",
@@ -15434,12 +15434,12 @@
   },
   {
     "id": "gzcr-md1750",
-    "name": "GZCR MD1750 – Palletizing",
-    "brand": "GZCR",
+    "name": "ASSURICH Robotics MD1750 – Palletizing",
+    "brand": "ASSURICH Robotics",
     "model": "MD1750",
     "group": "Robotics",
     "category": "Palletizing Robots",
-    "description": "GZCR MD1750 – Palletizing by GZCR (Palletizing). Payload: 50 kg; Reach: 1.6 m; Strength: High-speed · compact cells. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics MD1750 – Palletizing by ASSURICH Robotics (Palletizing). Payload: 50 kg; Reach: 1.6 m; Strength: High-speed · compact cells. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/gz-md1750/"
     ],
@@ -15447,7 +15447,7 @@
     "images": [
       "assets/products/gzcr-md1750/01.webp"
     ],
-    "logo": "gzcr",
+    "logo": "",
     "datasheets": [
       {
         "label": "MD1750 Datasheet",
@@ -15473,12 +15473,12 @@
   },
   {
     "id": "gzcr-md30-series",
-    "name": "GZCR MD30 Series – Palletizing",
-    "brand": "GZCR",
+    "name": "ASSURICH Robotics MD30 Series – Palletizing",
+    "brand": "ASSURICH Robotics",
     "model": "MD30 Series",
     "group": "Robotics",
     "category": "Palletizing Robots",
-    "description": "GZCR MD30 Series – Palletizing by GZCR (Palletizing). Payload: 200–800 kg; Reach: 3.0 m; Strength: Heavy-duty · versatile packs. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics MD30 Series – Palletizing by ASSURICH Robotics (Palletizing). Payload: 200–800 kg; Reach: 3.0 m; Strength: Heavy-duty · versatile packs. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/gz-md30-series/"
     ],
@@ -15486,7 +15486,7 @@
     "images": [
       "assets/products/gzcr-md30-series/01.webp"
     ],
-    "logo": "gzcr",
+    "logo": "",
     "datasheets": [
       {
         "label": "MD30 Series Datasheet",
@@ -15512,12 +15512,12 @@
   },
   {
     "id": "gzcr-md32180",
-    "name": "GZCR MD32180 – Palletizing",
-    "brand": "GZCR",
+    "name": "ASSURICH Robotics MD32180 – Palletizing",
+    "brand": "ASSURICH Robotics",
     "model": "MD32180",
     "group": "Robotics",
     "category": "Palletizing Robots",
-    "description": "GZCR MD32180 – Palletizing by GZCR (Palletizing). Payload: 180 kg; Reach: 3.2 m; Strength: Multi-station · high rigidity. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics MD32180 – Palletizing by ASSURICH Robotics (Palletizing). Payload: 180 kg; Reach: 3.2 m; Strength: Multi-station · high rigidity. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/gz-md32180/"
     ],
@@ -15525,7 +15525,7 @@
     "images": [
       "assets/products/gzcr-md32180/01.webp"
     ],
-    "logo": "gzcr",
+    "logo": "",
     "datasheets": [
       {
         "label": "MD32180 Datasheet",
@@ -15551,12 +15551,12 @@
   },
   {
     "id": "iimt-cl-v",
-    "name": "IIMT CL-V – Service & Cleaning Robots",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics CL-V – Service & Cleaning Robots",
+    "brand": "ASSURICH Robotics",
     "model": "CL-V",
     "group": "Robotics",
     "category": "Service Robots",
-    "description": "IIMT CL-V – Service & Cleaning Robots by IIMT (Service & Cleaning Robots). 4 In 1: Sweep / scrub / mop / vacuum; Charge Time: 2.5 h; Charging: Auto & wire. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics CL-V – Service & Cleaning Robots by ASSURICH Robotics (Service & Cleaning Robots). 4 In 1: Sweep / scrub / mop / vacuum; Charge Time: 2.5 h; Charging: Auto & wire. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/iimt-cl-v/"
     ],
@@ -15564,7 +15564,7 @@
     "images": [
       "assets/products/iimt-cl-v/01.webp"
     ],
-    "logo": "iimt",
+    "logo": "",
     "datasheets": [
       {
         "label": "iiMT-CL-V Datasheet",
@@ -15590,12 +15590,12 @@
   },
   {
     "id": "iimt-cw-05",
-    "name": "IIMT CW-05 – Robot Welding",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics CW-05 – Robot Welding",
+    "brand": "ASSURICH Robotics",
     "model": "CW-05",
     "group": "Robotics",
     "category": "Welding Robots",
-    "description": "IIMT CW-05 – Robot Welding by IIMT (Robot Welding). Payload: 5 kg; Reach: 1,400 mm; Repeat: ±0.03. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics CW-05 – Robot Welding by ASSURICH Robotics (Robot Welding). Payload: 5 kg; Reach: 1,400 mm; Repeat: ±0.03. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/iimt-cw-05/"
     ],
@@ -15603,7 +15603,7 @@
     "images": [
       "assets/products/iimt-cw-05/01.webp"
     ],
-    "logo": "iimt",
+    "logo": "",
     "datasheets": [
       {
         "label": "iiMT-CW-05 Datasheet",
@@ -15629,12 +15629,12 @@
   },
   {
     "id": "iimt-double-arm-intelligent-coffee-shop",
-    "name": "IIMT Double arm intelligent coffee shop – Robot Station Service",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics Double arm intelligent coffee shop – Robot Station Service",
+    "brand": "ASSURICH Robotics",
     "model": "Double arm intelligent coffee shop",
     "group": "Robotics",
     "category": "Service Robots",
-    "description": "IIMT Double arm intelligent coffee shop – Robot Station Service by IIMT (Robot Station Service). Operation: 24/7 · Double-arm; Flavours: Custom + latte art; Benefit: Labor & time saving. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics Double arm intelligent coffee shop – Robot Station Service by ASSURICH Robotics (Robot Station Service). Operation: 24/7 · Double-arm; Flavours: Custom + latte art; Benefit: Labor & time saving. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/iimt-double-arm-intelligent-coffee-shop/"
     ],
@@ -15642,7 +15642,7 @@
     "images": [
       "assets/products/iimt-double-arm-intelligent-coffee-shop/01.webp"
     ],
-    "logo": "iimt",
+    "logo": "",
     "datasheets": [
       {
         "label": "iiMT-Double arm intelligent coffee shop Datasheet",
@@ -15668,12 +15668,12 @@
   },
   {
     "id": "iimt-dr-01",
-    "name": "IIMT DR-01 – Service & Cleaning Robots",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics DR-01 – Service & Cleaning Robots",
+    "brand": "ASSURICH Robotics",
     "model": "DR-01",
     "group": "Robotics",
     "category": "Service Robots",
-    "description": "IIMT DR-01 – Service & Cleaning Robots by IIMT (Service & Cleaning Robots). Battery: 15 h; Network: WiFi / 4G; Charging: Automatic docking. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics DR-01 – Service & Cleaning Robots by ASSURICH Robotics (Service & Cleaning Robots). Battery: 15 h; Network: WiFi / 4G; Charging: Automatic docking. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/iimt-dr-01/"
     ],
@@ -15681,7 +15681,7 @@
     "images": [
       "assets/products/iimt-dr-01/01.webp"
     ],
-    "logo": "iimt",
+    "logo": "",
     "datasheets": [
       {
         "label": "iiMT-DR-01 Datasheet",
@@ -15707,12 +15707,12 @@
   },
   {
     "id": "iimt-dr-02",
-    "name": "IIMT DR-02 – Service & Cleaning Robots",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics DR-02 – Service & Cleaning Robots",
+    "brand": "ASSURICH Robotics",
     "model": "DR-02",
     "group": "Robotics",
     "category": "Service Robots",
-    "description": "IIMT DR-02 – Service & Cleaning Robots by IIMT (Service & Cleaning Robots). Battery: 8 h; Charge Time: 1.5 h; Charging: Auto & wire. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics DR-02 – Service & Cleaning Robots by ASSURICH Robotics (Service & Cleaning Robots). Battery: 8 h; Charge Time: 1.5 h; Charging: Auto & wire. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/iimt-dr-02/"
     ],
@@ -15720,7 +15720,7 @@
     "images": [
       "assets/products/iimt-dr-02/01.webp"
     ],
-    "logo": "iimt",
+    "logo": "",
     "datasheets": [
       {
         "label": "iiMT-DR-02 Datasheet",
@@ -15746,12 +15746,12 @@
   },
   {
     "id": "iimt-intelligent-delivery-integrated-coffee-shop",
-    "name": "IIMT Intelligent delivery integrated coffee shop – Robot Station Service",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics Intelligent delivery integrated coffee shop – Robot Station Service",
+    "brand": "ASSURICH Robotics",
     "model": "Intelligent delivery integrated coffee shop",
     "group": "Robotics",
     "category": "Service Robots",
-    "description": "IIMT Intelligent delivery integrated coffee shop – Robot Station Service by IIMT (Robot Station Service). Operation: Open 24/7; Coffee: Hot & cold, intelligent; Benefit: Labor & time saving. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics Intelligent delivery integrated coffee shop – Robot Station Service by ASSURICH Robotics (Robot Station Service). Operation: Open 24/7; Coffee: Hot & cold, intelligent; Benefit: Labor & time saving. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/iimt-intelligent-delivery-integrated-coffee-shop/"
     ],
@@ -15759,7 +15759,7 @@
     "images": [
       "assets/products/iimt-intelligent-delivery-integrated-coffee-shop/01.webp"
     ],
-    "logo": "iimt",
+    "logo": "",
     "datasheets": [
       {
         "label": "iiMT-Intelligent delivery integrated coffee shop Datasheet",
@@ -15785,12 +15785,12 @@
   },
   {
     "id": "iimt-jizhi-a1-robot",
-    "name": "IIMT Jizhi A1 Robot – Service & Cleaning Robots",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics Jizhi A1 Robot – Service & Cleaning Robots",
+    "brand": "ASSURICH Robotics",
     "model": "Jizhi A1 Robot",
     "group": "Robotics",
     "category": "Service Robots",
-    "description": "IIMT Jizhi A1 Robot – Service & Cleaning Robots by IIMT (Service & Cleaning Robots). Battery: 5 h; Charge Time: 1.5 h; Charging: Auto dock / manual. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics Jizhi A1 Robot – Service & Cleaning Robots by ASSURICH Robotics (Service & Cleaning Robots). Battery: 5 h; Charge Time: 1.5 h; Charging: Auto dock / manual. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/iimt-jizhi-a1-robot/"
     ],
@@ -15798,7 +15798,7 @@
     "images": [
       "assets/products/iimt-jizhi-a1-robot/01.webp"
     ],
-    "logo": "iimt",
+    "logo": "",
     "datasheets": [
       {
         "label": "Jizhi A1 Robot Datasheet",
@@ -15824,12 +15824,12 @@
   },
   {
     "id": "iimt-single-arm-intelligent-coffee-shop",
-    "name": "IIMT Single arm intelligent coffee shop – Robot Station Service",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics Single arm intelligent coffee shop – Robot Station Service",
+    "brand": "ASSURICH Robotics",
     "model": "Single arm intelligent coffee shop",
     "group": "Robotics",
     "category": "Service Robots",
-    "description": "IIMT Single arm intelligent coffee shop – Robot Station Service by IIMT (Robot Station Service). Operation: Open 24/7; Flavours: Custom + latte art; Benefit: Labor & time saving. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics Single arm intelligent coffee shop – Robot Station Service by ASSURICH Robotics (Robot Station Service). Operation: Open 24/7; Flavours: Custom + latte art; Benefit: Labor & time saving. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/iimt-single-arm-intelligent-coffee-shop/"
     ],
@@ -15837,7 +15837,7 @@
     "images": [
       "assets/products/iimt-single-arm-intelligent-coffee-shop/01.webp"
     ],
-    "logo": "iimt",
+    "logo": "",
     "datasheets": [
       {
         "label": "iiMT-Single arm intelligent coffee shop Datasheet",
@@ -15863,12 +15863,12 @@
   },
   {
     "id": "iimt-uc",
-    "name": "IIMT UC – Service & Cleaning Robots",
-    "brand": "IIMT",
+    "name": "ASSURICH Robotics UC – Service & Cleaning Robots",
+    "brand": "ASSURICH Robotics",
     "model": "UC",
     "group": "Robotics",
     "category": "Service Robots",
-    "description": "IIMT UC – Service & Cleaning Robots by IIMT (Service & Cleaning Robots). Battery: 8 h; Charge Time: 3 h; Charging: Auto & wire. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics UC – Service & Cleaning Robots by ASSURICH Robotics (Service & Cleaning Robots). Battery: 8 h; Charge Time: 3 h; Charging: Auto & wire. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/iimt-uc/"
     ],
@@ -15876,7 +15876,7 @@
     "images": [
       "assets/products/iimt-uc/01.webp"
     ],
-    "logo": "iimt",
+    "logo": "",
     "datasheets": [
       {
         "label": "iiMT-UC Datasheet",
@@ -15902,12 +15902,12 @@
   },
   {
     "id": "jaten-bumble-bee-in2500-37",
-    "name": "JATEN Bumble Bee IN2500-37 – Towing AGV",
-    "brand": "JATEN",
+    "name": "ASSURICH Robotics Bumble Bee IN2500-37 – Towing AGV",
+    "brand": "ASSURICH Robotics",
     "model": "Bumble Bee IN2500-37",
     "group": "AGV",
     "category": "Towing AGV",
-    "description": "JATEN Bumble Bee IN2500-37 – Towing AGV by JATEN (Towing AGV). Load: 2,500 kg; Accuracy: ±25 mm; Size: 1800×1080×1480. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics Bumble Bee IN2500-37 – Towing AGV by ASSURICH Robotics (Towing AGV). Load: 2,500 kg; Accuracy: ±25 mm; Size: 1800×1080×1480. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/jt-bumble-bee-in2500-37/"
     ],
@@ -15915,7 +15915,7 @@
     "images": [
       "assets/products/jaten-bumble-bee-in2500-37/01.webp"
     ],
-    "logo": "jaten",
+    "logo": "",
     "datasheets": [
       {
         "label": "JT-Bumble Bee IN2500-37 Datasheet",
@@ -15940,12 +15940,12 @@
   },
   {
     "id": "jaten-dm1500-335-qld",
-    "name": "JATEN DM1500-335-QLD – Goods-to-person AGV",
-    "brand": "JATEN",
+    "name": "ASSURICH Robotics DM1500-335-QLD – Goods-to-person AGV",
+    "brand": "ASSURICH Robotics",
     "model": "DM1500-335-QLD",
     "group": "AGV",
     "category": "Goods-to-person AGV",
-    "description": "JATEN DM1500-335-QLD – Goods-to-person AGV by JATEN (Goods-to-person AGV). Load: 1,500 kg; Speed: 10-72 m/min; Size: 1190×860×260. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics DM1500-335-QLD – Goods-to-person AGV by ASSURICH Robotics (Goods-to-person AGV). Load: 1,500 kg; Speed: 10-72 m/min; Size: 1190×860×260. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/jt-dm1500-335-qld/"
     ],
@@ -15953,7 +15953,7 @@
     "images": [
       "assets/products/jaten-dm1500-335-qld/01.webp"
     ],
-    "logo": "jaten",
+    "logo": "",
     "datasheets": [
       {
         "label": "JT-DM1500-335-QLD Datasheet",
@@ -15978,12 +15978,12 @@
   },
   {
     "id": "jaten-in6000-qyd60s",
-    "name": "JATEN IN6000-QYD60S – Towing AGV",
-    "brand": "JATEN",
+    "name": "ASSURICH Robotics IN6000-QYD60S – Towing AGV",
+    "brand": "ASSURICH Robotics",
     "model": "IN6000-QYD60S",
     "group": "AGV",
     "category": "Towing AGV",
-    "description": "JATEN IN6000-QYD60S – Towing AGV by JATEN (Towing AGV). Load: 6,000 kg; Accuracy: ±25 mm; Size: 2433×1432×2099. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics IN6000-QYD60S – Towing AGV by ASSURICH Robotics (Towing AGV). Load: 6,000 kg; Accuracy: ±25 mm; Size: 2433×1432×2099. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/jt-in6000-qyd60s/"
     ],
@@ -15991,7 +15991,7 @@
     "images": [
       "assets/products/jaten-in6000-qyd60s/01.webp"
     ],
-    "logo": "jaten",
+    "logo": "",
     "datasheets": [
       {
         "label": "JT-IN6000-QYD60S Datasheet",
@@ -16016,12 +16016,12 @@
   },
   {
     "id": "jaten-ln1400-r14",
-    "name": "JATEN LN1400-R14 – Forklift AGV",
-    "brand": "JATEN",
+    "name": "ASSURICH Robotics LN1400-R14 – Forklift AGV",
+    "brand": "ASSURICH Robotics",
     "model": "LN1400-R14",
     "group": "AGV",
     "category": "Forklift AGV",
-    "description": "JATEN LN1400-R14 – Forklift AGV by JATEN (Forklift AGV). Payload: 1,400 kg; Speed: 10-90 m/min; Size: 2503×1390×2700. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics LN1400-R14 – Forklift AGV by ASSURICH Robotics (Forklift AGV). Payload: 1,400 kg; Speed: 10-90 m/min; Size: 2503×1390×2700. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/jt-ln1400-r14/"
     ],
@@ -16029,7 +16029,7 @@
     "images": [
       "assets/products/jaten-ln1400-r14/01.webp"
     ],
-    "logo": "jaten",
+    "logo": "",
     "datasheets": [
       {
         "label": "JT-LN1400-R14 Datasheet",
@@ -16054,12 +16054,12 @@
   },
   {
     "id": "jaten-ln1500-a15-ndc",
-    "name": "JATEN LN1500-A15-NDC – Forklift AGV",
-    "brand": "JATEN",
+    "name": "ASSURICH Robotics LN1500-A15-NDC – Forklift AGV",
+    "brand": "ASSURICH Robotics",
     "model": "LN1500-A15-NDC",
     "group": "AGV",
     "category": "Forklift AGV",
-    "description": "JATEN LN1500-A15-NDC – Forklift AGV by JATEN (Forklift AGV). Payload: 1,500 kg; Speed: 10-90 m/min; Size: 3567×1800×3770. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics LN1500-A15-NDC – Forklift AGV by ASSURICH Robotics (Forklift AGV). Payload: 1,500 kg; Speed: 10-90 m/min; Size: 3567×1800×3770. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/jt-ln1500-a15-ndc/"
     ],
@@ -16067,7 +16067,7 @@
     "images": [
       "assets/products/jaten-ln1500-a15-ndc/01.webp"
     ],
-    "logo": "jaten",
+    "logo": "",
     "datasheets": [
       {
         "label": "JT-LN1500-A15-NDC Datasheet",
@@ -16092,12 +16092,12 @@
   },
   {
     "id": "jaten-ln1600-l16",
-    "name": "JATEN LN1600-L16 – Forklift AGV",
-    "brand": "JATEN",
+    "name": "ASSURICH Robotics LN1600-L16 – Forklift AGV",
+    "brand": "ASSURICH Robotics",
     "model": "LN1600-L16",
     "group": "AGV",
     "category": "Forklift AGV",
-    "description": "JATEN LN1600-L16 – Forklift AGV by JATEN (Forklift AGV). Payload: 1,600 kg; Speed: 10-90 m/min; Size: 2165×930×2320. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics LN1600-L16 – Forklift AGV by ASSURICH Robotics (Forklift AGV). Payload: 1,600 kg; Speed: 10-90 m/min; Size: 2165×930×2320. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/jt-ln1600-l16/"
     ],
@@ -16105,7 +16105,7 @@
     "images": [
       "assets/products/jaten-ln1600-l16/01.webp"
     ],
-    "logo": "jaten",
+    "logo": "",
     "datasheets": [
       {
         "label": "JT-LN1600-L16 Datasheet",
@@ -16130,12 +16130,12 @@
   },
   {
     "id": "jaten-ln2000-e20",
-    "name": "JATEN LN2000-E20 – Forklift AGV",
-    "brand": "JATEN",
+    "name": "ASSURICH Robotics LN2000-E20 – Forklift AGV",
+    "brand": "ASSURICH Robotics",
     "model": "LN2000-E20",
     "group": "AGV",
     "category": "Forklift AGV",
-    "description": "JATEN LN2000-E20 – Forklift AGV by JATEN (Forklift AGV). Payload: 2,000 kg; Speed: 10-90 m/min; Size: 3300×1158×4080. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics LN2000-E20 – Forklift AGV by ASSURICH Robotics (Forklift AGV). Payload: 2,000 kg; Speed: 10-90 m/min; Size: 3300×1158×4080. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/jt-ln2000-e20/"
     ],
@@ -16143,7 +16143,7 @@
     "images": [
       "assets/products/jaten-ln2000-e20/01.webp"
     ],
-    "logo": "jaten",
+    "logo": "",
     "datasheets": [
       {
         "label": "JT-LN2000-E20 Datasheet",
@@ -16168,12 +16168,12 @@
   },
   {
     "id": "jaten-sdm500-d228",
-    "name": "JATEN SDM500-D228 – Goods-to-person AGV",
-    "brand": "JATEN",
+    "name": "ASSURICH Robotics SDM500-D228 – Goods-to-person AGV",
+    "brand": "ASSURICH Robotics",
     "model": "SDM500-D228",
     "group": "AGV",
     "category": "Goods-to-person AGV",
-    "description": "JATEN SDM500-D228 – Goods-to-person AGV by JATEN (Goods-to-person AGV). Load: 500 kg; Speed: 10-72 m/min; Size: 990×776×305. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics SDM500-D228 – Goods-to-person AGV by ASSURICH Robotics (Goods-to-person AGV). Load: 500 kg; Speed: 10-72 m/min; Size: 990×776×305. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/jt-sdm500-d228/"
     ],
@@ -16181,7 +16181,7 @@
     "images": [
       "assets/products/jaten-sdm500-d228/01.webp"
     ],
-    "logo": "jaten",
+    "logo": "",
     "datasheets": [
       {
         "label": "JT-SDM500-D228 Datasheet",
@@ -16206,12 +16206,12 @@
   },
   {
     "id": "jaten-slam300-d343-mmo",
-    "name": "JATEN SLAM300-D343-MMO – Goods-to-person AGV",
-    "brand": "JATEN",
+    "name": "ASSURICH Robotics SLAM300-D343-MMO – Goods-to-person AGV",
+    "brand": "ASSURICH Robotics",
     "model": "SLAM300-D343-MMO",
     "group": "AGV",
     "category": "Goods-to-person AGV",
-    "description": "JATEN SLAM300-D343-MMO – Goods-to-person AGV by JATEN (Goods-to-person AGV). Load: 300 kg; Speed: 10-72 m/min; Size: 780×565×315. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics SLAM300-D343-MMO – Goods-to-person AGV by ASSURICH Robotics (Goods-to-person AGV). Load: 300 kg; Speed: 10-72 m/min; Size: 780×565×315. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/jt-slam300-d343-mmo/"
     ],
@@ -16219,7 +16219,7 @@
     "images": [
       "assets/products/jaten-slam300-d343-mmo/01.webp"
     ],
-    "logo": "jaten",
+    "logo": "",
     "datasheets": [
       {
         "label": "JT-SLAM300-D343-MMO Datasheet",
@@ -16244,12 +16244,12 @@
   },
   {
     "id": "jaten-slam600-03",
-    "name": "JATEN SLAM600-03 – Forklift AGV",
-    "brand": "JATEN",
+    "name": "ASSURICH Robotics SLAM600-03 – Forklift AGV",
+    "brand": "ASSURICH Robotics",
     "model": "SLAM600-03",
     "group": "AGV",
     "category": "Forklift AGV",
-    "description": "JATEN SLAM600-03 – Forklift AGV by JATEN (Forklift AGV). Payload: 600 kg; Speed: 10-90 m/min; Size: 1720×1088×1972. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
+    "description": "ASSURICH Robotics SLAM600-03 – Forklift AGV by ASSURICH Robotics (Forklift AGV). Payload: 600 kg; Speed: 10-90 m/min; Size: 1720×1088×1972. Supplied and supported in ASEAN by Assurich Industries. Full specifications in the datasheet.",
     "details": [
       "More info: https://robota1.com/products/jt-slam600-03/"
     ],
@@ -16257,7 +16257,7 @@
     "images": [
       "assets/products/jaten-slam600-03/01.webp"
     ],
-    "logo": "jaten",
+    "logo": "",
     "datasheets": [
       {
         "label": "JT-SLAM600-03 Datasheet",

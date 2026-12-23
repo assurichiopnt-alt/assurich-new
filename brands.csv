@@ -1,8 +1,5 @@
 section,group,brand,description,website,sole_agent
-Robot A1,Cobot Arms,CRP,Collaborative robot arms,https://www.crobotp-robot.com,no
-Robot A1,Cobot Arms,IIMT,Cobot arms & automation cells,https://www.iimtcobot.com,no
-Robot A1,Cobot Arms,GZCR,Industrial robot arms,https://www.hy1862.com,no
-Robot A1,Cobot Arms,JATEN,Cobots for welding & handling,https://www.jtrobots.com,no
+Robot A1,Robotics & AGV,ASSURICH Robotics,"Cobots, welding and industrial robots, palletizing robots and AGVs",,oem
 Robot A1,Cobot Arms,LANXIX,Robot solutions,TODO,no
 Robot A1,Lifting & Handling,Edmolift,Lift tables (Sweden),https://www.edmolift.com,yes
 Robot A1,Lifting & Handling,Taiyu,Drum handling equipment (Japan),https://www.osaka-taiyu.co.jp,no
@@ -15,7 +12,6 @@ ERW,Engine Rebuilding,Ultratecno,Engine rebuilding tools,TODO,no
 ERW,Engine Rebuilding,Kwikway,Workshop equipment,TODO,no
 On-Site,On-site Machining,Insitools,Line boring / flange facing / milling,https://www.insitools.com,oem
 On-Site,On-site Machining,Uromac,"Workshop machine tools: lathes, milling, drilling, bandsaws",TODO,no
-Robot A1,Cobot Arms / Industrial robots,GSK,Industrial welding / handling / palletizing robots,TODO,no
 Robot A1,Lifting & Handling,Tecnomagnete,Lifting magnets,TODO,no
 Robot A1,Lifting & Handling,Urolift,Pallet trucks & lifting equipment,TODO,no
 On-Site,On-site Machining,LarsLap®,Valve grinding equipment,TODO,no
