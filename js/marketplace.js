@@ -54,7 +54,7 @@ const PROMOS = [
     title: "Lift smarter. Work safer.",
     subtitle: "Improve ergonomics and material flow with dependable lifting solutions for your workplace.",
     short: "Free site visit",
-    image: "images/brands/edmolift.png",
+    image: "images/brands/edmolift.png?v=2",
     accent: "#e8b53e",
     productId: "edmolift-alt-1500"
   },
@@ -237,7 +237,7 @@ function placeholderMarkup() {
 
 function logoPath(product) {
   if (typeof product.logo !== "string" || !/^[a-z0-9-]+$/i.test(product.logo)) return "";
-  return `images/brands/${product.logo.toLowerCase()}.png`;
+  return `images/brands/${product.logo.toLowerCase()}.png?v=2`;
 }
 
 function visualMarkup(product, detail = false) {

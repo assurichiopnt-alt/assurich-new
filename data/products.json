@@ -3890,7 +3890,7 @@
     "images": [
       "assets/products/az-spa-bac/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -3926,7 +3926,7 @@
       "assets/products/az-spa-vbx300/01.webp",
       "assets/products/az-spa-vbx300/02.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -3962,7 +3962,7 @@
     "images": [
       "assets/products/az-spa-vbx500/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -3998,7 +3998,7 @@
     "images": [
       "assets/products/az-spa-bl600/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4031,7 +4031,7 @@
     "images": [
       "assets/products/az-spa-br1000/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4069,7 +4069,7 @@
     "images": [
       "assets/products/az-spa-br650/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4107,7 +4107,7 @@
     "images": [
       "assets/products/az-spa-rua3600/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4148,7 +4148,7 @@
       "assets/products/az-spa-cg260/02.webp",
       "assets/products/az-spa-cg260/03.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [
       {
         "label": "Az Spa - CG260",
@@ -4192,7 +4192,7 @@
       "assets/products/az-spa-cg270/02.webp",
       "assets/products/az-spa-cg270/03.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [
       {
         "label": "AZ Machines cg270_300_360",
@@ -4236,7 +4236,7 @@
       "assets/products/az-spa-cg300/02.webp",
       "assets/products/az-spa-cg300/03.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [
       {
         "label": "Az Spa - CG300",
@@ -4278,7 +4278,7 @@
       "assets/products/az-spa-cg360/03.webp",
       "assets/products/az-spa-cg360/04.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [
       {
         "label": "Az Spa - CG360",
@@ -4322,7 +4322,7 @@
       "assets/products/az-spa-cg575/05.webp",
       "assets/products/az-spa-cg575/06.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [
       {
         "label": "Az Spa - CG575",
@@ -4365,7 +4365,7 @@
       "assets/products/az-spa-cg600/04.webp",
       "assets/products/az-spa-cg600/05.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [
       {
         "label": "Az Spa - CG600",
@@ -4407,7 +4407,7 @@
       "assets/products/az-spa-cg650/03.webp",
       "assets/products/az-spa-cg650/04.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [
       {
         "label": "Az Spa - CG650",
@@ -4444,7 +4444,7 @@
     "images": [
       "assets/products/az-spa-cga270/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4476,7 +4476,7 @@
     "images": [
       "assets/products/az-spa-cga360/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4508,7 +4508,7 @@
     "images": [
       "assets/products/az-spa-cgx270-1600/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4540,7 +4540,7 @@
     "images": [
       "assets/products/az-spa-cgx270-600/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4572,7 +4572,7 @@
     "images": [
       "assets/products/az-spa-cgx360/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4604,7 +4604,7 @@
     "images": [
       "assets/products/az-spa-rtx1000/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4642,7 +4642,7 @@
     "images": [
       "assets/products/az-spa-rtx700/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4680,7 +4680,7 @@
     "images": [
       "assets/products/az-spa-sm10/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4718,7 +4718,7 @@
     "images": [
       "assets/products/az-spa-sm13/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4756,7 +4756,7 @@
     "images": [
       "assets/products/az-spa-sp1300/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4794,7 +4794,7 @@
     "images": [
       "assets/products/az-spa-sp1300y/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4832,7 +4832,7 @@
     "images": [
       "assets/products/az-spa-sp1600/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4869,7 +4869,7 @@
     "images": [
       "assets/products/az-spa-sp1600y/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4906,7 +4906,7 @@
     "images": [
       "assets/products/az-spa-sp2000/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4943,7 +4943,7 @@
     "images": [
       "assets/products/az-spa-sp2000y/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -4980,7 +4980,7 @@
     "images": [
       "assets/products/az-spa-spx1600/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5017,7 +5017,7 @@
     "images": [
       "assets/products/az-spa-spx2000/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5054,7 +5054,7 @@
     "images": [
       "assets/products/az-spa-ch150/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5092,7 +5092,7 @@
     "images": [
       "assets/products/az-spa-ch200/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5130,7 +5130,7 @@
     "images": [
       "assets/products/az-spa-ch300/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5168,7 +5168,7 @@
     "images": [
       "assets/products/az-spa-smx/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5202,7 +5202,7 @@
     "images": [
       "assets/products/az-spa-vg28/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5235,7 +5235,7 @@
     "images": [
       "assets/products/az-spa-vgx/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5268,7 +5268,7 @@
     "images": [
       "assets/products/az-spa-vb150/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5309,7 +5309,7 @@
     "images": [
       "assets/products/az-spa-vb182/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5350,7 +5350,7 @@
     "images": [
       "assets/products/az-spa-vb260/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5391,7 +5391,7 @@
     "images": [
       "assets/products/az-spa-vb400/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5432,7 +5432,7 @@
     "images": [
       "assets/products/az-spa-vb500/01.webp"
     ],
-    "logo": "",
+    "logo": "azspa",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5475,7 +5475,7 @@
     "images": [
       "assets/products/rottler-h85a/01.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [
       {
         "label": "Rottler - H85A",
@@ -5521,7 +5521,7 @@
     "images": [
       "assets/products/rottler-h85ax/01.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [
       {
         "label": "Rottler - H85AX",
@@ -5567,7 +5567,7 @@
     "images": [
       "assets/products/rottler-h85axy/01.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5600,7 +5600,7 @@
     "images": [
       "assets/products/rottler-f9a/01.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [
       {
         "label": "Rottler - F9A",
@@ -5640,7 +5640,7 @@
     "images": [
       "assets/products/rottler-h87axy/01.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5675,7 +5675,7 @@
     "images": [
       "assets/products/rottler-em103h/01.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [
       {
         "label": "Rottler - EM103H",
@@ -5716,7 +5716,7 @@
     "images": [
       "assets/products/rottler-em104h/01.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [
       {
         "label": "Rottler - EM104H",
@@ -5759,7 +5759,7 @@
       "assets/products/rottler-em105h/01.webp",
       "assets/products/rottler-em105h/02.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [
       {
         "label": "Rottler - EM105H",
@@ -5806,7 +5806,7 @@
     "images": [
       "assets/products/rottler-em107h/01.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [
       {
         "label": "Rottler - EM107H",
@@ -5855,7 +5855,7 @@
     "images": [
       "assets/products/rottler-em109h/01.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [
       {
         "label": "Rottler - EM109H",
@@ -5899,7 +5899,7 @@
     "images": [
       "assets/products/rottler-em69atc/01.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [
       {
         "label": "Rottler - EM69ATC",
@@ -5945,7 +5945,7 @@
       "assets/products/rottler-em69hp/01.webp",
       "assets/products/rottler-em69hp/02.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -5979,7 +5979,7 @@
     "images": [
       "assets/products/rottler-em79/01.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [
       {
         "label": "Rottler EM79",
@@ -6023,7 +6023,7 @@
     "images": [
       "assets/products/rottler-em79atc/01.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -6059,7 +6059,7 @@
       "assets/products/rottler-f10a/02.webp",
       "assets/products/rottler-f10a/03.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [
       {
         "label": "Rottler - F10A",
@@ -6103,7 +6103,7 @@
     "images": [
       "assets/products/rottler-f10x/01.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -6139,7 +6139,7 @@
       "assets/products/rottler-f69a/01.webp",
       "assets/products/rottler-f69a/02.webp"
     ],
-    "logo": "",
+    "logo": "rottler",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -9360,7 +9360,7 @@
       "assets/products/larslap-grinding-materials/04.webp",
       "assets/products/larslap-grinding-materials/05.webp"
     ],
-    "logo": "",
+    "logo": "larslap",
     "datasheets": [],
     "tags": [
       "Portable (Insitu) Machines"
@@ -9392,7 +9392,7 @@
     "images": [
       "assets/products/larslap-model-c/01.webp"
     ],
-    "logo": "",
+    "logo": "larslap",
     "datasheets": [],
     "tags": [
       "Portable (Insitu) Machines"
@@ -9434,7 +9434,7 @@
     "images": [
       "assets/products/larslap-model-d/01.webp"
     ],
-    "logo": "",
+    "logo": "larslap",
     "datasheets": [],
     "tags": [
       "Portable (Insitu) Machines"
@@ -9477,7 +9477,7 @@
       "assets/products/larslap-model-df/03.webp",
       "assets/products/larslap-model-df/04.webp"
     ],
-    "logo": "",
+    "logo": "larslap",
     "datasheets": [],
     "tags": [
       "Portable (Insitu) Machines"
@@ -9522,7 +9522,7 @@
       "assets/products/larslap-model-fl/03.webp",
       "assets/products/larslap-model-fl/04.webp"
     ],
-    "logo": "",
+    "logo": "larslap",
     "datasheets": [],
     "tags": [
       "Portable (Insitu) Machines"
@@ -9566,7 +9566,7 @@
     "images": [
       "assets/products/larslap-model-fl-h/01.webp"
     ],
-    "logo": "",
+    "logo": "larslap",
     "datasheets": [],
     "tags": [
       "Portable (Insitu) Machines"
@@ -9613,7 +9613,7 @@
       "assets/products/larslap-model-g/03.webp",
       "assets/products/larslap-model-g/04.webp"
     ],
-    "logo": "",
+    "logo": "larslap",
     "datasheets": [],
     "tags": [
       "Portable (Insitu) Machines"
@@ -9659,7 +9659,7 @@
       "assets/products/larslap-model-k/02.webp",
       "assets/products/larslap-model-k/03.webp"
     ],
-    "logo": "",
+    "logo": "larslap",
     "datasheets": [],
     "tags": [
       "Portable (Insitu) Machines"
@@ -9703,7 +9703,7 @@
     "images": [
       "assets/products/larslap-model-s/01.webp"
     ],
-    "logo": "",
+    "logo": "larslap",
     "datasheets": [],
     "tags": [
       "Portable (Insitu) Machines"
@@ -9742,7 +9742,7 @@
     "images": [
       "assets/products/larslap-model-stc/01.webp"
     ],
-    "logo": "",
+    "logo": "larslap",
     "datasheets": [],
     "tags": [
       "Portable (Insitu) Machines"
@@ -9974,7 +9974,7 @@
       "assets/products/sunnen-cv-616/05.webp",
       "assets/products/sunnen-cv-616/01.webp"
     ],
-    "logo": "",
+    "logo": "sunnen",
     "datasheets": [],
     "tags": [
       "Engine Rebuilding Machines",
@@ -13651,7 +13651,7 @@
       "assets/products/flender-bipex-s/01.webp",
       "assets/products/flender-bipex-s/02.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -13689,7 +13689,7 @@
       "assets/products/flender-sipex/01.webp",
       "assets/products/flender-sipex/02.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -13728,7 +13728,7 @@
       "assets/products/flender-n-bipex/02.webp",
       "assets/products/flender-n-bipex/03.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -13770,7 +13770,7 @@
       "assets/products/flender-n-eupex-ds/01.webp",
       "assets/products/flender-n-eupex-ds/02.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -13812,7 +13812,7 @@
       "assets/products/flender-n-eupex/02.webp",
       "assets/products/flender-n-eupex/03.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -13853,7 +13853,7 @@
       "assets/products/flender-rupex/01.webp",
       "assets/products/flender-rupex/02.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -13895,7 +13895,7 @@
       "assets/products/flender-elpex/01.webp",
       "assets/products/flender-elpex/02.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -13936,7 +13936,7 @@
       "assets/products/flender-elpex-b/01.webp",
       "assets/products/flender-elpex-b/02.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -13978,7 +13978,7 @@
       "assets/products/flender-elpex-s/01.webp",
       "assets/products/flender-elpex-s/02.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -14024,7 +14024,7 @@
       "assets/products/flender-fludex/01.webp",
       "assets/products/flender-fludex/02.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -14064,7 +14064,7 @@
       "assets/products/flender-gkg/01.webp",
       "assets/products/flender-gkg/02.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -14106,7 +14106,7 @@
       "assets/products/flender-lbk/01.webp",
       "assets/products/flender-lbk/02.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -14148,7 +14148,7 @@
       "assets/products/flender-mbg/01.webp",
       "assets/products/flender-mbg/02.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -14193,7 +14193,7 @@
       "assets/products/flender-zbg/02.webp",
       "assets/products/flender-zbg/03.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -14237,7 +14237,7 @@
       "assets/products/flender-arpex-art/02.webp",
       "assets/products/flender-arpex-art/03.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -14279,7 +14279,7 @@
       "assets/products/flender-n-arpex/01.webp",
       "assets/products/flender-n-arpex/02.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -14321,7 +14321,7 @@
       "assets/products/flender-zapex-zn/02.webp",
       "assets/products/flender-zapex-zn/03.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -14364,7 +14364,7 @@
       "assets/products/flender-zapex-zw/01.webp",
       "assets/products/flender-zapex-zw/02.webp"
     ],
-    "logo": "",
+    "logo": "flender",
     "datasheets": [],
     "tags": [
       "Shaft Rubber Coupling"
@@ -14397,7 +14397,7 @@
       "assets/products/makino-additive-manufacturing/01.webp",
       "assets/products/makino-additive-manufacturing/02.webp"
     ],
-    "logo": "",
+    "logo": "makino",
     "datasheets": [],
     "tags": [
       "Surface Technology & Coating"
@@ -14429,7 +14429,7 @@
       "assets/products/sugino-pump/03.webp",
       "assets/products/sugino-pump/04.webp"
     ],
-    "logo": "",
+    "logo": "sugino",
     "datasheets": [
       {
         "label": "Sugino - Pump 1",
@@ -14472,7 +14472,7 @@
       "assets/products/sugino-rcs/05.webp",
       "assets/products/sugino-rcs/06.webp"
     ],
-    "logo": "",
+    "logo": "sugino",
     "datasheets": [
       {
         "label": "Sugino - Reactor Cleaning Sys",
@@ -14508,7 +14508,7 @@
       "assets/products/sugino-tc-bg/01.webp",
       "assets/products/sugino-tc-bg/02.webp"
     ],
-    "logo": "",
+    "logo": "sugino",
     "datasheets": [
       {
         "label": "Sugino - Tube Cleaning",
@@ -14544,7 +14544,7 @@
       "assets/products/sugino-rc-tb-tc/01.webp",
       "assets/products/sugino-rc-tb-tc/02.webp"
     ],
-    "logo": "",
+    "logo": "sugino",
     "datasheets": [
       {
         "label": "Sugino - Tube Cutting",
@@ -14583,7 +14583,7 @@
       "assets/products/sugino-pu-spu-qpu/04.webp",
       "assets/products/sugino-pu-spu-qpu/05.webp"
     ],
-    "logo": "",
+    "logo": "sugino",
     "datasheets": [
       {
         "label": "Sugino - Tube Pulling",
