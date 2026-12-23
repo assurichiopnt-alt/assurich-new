@@ -1,4 +1,4 @@
-/* ASSURICH view switch: Classic <-> 3D Showroom  (AVISION · view-switch · Rev4)
+/* ASSURICH view switch: Classic <-> 3D Showroom  (AVISION · view-switch · Rev5)
    Adds: (1) a nudge on the Classic page after N seconds, (2) a design vote on the Showroom page after M seconds.
    Usage (end of <body>):
    <script src="js/view-switch.js" data-view="classic" data-classic="./" data-showroom="showroom/"></script>
@@ -120,10 +120,13 @@
         '<div class="row"><button data-c="classic">Classic</button><button class="pri" data-c="showroom">3D Showroom</button></div>');
       p.el.querySelectorAll('[data-c]').forEach(function (b) {
         b.onclick = function () {
-          sendVote(b.getAttribute('data-c'));
-          p.el.querySelector('.row').outerHTML = '<p style="margin:0;font-weight:700;color:#0390c6">Thank you! Your vote has been counted.</p>';
+          var c = b.getAttribute('data-c');
+          sendVote(c);
+          set(KEY, c); // remember the voted design as this visitor's view
+          var go = c !== view; // voted the other design -> take them there
+          p.el.querySelector('.row').outerHTML = '<p style="margin:0;font-weight:700;color:#0390c6">Thank you! Your vote has been counted.' + (go ? '<br><span style="font-weight:500;color:#5a6b85">Taking you to the Classic site…</span>' : '') + '</p>';
           p.el.querySelector('b').textContent = 'Thanks for your feedback 🙏';
-          setTimeout(p.close, 2200);
+          setTimeout(go ? function () { location.href = urls[c]; } : p.close, go ? 1800 : 2200);
         };
       });
     }, VOTE_S * 1000);
