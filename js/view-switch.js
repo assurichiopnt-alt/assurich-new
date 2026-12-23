@@ -1,10 +1,10 @@
-/* ASSURICH view switch: Classic <-> 3D Showroom  (AVISION · view-switch · Rev3)
+/* ASSURICH view switch: Classic <-> 3D Showroom  (AVISION · view-switch · Rev4)
    Adds: (1) a nudge on the Classic page after N seconds, (2) a design vote on the Showroom page after M seconds.
    Usage (end of <body>):
    <script src="js/view-switch.js" data-view="classic" data-classic="./" data-showroom="showroom/"></script>
    on the showroom page:
    <script src="../js/view-switch.js" data-view="showroom" data-classic="../" data-showroom="./"></script>
-   Optional attributes: data-nudge="12"  data-vote="30"  data-vote-url="/api/vote"
+   Optional attributes: data-nudge="12"  data-vote="30"  data-vote-url="/api/vote,https://script.google.com/macros/s/XXXX/exec" (comma = send to several)
 */
 (function () {
   var me = document.currentScript;
@@ -101,8 +101,13 @@
   /* (2) Showroom page: ask for a vote after VOTE_S seconds, once */
   function sendVote(choice) {
     set(K_VOTE, choice);
-    var body = JSON.stringify({ choice: choice, page: view, lang: navigator.language || '', w: innerWidth, t: Date.now() });
-    try { if (navigator.sendBeacon) navigator.sendBeacon(VOTE_URL, new Blob([body], { type: 'application/json' })); else fetch(VOTE_URL, { method: 'POST', body: body, headers: { 'Content-Type': 'application/json' }, keepalive: true }); } catch (e) {}
+    var body = JSON.stringify({ choice: choice, page: view, lang: navigator.language || '', w: innerWidth, ua: (navigator.userAgent || '').slice(0, 180), t: Date.now() });
+    VOTE_URL.split(',').forEach(function (u) {
+      u = u.trim(); if (!u) return;
+      // text/plain = "simple" request: no CORS preflight, works with Google Apps Script and Cloudflare
+      try { if (navigator.sendBeacon && navigator.sendBeacon(u, new Blob([body], { type: 'text/plain;charset=UTF-8' }))) return; } catch (e) {}
+      try { fetch(u, { method: 'POST', body: body, mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=UTF-8' }, keepalive: true }); } catch (e) {}
+    });
     try { if (window.gtag) gtag('event', 'design_vote', { choice: choice }); } catch (e) {}
     try { (window.dataLayer = window.dataLayer || []).push({ event: 'design_vote', choice: choice }); } catch (e) {}
   }

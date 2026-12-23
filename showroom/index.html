@@ -189,7 +189,7 @@ nav{display:flex;gap:2px;margin-left:auto}
  <div class="bintro"><small>ASSURICH · SINCE 1983</small><h1>Cobots, welding robots &amp; machine tools</h1>
   <p>Industrial equipment supplier in Singapore &amp; ASEAN — Assurich Industries (SG) · Averich Engineering (MY) · Assurich Robotics</p></div>
  <div class="bstage" id="bstage"><div class="bring" id="bring"></div></div>
- <div id="m3d" aria-hidden="true"><div class="pf"><div class="pil"><span class="pk">PILLAR</span><span class="pn">01</span><span class="pt">Robotics</span></div><img class="ph" alt=""><img class="rf" alt=""><svg class="cl"></svg><div class="cot"></div></div><div class="sh"></div></div><div id="m3name" aria-live="polite"></div>
+ <div id="m3d" aria-hidden="true"><div class="pf"><div class="pil"><span class="pk">PILLAR</span><span class="pn">01</span><span class="pt">Robotics</span></div><img class="ph" alt=""><img class="rf" alt=""><svg class="cl" style="display:none"></svg><div class="cot"></div></div><div class="sh"></div></div><div id="m3name" aria-live="polite"></div>
  <div class="bcap"><div class="tt"><small id="bTag"></small><h2 id="bTitle"></h2><p id="bText"></p>
   <div class="brow"><a class="bmore" href="#">Explore More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
    <button class="barr" id="bprev" aria-label="Previous pillar"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
@@ -246,7 +246,7 @@ nav{display:flex;gap:2px;margin-left:auto}
  <button class="aibtn" aria-label="Open AI customer support"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16h5"/></svg><em>AI</em></button></div>
 <a class="wa" href="#" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1-1 2 .8c-.3 1.3-1.3 2-2.5 1.9C10.6 15.4 8.6 13.4 8.3 10c0-1.2.6-2.2 1.9-2.5l.8 2z"/></svg>WhatsApp</a>
 <div class="grp" aria-label="ASSURICH GROUP companies">ASSURICH GROUP: Assurich Industries (SG) · Averich Engineering (MY) · Assurich Robotics</div>
-<div class="stamp">AVISION · Concept C+ navy/sky · desktop B / mobile C · Rev35</div>
+<div class="stamp">AVISION · Concept C+ navy/sky · desktop B / mobile C · Rev36</div>
 
 <style>
 @media (max-width:900px){
@@ -368,7 +368,7 @@ addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5)*2;ty=(e.clientY/
 const mcot=mv.querySelector('.cot'),mcl=mv.querySelector('.cl');let coItems=[];
 const bhl=document.getElementById('bhl'),bcapEl=document.querySelector('.bcap');let hlI=0,hlT=0;
 function coBuild(src){mcot.innerHTML='';mcl.innerHTML='';bhl.innerHTML='';hlI=0;hlT=0;coItems=(CO[src]||[]).map((c,i)=>{const d=document.createElement('div');d.className='co '+c[2];d.textContent=c[3];mcot.appendChild(d);
- const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.innerHTML='<line/><circle class="rg" r="13"/><circle class="dt" r="10"/><text text-anchor="middle" dominant-baseline="central">'+(i+1)+'</text>';g.style.transitionDelay=(0.15+i*0.15)+'s';mcl.appendChild(g);
+ const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.innerHTML='<line/><circle class="rg" r="13"/><circle class="dt" r="10"/><text text-anchor="middle" dominant-baseline="central">'+(i+1)+'</text>';/* Rev36: hotspot dots removed */
  const h=document.createElement('div');h.className='hc';h.innerHTML='<b>'+(i+1)+'</b><span></span>';h.querySelector('span').textContent=c[3];h.style.transitionDelay=(0.2+i*0.12)+'s';bhl.appendChild(h);return {c,d,g,h}})}
 function coLayout(w,h){if(!mph.naturalWidth)return;const sc=parseFloat(getComputedStyle(mv).getPropertyValue('--sc'))||1,rs=parseFloat(mv.style.getPropertyValue('--res'))||1;
  const s0=Math.min(w/mph.naturalWidth,h/mph.naturalHeight)*sc*rs;let iw=mph.naturalWidth*s0,ih=mph.naturalHeight*s0,ix=(w-iw)/2;
@@ -541,7 +541,7 @@ footer,.band{background:var(--navy)}
 }
 </style>
 <style>
-/* Rev35 bigger */
+/* Rev36 bigger */
 @media (min-width:901px){
  .deskB .bstage{top:236px!important;transform:scale(1.22);transform-origin:50% 0}
  .deskB .bcap{bottom:14px!important;padding:12px 18px!important}
@@ -596,7 +596,7 @@ footer,.band{background:var(--navy)}
 
 </style>
 <style>
-/* Rev35 mobile: rotating ring instead of scroll */
+/* Rev36 mobile: rotating ring instead of scroll */
 .bcard .mpo{display:none}
 @media (max-width:900px){
  .deskB{display:block!important;height:100svh;min-height:460px}
@@ -638,7 +638,7 @@ footer,.band{background:var(--navy)}
 @media (max-width:900px) and (max-height:600px){#m3d .cot,#m3d .cl,#m3d .pil{display:none}}
 </style>
 <style>
-/* Rev35 numbered hotspots + highlight list in caption (no labels over the product) */
+/* Rev36 numbered hotspots + highlight list in caption (no labels over the product) */
 #m3d .cot{display:none!important}
 #m3d .cl line{display:none}
 #m3d .cl circle.dt{fill:#0b2a63;stroke:#fff;stroke-width:2.5;filter:drop-shadow(0 3px 6px rgba(11,42,99,.35))}
@@ -663,11 +663,11 @@ footer,.band{background:var(--navy)}
 }
 </style>
 <style>
-/* Rev35: no hotspot dots on product; highlight list uses check marks */
+/* Rev36: no hotspot dots on product; highlight list uses check marks */
 #m3d .cl{display:none!important}
 .bhl .hc b{font-size:0}
 .bhl .hc b::after{content:"";width:8px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
 </style>
-<script src="../js/view-switch.js" data-view="showroom" data-classic="../" data-showroom="./" data-vote="30"></script>
+<script src="../js/view-switch.js" data-view="showroom" data-classic="../" data-showroom="./" data-vote="30" data-vote-url="/api/vote,https://script.google.com/macros/s/AKfycbznAn50Gk3_i9pAuACq2y3zUqNkWw2JdmqoH44u_1-ILro2dWaD5YNWRwvc9VD_hMfo/exec"></script>
 </body>
 </html>
