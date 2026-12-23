@@ -246,7 +246,7 @@ nav{display:flex;gap:2px;margin-left:auto}
  <button class="aibtn" aria-label="Open AI customer support"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16h5"/></svg><em>AI</em></button></div>
 <a class="wa" href="#" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1-1 2 .8c-.3 1.3-1.3 2-2.5 1.9C10.6 15.4 8.6 13.4 8.3 10c0-1.2.6-2.2 1.9-2.5l.8 2z"/></svg>WhatsApp</a>
 <div class="grp" aria-label="ASSURICH GROUP companies">ASSURICH GROUP: Assurich Industries (SG) · Averich Engineering (MY) · Assurich Robotics</div>
-<div class="stamp">AVISION · Concept C+ navy/sky · desktop B / mobile C · Rev34</div>
+<div class="stamp">AVISION · Concept C+ navy/sky · desktop B / mobile C · Rev35</div>
 
 <style>
 @media (max-width:900px){
@@ -541,7 +541,7 @@ footer,.band{background:var(--navy)}
 }
 </style>
 <style>
-/* Rev34 bigger */
+/* Rev35 bigger */
 @media (min-width:901px){
  .deskB .bstage{top:236px!important;transform:scale(1.22);transform-origin:50% 0}
  .deskB .bcap{bottom:14px!important;padding:12px 18px!important}
@@ -596,7 +596,7 @@ footer,.band{background:var(--navy)}
 
 </style>
 <style>
-/* Rev34 mobile: rotating ring instead of scroll */
+/* Rev35 mobile: rotating ring instead of scroll */
 .bcard .mpo{display:none}
 @media (max-width:900px){
  .deskB{display:block!important;height:100svh;min-height:460px}
@@ -638,7 +638,7 @@ footer,.band{background:var(--navy)}
 @media (max-width:900px) and (max-height:600px){#m3d .cot,#m3d .cl,#m3d .pil{display:none}}
 </style>
 <style>
-/* Rev34 numbered hotspots + highlight list in caption (no labels over the product) */
+/* Rev35 numbered hotspots + highlight list in caption (no labels over the product) */
 #m3d .cot{display:none!important}
 #m3d .cl line{display:none}
 #m3d .cl circle.dt{fill:#0b2a63;stroke:#fff;stroke-width:2.5;filter:drop-shadow(0 3px 6px rgba(11,42,99,.35))}
@@ -662,6 +662,12 @@ footer,.band{background:var(--navy)}
  #m3d .cl g:nth-child(n+3){display:none}
 }
 </style>
-<script src="../js/view-switch.js" data-view="showroom" data-classic="../" data-showroom="./"></script>
+<style>
+/* Rev35: no hotspot dots on product; highlight list uses check marks */
+#m3d .cl{display:none!important}
+.bhl .hc b{font-size:0}
+.bhl .hc b::after{content:"";width:8px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+</style>
+<script src="../js/view-switch.js" data-view="showroom" data-classic="../" data-showroom="./" data-vote="30"></script>
 </body>
 </html>

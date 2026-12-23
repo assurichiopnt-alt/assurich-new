@@ -1,9 +1,10 @@
-// AVISION · ASSURICH website Worker · Rev7
+// AVISION · ASSURICH website Worker · Rev8
 // Serves the static site and answers POST /api/chat.php (the AI chat already built into index.html).
 // Secrets/bindings (Cloudflare dashboard → Worker → Settings):
 //   ANTHROPIC_API_KEY  (Secret, required for the chat)
 //   CLAUDE_MODEL       (optional, default claude-haiku-5-5)
 //   DB                 (optional D1 binding; when present, leads are saved to table "leads")
+//   VOTE_KEY           (optional Secret; enables GET /api/vote/results?key=...). Design votes: POST /api/vote → D1 table "design_votes", view at /admin/votes
 
 const MAX_MESSAGES = 20;
 const MAX_MESSAGE_CHARS = 2000;
@@ -535,6 +536,82 @@ async function productPage(request, env, url) {
     .transform(page);
 }
 
+// ---------- Design vote (Classic vs 3D Showroom) — sent by js/view-switch.js, stored in D1 ----------
+// POST /api/vote {choice:"classic"|"showroom", w:<viewport width>} → 204. Max 3 votes per IP per day.
+// Results: /admin/votes (same login as /admin/leads) or GET /api/vote/results?key=<VOTE_KEY secret, if set>.
+const VOTE_CHOICES = ["classic", "showroom"];
+let voteTablesReady = false;
+async function ensureVoteTables(env) {
+  if (voteTablesReady) return;
+  await env.DB.batch([
+    env.DB.prepare("CREATE TABLE IF NOT EXISTS design_votes (day TEXT NOT NULL, choice TEXT NOT NULL, device TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, choice, device))"),
+    env.DB.prepare("CREATE TABLE IF NOT EXISTS design_vote_ips (ip_hash TEXT NOT NULL, day TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (ip_hash, day))")
+  ]);
+  voteTablesReady = true;
+}
+async function sha256Hex(text) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 32);
+}
+async function handleVote(request, env) {
+  if (request.method !== "POST") return json(405, { error: "POST only." });
+  if (!env.DB) return new Response(null, { status: 204 });
+  let body = {};
+  try { body = JSON.parse((await request.text()).slice(0, 2000)); } catch { return json(400, { error: "Bad JSON." }); }
+  const choice = body && body.choice;
+  if (!VOTE_CHOICES.includes(choice)) return json(400, { error: "Bad choice." });
+  const device = Number(body.w) > 0 && Number(body.w) < 900 ? "mobile" : "desktop";
+  const day = new Date().toISOString().slice(0, 10);
+  await ensureVoteTables(env);
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  const ipHash = await sha256Hex(`${ip}|${env.VOTE_SALT || "assurich-vote"}`);
+  const seen = await env.DB.prepare(
+    "INSERT INTO design_vote_ips (ip_hash, day, n) VALUES (?1, ?2, 1) ON CONFLICT(ip_hash, day) DO UPDATE SET n = n + 1 RETURNING n"
+  ).bind(ipHash, day).first();
+  if (seen && seen.n > 3) return new Response(null, { status: 204 });
+  const twoDaysAgo = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10);
+  await env.DB.batch([
+    env.DB.prepare("INSERT INTO design_votes (day, choice, device, n) VALUES (?1, ?2, ?3, 1) ON CONFLICT(day, choice, device) DO UPDATE SET n = n + 1").bind(day, choice, device),
+    env.DB.prepare("DELETE FROM design_vote_ips WHERE day < ?1").bind(twoDaysAgo)
+  ]);
+  return new Response(null, { status: 204 });
+}
+async function voteResults(env) {
+  await ensureVoteTables(env);
+  const { results } = await env.DB.prepare("SELECT day, choice, device, n FROM design_votes ORDER BY day DESC").all();
+  const rows = results || [];
+  const total = { classic: 0, showroom: 0 }, device = { mobile: { classic: 0, showroom: 0 }, desktop: { classic: 0, showroom: 0 } }, days = {};
+  const since = new Date(Date.now() - 29 * 864e5).toISOString().slice(0, 10);
+  for (const r of rows) {
+    total[r.choice] += r.n;
+    device[r.device][r.choice] += r.n;
+    if (r.day >= since) { days[r.day] = days[r.day] || { classic: 0, showroom: 0 }; days[r.day][r.choice] += r.n; }
+  }
+  const all = total.classic + total.showroom;
+  return { total, all, percent: { classic: all ? Math.round(total.classic * 1000 / all) / 10 : 0, showroom: all ? Math.round(total.showroom * 1000 / all) / 10 : 0 },
+    device, last30days: Object.entries(days).map(([day, v]) => ({ day, ...v })), updated: new Date().toISOString() };
+}
+async function handleVoteResults(request, env, url) {
+  const key = url.searchParams.get("key") || "";
+  if (!env.VOTE_KEY || !env.DB || !safeEqual(key, env.VOTE_KEY)) return json(404, { error: "Not found." });
+  return new Response(JSON.stringify(await voteResults(env), null, 2), { headers: adminHeaders({ "Content-Type": "application/json; charset=utf-8" }) });
+}
+function votesPage(r) {
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const bar = (c, s) => { const a = c + s; const pc = a ? Math.round(s * 100 / a) : 50;
+    return `<div class="bar"><span style="width:${100 - pc}%">Classic ${c}</span><span class="s" style="width:${pc}%">3D ${s}</span></div>`; };
+  const daysRows = r.last30days.map((d) => `<tr><td>${esc(d.day)}</td><td>${d.classic}</td><td>${d.showroom}</td></tr>`).join("") || `<tr><td colspan="3" class="m">No votes yet.</td></tr>`;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Design vote · ASSURICH</title>
+<style>body{margin:0;font:14px/1.5 Inter,system-ui,Segoe UI,Arial,sans-serif;background:#0b1220;color:#e7ecf5}main{max-width:760px;margin:0 auto;padding:24px 18px 48px}
+h1{font-size:20px;margin:0 0 4px}.m{color:#8ea0c4;font-size:12px}.big{display:flex;gap:12px;margin:18px 0}.card{flex:1;background:#13203b;border:1px solid #2a3a5e;border-radius:12px;padding:14px}
+.card b{display:block;font-size:30px}.bar{display:flex;height:30px;border-radius:8px;overflow:hidden;margin:6px 0 14px;background:#13203b}.bar span{display:flex;align-items:center;padding:0 10px;white-space:nowrap;background:#2a3a5e;font-size:12px;min-width:0}
+.bar .s{background:#04aeee;color:#00182a;justify-content:flex-end}table{width:100%;border-collapse:collapse}td,th{padding:7px 8px;border-bottom:1px solid #1c2740;text-align:left}th{color:#8ea0c4;font-size:11px;text-transform:uppercase}</style></head>
+<body><main><h1>Website design vote</h1><div class="m">Classic vs 3D Showroom · ${r.all} votes · updated ${esc(r.updated.slice(0, 16).replace("T", " "))} UTC · <a href="/admin/votes.json" style="color:#04aeee">JSON</a> · <a href="/admin/leads" style="color:#04aeee">Leads</a></div>
+<div class="big"><div class="card">Classic<b>${r.total.classic}</b><span class="m">${r.percent.classic}%</span></div><div class="card">3D Showroom<b>${r.total.showroom}</b><span class="m">${r.percent.showroom}%</span></div></div>
+<h3>All</h3>${bar(r.total.classic, r.total.showroom)}<h3>Desktop</h3>${bar(r.device.desktop.classic, r.device.desktop.showroom)}<h3>Mobile</h3>${bar(r.device.mobile.classic, r.device.mobile.showroom)}
+<h3>Last 30 days</h3><table><thead><tr><th>Day</th><th>Classic</th><th>3D Showroom</th></tr></thead><tbody>${daysRows}</tbody></table></main></body></html>`;
+}
+
 // ---------- Leads admin (/admin/leads) — protected by HTTP Basic Auth, password = secret ADMIN_PASSWORD ----------
 const LEAD_STATUSES = ["new", "contacted", "quoted", "won", "lost"];
 function adminHeaders(extra = {}) {
@@ -562,6 +639,11 @@ async function handleAdmin(request, env, url) {
     return new Response("Login required", { status: 401, headers: adminHeaders({ "WWW-Authenticate": 'Basic realm="ASSURICH leads", charset="UTF-8"' }) });
   if (!env.DB) return new Response("Database not bound", { status: 500, headers: adminHeaders() });
   const path = url.pathname.replace(/\/+$/, "");
+  if (path === "/admin/votes")
+    return new Response(votesPage(await voteResults(env)), { headers: adminHeaders({ "Content-Type": "text/html; charset=utf-8",
+      "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" }) });
+  if (path === "/admin/votes.json")
+    return new Response(JSON.stringify(await voteResults(env), null, 2), { headers: adminHeaders({ "Content-Type": "application/json; charset=utf-8" }) });
   if (path === "/admin" || path === "/admin/leads")
     return new Response(ADMIN_PAGE, { headers: adminHeaders({ "Content-Type": "text/html; charset=utf-8",
       "Content-Security-Policy": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" }) });
@@ -648,6 +730,14 @@ export default {
     if (url.pathname === "/api/lead") {
       try { return await handleLeadForm(request, env); }
       catch (e) { console.log("Lead form error", String(e)); return json(500, { error: "Could not send. Please email sales@assurich.com." }); }
+    }
+    if (url.pathname === "/api/vote") {
+      try { return await handleVote(request, env); }
+      catch (e) { console.log("Vote error", String(e)); return new Response(null, { status: 204 }); }
+    }
+    if (url.pathname === "/api/vote/results") {
+      try { return await handleVoteResults(request, env, url); }
+      catch (e) { console.log("Vote results error", String(e)); return json(500, { error: "Error." }); }
     }
     if (url.pathname.startsWith("/api/")) return json(404, { error: "Not found." });
     if (request.method === "GET" || request.method === "HEAD") {
