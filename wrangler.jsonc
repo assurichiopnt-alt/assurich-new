@@ -4,6 +4,8 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "assurich-new",
   "main": "src/worker.js",
+  "workers_dev": false,
+  "preview_urls": false,
   "compatibility_date": "2026-12-01",
   // Unmatched page visits must still reach the Worker (redirects of old links) before 404.html is shown
   "compatibility_flags": ["assets_navigation_has_no_effect"],
