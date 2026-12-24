@@ -504,7 +504,9 @@ function productTitle(p) {
 
 async function productPage(request, env, url) {
   const page = await env.ASSETS.fetch(request);
-  const id = url.searchParams.get("product");
+  let id = url.searchParams.get("product");
+  // Old bug made links like ?product=A?product=B: send them to the last real product
+  if (id && id.includes("?product=")) return Response.redirect(`${url.origin}/marketplace?product=${encodeURIComponent(id.split("?product=").pop())}`, 301);
   if (!id || !page.ok || !(page.headers.get("content-type") || "").includes("text/html")) return page;
   const catalog = await loadCatalog(env, url.origin);
   const p = catalog.find((item) => item.id === id);

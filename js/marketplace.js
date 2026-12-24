@@ -811,7 +811,7 @@ async function loadBrands() {
 
 /* Structured data for search engines (no prices or ratings) */
 function renderStructuredData() {
-  const page = document.querySelector('link[rel="canonical"]').href;
+  const page = new URL("/marketplace", location.origin).href; // never the product canonical, or links become ?product=A?product=B
   const script = document.createElement("script");
   script.type = "application/ld+json";
   script.textContent = JSON.stringify({
