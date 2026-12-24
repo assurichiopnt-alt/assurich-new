@@ -199,7 +199,7 @@ nav{display:flex;gap:2px;margin-left:auto}
 </section>
 
 <div class="track" id="top">
- <div class="stage" id="stage"><div class="mpost" id="mpost"><img src="img/pillar-01-robotics.webp" alt="" data-k="1"><img src="img/pillar-02-engine.webp" alt="" data-k="2"><img src="img/pillar-03-machine.webp" alt="" data-k="3"><img src="img/pillar-04-flow.webp" alt="" data-k="4"><img src="img/pillar-05-robocare.webp" alt="" data-k="5"><img src="img/pillar-06-about.webp" alt="" data-k="0"></div>
+ <div class="stage" id="stage"><div class="mpost" id="mpost"><img src="img/pillar-01-robotics.webp" alt="" data-k="1"><img src="img/pillar-02-engine.webp" alt="" data-k="2"><img src="img/pillar-03-machine.webp" alt="" data-k="3"><img src="img/pillar-04-flow.webp" alt="" data-k="4"><img src="img/pillar-05-robocare.webp" alt="" data-k="5"><img src="img/pillar-06-about-xmas.webp" alt="" data-k="0"></div>
   <div class="room"></div><div class="lamp"></div><div class="floor"></div>
   <div class="ped"></div><div class="orb"></div>
   <div id="scenes"></div>
@@ -318,11 +318,11 @@ const P=[
  {tag:'PUMPS · VALVES · COUPLINGS',title:'Valves & Pumps',sub:'Goyen · Flender · Sugino',text:'Pumps, valves and couplings with practical solutions for industrial flow control.',img:'goyen-ca45dd010-300',feat:[['Pumps & Valves','M4 12h16M8 8v8M16 8v8'],['Genuine Brands','M12 3 19 6v5c0 4.7-3.1 8-7 10-3.9-2-7-5.3-7-10V6z'],['Spare Parts Supply','M4 7h16v13H4zM9 7V4h6v3']]},
  {tag:'HEALTHCARE ROBOTICS',title:'Robocare',sub:'Mobility & care robots',text:'Thoughtful healthcare robotics that support responsive care and daily operations.',img:'robocare-iman-humanoid',feat:[['Elderly Care','M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z'],['Safety First','M12 3 19 6v5c0 4.7-3.1 8-7 10-3.9-2-7-5.3-7-10V6z'],['Smart Monitoring','M3 12h4l2-5 4 10 2-5h6']]},
 ];
-const MPO=['pillar-06-about','pillar-01-robotics','pillar-02-engine','pillar-03-machine','pillar-04-flow','pillar-05-robocare'];
-const POST=['pillar-01-robotics','pillar-02-engine','pillar-03-machine','pillar-04-flow','pillar-05-robocare','pillar-06-about'];
+const MPO=['pillar-06-about-xmas','pillar-01-robotics','pillar-02-engine','pillar-03-machine','pillar-04-flow','pillar-05-robocare'];
+const POST=['pillar-01-robotics','pillar-02-engine','pillar-03-machine','pillar-04-flow','pillar-05-robocare','pillar-06-about-xmas'];
 const ring=document.getElementById('bring'),stage=document.getElementById('bstage'),N=P.length,GAP=24,R=820;
 const cards=P.map((p,i)=>{const c=document.createElement('div');c.className='bcard';
- c.innerHTML=(p.about?`<div class="pic ab43c"><img src="img/about-cut.webp" alt="ASSURICH 43th Anniversary"></div>`
+ c.innerHTML=(p.about?`<div class="pic ab43c"><img src="img/about-xmas.webp" alt="About ASSURICH — our CEO"></div>`
   :`<div class="pic${p.cover?' cover':''}"><img src="img/${p.img}.webp" alt="${p.title}"></div>`)+`<div class="t"><small>${p.tag}</small><b>${p.title}</b><i>${p.sub}</i></div>`+`<img class="mpo" src="img/${MPO[i]}.webp" alt="" draggable="false">`;
  c.addEventListener('click',()=>{if(!moved)go(i)});ring.appendChild(c);return c});
 const nums=document.getElementById('bnums');nums.innerHTML=P.map((p,i)=>`<button aria-label="Show ${p.title}">${i+1}</button>`).join('');
