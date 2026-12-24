@@ -13,7 +13,7 @@ Also: ASSURICH Robocare healthcare robotics (care, hygiene, mobility and AI huma
 - [Home](https://www.assurich.com/): company overview, the four pillars and offices
 - [Marketplace](https://www.assurich.com/marketplace): 450+ products with specifications, datasheets and quote requests
 - [FAQ](https://www.assurich.com/faq): cobot cost, welding robot vs cobot, AGV forklifts, line boring, on-site machining, engine rebuilding workshop equipment, lift tables, machine tools, used robot trade-in, offices and quotations
-- [IIMT CI series cobots](https://www.assurich.com/iimt-cobot): collaborative robots 3–20 kg, models, specs and applications
+- [ASSURICH Robotics CI series cobots](https://www.assurich.com/iimt-cobot): collaborative robots 3–20 kg, models, specs and applications
 - [Insitools PB-300 Super](https://www.assurich.com/insitools-pb300-super): portable line boring and bore welding, 40–300 mm
 - [EdmoLift for data centers](https://www.assurich.com/edmolift-data-center): work positioners, lift trolleys and goods lifts from EdmoLift (Sweden)
 
