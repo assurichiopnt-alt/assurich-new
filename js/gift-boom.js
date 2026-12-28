@@ -260,13 +260,18 @@
       txt.classList.add('in'); snd.fx('boom');
     }
 
-    var t = 0, last = 0, landed = 0, blown = 0, out = 0, outT = 0, nextFW = T_BOOM + .55, nextKnock = T_SHAKE, dead = 0;
+    var born = performance.now(), boomAt = 0, t = 0, last = 0, landed = 0, blown = 0, out = 0, outT = 0, nextFW = T_BOOM + .55, nextKnock = T_SHAKE, dead = 0;
     function reveal() { /* hand over to the page; confetti keeps falling on top of it */
       if (out) return; out = 1; el.classList.add('out');
       try { onReveal && onReveal(); } catch (e) { setTimeout(function () { throw e; }); }
     }
     function kill() { if (dead) return; dead = 1; reveal(); removeEventListener('resize', size); removeEventListener('keydown', key, true); snd.close(); el.remove(); }
-    function skip() { if (out) return; snd.set(false); conf.length = Math.min(conf.length, 160); reveal(); if (!blown) kill(); }
+    function skip() { /* before the bang: jump straight to it, so everyone sees it. After it: enter the site */
+      if (out || performance.now() - born < 700) return; /* ignore a double click left over from the intro's SKIP */
+      if (!blown) { t = T_BOOM; return; }
+      if (performance.now() - boomAt < 1200) return; /* same for a double click on the box */
+      snd.set(false); conf.length = Math.min(conf.length, 160); reveal();
+    }
     function key(e) { if (e.key === 'Escape' || e.key === 'Enter') { if (!out) { e.preventDefault(); skip(); } } }
     addEventListener('keydown', key, true);
     el.addEventListener('click', skip);
@@ -290,7 +295,7 @@
           if (t > nextKnock) { snd.fx('knock'); nextKnock = t + .3 - .2 * s; }
           if (Math.random() < .3 + s) { var a = R(0, 6.283), d = R(1.8, 4.2) * U; motes.push({ a: a, d: d, d0: d }); }
         } else { body.sx = 1 + sq * .6; body.sy = 1 - sq; }
-        if (t >= T_BOOM) { blown = 1; boom(); }
+        if (t >= T_BOOM) { blown = 1; boomAt = performance.now(); boom(); }
       } else {
         pieces.forEach(function (p) { p.v[1] -= 11 * dt; for (var i = 0; i < 3; i++) { p.pos[i] += p.v[i] * dt; p.r[i] += p.vr[i] * dt; } });
         if (!out && t > nextFW && t < T_END - .5) { nextFW = t + R(.22, .5); firework(R(.08, .92) * W, R(.08, .5) * H); snd.fx('pop'); }
@@ -345,8 +350,9 @@
     setTimeout(kill, 25000); /* never leave the page covered, whatever happens */
     requestAnimationFrame(function loop(ts) {
       if (dead) return;
-      var dt = last ? Math.min(.1, (ts - last) / 1000) : 0; last = ts;
-      try { step(dt); if (dead) return; draw(); } catch (e) { kill(); throw e; }
+      var dt = last ? Math.min(.3, (ts - last) / 1000) : 0; last = ts;
+      try { for (; dt > .04; dt -= .04) step(.04); step(dt); draw(); } /* small steps: slow devices drop frames, not speed */
+      catch (e) { kill(); throw e; }
       if (outT > 3.6) return kill();
       requestAnimationFrame(loop);
     });

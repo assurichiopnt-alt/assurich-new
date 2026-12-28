@@ -1333,7 +1333,7 @@ body.intro-done :is(.showroom-carousel,.hero .status){animation:introReveal 1.1s
   <button class="snd" type="button" aria-label="Toggle sound">🔇 SOUND</button>
   <button class="skip" type="button">SKIP ›</button>
 </div>
-<script src="js/gift-boom.js"></script><!-- gift-box explosion after the intro (1 Dec - 6 Jan; preview ?gift=1) -->
+<script src="js/gift-boom.js?v=2"></script><!-- gift-box explosion after the intro (1 Dec - 6 Jan; preview ?gift=1) -->
 <script>
 (function(){
   var el=document.getElementById('intro'),b=document.body,v=el.querySelector('.vid'),snd=el.querySelector('.snd'),seen=false;
@@ -1343,12 +1343,11 @@ body.intro-done :is(.showroom-carousel,.hero .status){animation:introReveal 1.1s
   b.classList.add('intro-lock');
   var prepped=false,done=false,t;
   function prep(){if(prepped)return;prepped=true;b.classList.add('intro-prep');b.classList.remove('intro-lock')}
-  function skip(){end('skip')} /* skipping the intro also skips the gift box */
-  function end(how){if(done)return;done=true;clearTimeout(t);prep();
+  function end(){if(done)return;done=true;clearTimeout(t);prep();
     requestAnimationFrame(function(){requestAnimationFrame(function(){ /* ให้หน้าเว็บวาดเสร็จก่อน 1 เฟรม แล้วค่อยเริ่ม */
       var show=function(){b.classList.remove('intro-prep');b.classList.add('intro-done');dispatchEvent(new Event('introdone'))};
       var gift=window.GiftBoom;
-      if(how!=='skip'&&gift&&gift.on){try{gift.play(show,!v.muted)}catch(e){show()}}else show();
+      if(gift&&gift.on){try{gift.play(show,!v.muted)}catch(e){show()}}else show();
       el.classList.add('out');
     })});
     try{sessionStorage.setItem('introSeen','1')}catch(e){}
@@ -1373,8 +1372,8 @@ body.intro-done :is(.showroom-carousel,.hero .status){animation:introReveal 1.1s
   var p=v.play(); if(p&&p.catch)p.catch(still);
   setTimeout(function(){ if(!done&&v.currentTime<0.15)still() },3500); /* 3.5 วิแล้วยังไม่เริ่มเล่น */
   snd.addEventListener('click',function(e){e.stopPropagation();v.muted=!v.muted;snd.textContent=v.muted?'🔇 SOUND':'🔊 SOUND'});
-  el.addEventListener('click',skip);
-  addEventListener('keydown',function(e){if(e.key==='Escape'||e.key==='Enter'){skip()}});
+  el.addEventListener('click',end); /* SKIP goes on to the gift box, which has its own SKIP */
+  addEventListener('keydown',function(e){if(e.key==='Escape'||e.key==='Enter'){end()}});
 })();
 </script>
 <!-- ================= SHOWROOM HOMEPAGE ================= -->
