@@ -212,7 +212,7 @@ if(panel)new MutationObserver(()=>{if(isOpen()&&document.body.contains(g))hide()
 let tries=0;
 function wait(){
   tries++;
-  const intro=document.getElementById('intro');
+  const intro=document.getElementById('intro')||document.getElementById('gift');
   if(isOpen()){hide();return;}
   if((intro&&intro.isConnected&&visible(intro))||!visible(btn)){if(tries<40)setTimeout(wait,1000);return;}
   place();g.classList.add('show');
