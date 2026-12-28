@@ -1102,7 +1102,7 @@
   },
   {
     "id": "jaten-ln2000-mb2035",
-    "name": "Forklift Truck LN2000-MB2035",
+    "name": "ASSURICH Robotics Forklift Truck LN2000-MB2035",
     "brand": "ASSURICH Robotics",
     "model": "LN2000-MB2035",
     "group": "AGV",
@@ -1152,7 +1152,7 @@
   },
   {
     "id": "jaten-ln2500-mfz25sqc",
-    "name": "Forward Forklift Track LN2500-MFZ25SQC",
+    "name": "ASSURICH Robotics Forward Forklift Track LN2500-MFZ25SQC",
     "brand": "ASSURICH Robotics",
     "model": "LN2500-MFZ25SQC",
     "group": "AGV",
@@ -1202,7 +1202,7 @@
   },
   {
     "id": "jaten-ln1400-mb1416-jts",
-    "name": "Pallet Stacker LN1400-MB1416-JTS",
+    "name": "ASSURICH Robotics Pallet Stacker LN1400-MB1416-JTS",
     "brand": "ASSURICH Robotics",
     "model": "LN1400-MB1416-JTS",
     "group": "AGV",
@@ -1294,7 +1294,7 @@
   },
   {
     "id": "gsk-rmd160",
-    "name": "High Efficiency Automation Industrial Palletizing Robot RMD160",
+    "name": "ASSURICH Robotics High Efficiency Automation Industrial Palletizing Robot RMD160",
     "brand": "ASSURICH Robotics",
     "model": "RMD160",
     "group": "Robotics",
@@ -1331,7 +1331,7 @@
   },
   {
     "id": "gsk-rb165a1",
-    "name": "High Performance Multifunctional Industrial Handling Robot RB165A1-2790",
+    "name": "ASSURICH Robotics High Performance Multifunctional Industrial Handling Robot RB165A1-2790",
     "brand": "ASSURICH Robotics",
     "model": "RB165A1",
     "group": "Robotics",
@@ -1369,7 +1369,7 @@
   },
   {
     "id": "gsk-rb08a3",
-    "name": "Industrial Handling Robot RB08A3-1700",
+    "name": "ASSURICH Robotics Industrial Handling Robot RB08A3-1700",
     "brand": "ASSURICH Robotics",
     "model": "RB08A3",
     "group": "Robotics",
@@ -1408,12 +1408,12 @@
   },
   {
     "id": "crp-ra09a-07",
-    "name": "Industrial Robot Manipulator CRP-RA09A-07",
+    "name": "ASSURICH Robotics Industrial Robot RA09A-07",
     "brand": "ASSURICH Robotics",
-    "model": "CRP-RA09A-07",
+    "model": "RA09A-07",
     "group": "Robotics",
     "category": "Robot Automation",
-    "description": "Transform your manufacturing processes with the CRP-RA09A-07 industrial robot manipulator. With cutting-edge technology and precise movements, this robot offers increased efficiency and precision for your production line. Learn more about its features and benefits today.",
+    "description": "Transform your manufacturing processes with the RA09A-07 industrial robot manipulator. With cutting-edge technology and precise movements, this robot offers increased efficiency and precision for your production line. Learn more about its features and benefits today.",
     "details": [],
     "image": "assets/products/crp-ra09a-07/thumb.webp",
     "images": [
@@ -1422,7 +1422,7 @@
     "logo": "",
     "datasheets": [
       {
-        "label": "CRP-RA09A-07",
+        "label": "RA09A-07",
         "file": "assets/datasheets/crp-ra09a-07/crp-ra09a-07.pdf"
       }
     ],
@@ -1430,7 +1430,7 @@
       "Robot Automation"
     ],
     "specs": {
-      "Model": "CRP-RA09A-07",
+      "Model": "RA09A-07",
       "Payload": "7 kg",
       "Reach": "916 mm",
       "Repeat": "±0.03"
@@ -1443,12 +1443,12 @@
   },
   {
     "id": "crp-rp24-130",
-    "name": "Industrial Robot Manipulator CRP-RP24-130",
+    "name": "ASSURICH Robotics Industrial Robot RP24-130",
     "brand": "ASSURICH Robotics",
-    "model": "CRP-RP24-130",
+    "model": "RP24-130",
     "group": "Robotics",
     "category": "Robot Automation",
-    "description": "Discover the advanced capabilities of CRP-RP24-130, the leading industrial robot manipulator designed to streamline your manufacturing operations. Increase efficiency and precision with this state-of-the-art technology.",
+    "description": "Discover the advanced capabilities of RP24-130, the leading industrial robot manipulator designed to streamline your manufacturing operations. Increase efficiency and precision with this state-of-the-art technology.",
     "details": [],
     "image": "assets/products/crp-rp24-130/thumb.webp",
     "images": [
@@ -1457,7 +1457,7 @@
     "logo": "",
     "datasheets": [
       {
-        "label": "CRP-RP24-130",
+        "label": "RP24-130",
         "file": "assets/datasheets/crp-rp24-130/crp-rp24-130.pdf"
       }
     ],
@@ -1465,7 +1465,7 @@
       "Robot Automation"
     ],
     "specs": {
-      "Model": "CRP-RP24-130",
+      "Model": "RP24-130",
       "Payload": "130 kg",
       "Reach": "2,485 mm",
       "Repeat": "±0.2"
@@ -1478,9 +1478,9 @@
   },
   {
     "id": "crp-rh14-06-w",
-    "name": "Industrial Welding Robot CRP-RH14-06-W",
+    "name": "ASSURICH Robotics Welding Robot RH14-06-W",
     "brand": "ASSURICH Robotics",
-    "model": "CRP-RH14-06-W",
+    "model": "RH14-06-W",
     "group": "Robotics",
     "category": "Welding Robots",
     "description": "Features > Use high-speed motor, and do software optimization, the overall beat is 20% faster than the previous generation > Lighter weight, smaller forearm size, better accessibility > High protection :1,2 shafts are equipped with dustproof cover, and fully surrounded welding gun is used at the same time > J4, J6 axis hollow structure, can use hollow welding gun > Built-in user line, gas pipe, welding cable, smooth body, clean appearance",
@@ -1492,7 +1492,7 @@
     "logo": "",
     "datasheets": [
       {
-        "label": "CRP-RH14-06-W",
+        "label": "RH14-06-W",
         "file": "assets/datasheets/crp-rh14-06-w/crp-rh14-06-w.pdf"
       }
     ],
@@ -1500,7 +1500,7 @@
       "Welding Robots"
     ],
     "specs": {
-      "Model": "CRP-RH14-06-W",
+      "Model": "RH14-06-W",
       "Payload": "10 kg",
       "Reach": "1,454 mm",
       "Repeat": "±0.08"
@@ -1513,7 +1513,7 @@
   },
   {
     "id": "gsk-rh06a2",
-    "name": "Industrial Welding Robot Motion Radius RH06A2-1490",
+    "name": "ASSURICH Robotics Industrial Welding Robot Motion Radius RH06A2-1490",
     "brand": "ASSURICH Robotics",
     "model": "RH06A2",
     "group": "Robotics",
@@ -1550,12 +1550,12 @@
   },
   {
     "id": "crp-rs06a-06z20",
-    "name": "Scara Robot CRP-RS06A-06Z20",
+    "name": "ASSURICH Robotics SCARA Robot RS06A-06Z20",
     "brand": "ASSURICH Robotics",
-    "model": "CRP-RS06A-06Z20",
+    "model": "RS06A-06Z20",
     "group": "Robotics",
     "category": "Robot Automation",
-    "description": "Experience unparalleled precision and speed with the Scara Robot CRP-RS06A-06Z20. This advanced robot utilizes cutting-edge technology to improve efficiency and productivity in industrial settings.",
+    "description": "Experience unparalleled precision and speed with the Scara Robot RS06A-06Z20. This advanced robot utilizes cutting-edge technology to improve efficiency and productivity in industrial settings.",
     "details": [],
     "image": "assets/products/crp-rs06a-06z20/thumb.webp",
     "images": [
@@ -1564,7 +1564,7 @@
     "logo": "",
     "datasheets": [
       {
-        "label": "CRP-RS06A-06Z20",
+        "label": "RS06A-06Z20",
         "file": "assets/datasheets/crp-rs06a-06z20/crp-rs06a-06z20.pdf"
       }
     ],
@@ -1572,7 +1572,7 @@
       "Robot Automation"
     ],
     "specs": {
-      "Model": "CRP-RS06A-06Z20",
+      "Model": "RS06A-06Z20",
       "Payload": "6 kg",
       "Reach": "600 mm",
       "Repeat": "±0.02"
@@ -1585,7 +1585,7 @@
   },
   {
     "id": "gsk-rsp600b22",
-    "name": "SCARA Robot RSP600B22",
+    "name": "ASSURICH Robotics SCARA Robot RSP600B22",
     "brand": "ASSURICH Robotics",
     "model": "RSP600B22",
     "group": "Robotics",
@@ -13815,6 +13815,7 @@
     "logo": "flender",
     "datasheets": [],
     "tags": [
+      "N-EUPEX B200",
       "Shaft Rubber Coupling"
     ],
     "specs": {

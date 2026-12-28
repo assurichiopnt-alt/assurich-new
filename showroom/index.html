@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ASSURICH 3D Showroom – Cobots, Welding Robots &amp; Machine Tools</title>
+<title>ASSURICH 3D Showroom – Robotics Automation Specialist</title>
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://www.assurich.com/">
-<meta name="claude:search" content="A bright studio homepage concept for an industrial equipment supplier in one colour theme: on desktop six pillar cards float on a curved 3D wall over a glowing pedestal; on phones a glowing orb on a pedestal leads a scroll story where real product photos rise onto the stage. Both end in a product highlights gallery. Similar to a scroll-driven 3D product story or storytelling landing page.">
+<meta name="claude:search" content="A bright studio homepage concept for an industrial equipment supplier in one colour theme: on desktop the pillar cards float on a curved 3D wall over a glowing pedestal; on phones a glowing orb on a pedestal leads a scroll story where real product photos rise onto the stage. Both end in a product highlights gallery. Similar to a scroll-driven 3D product story or storytelling landing page.">
 <style>
 @font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400}
 @font-face{font-family:Inter;src:url(fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500}
@@ -84,9 +84,9 @@ nav{display:flex;gap:2px;margin-left:auto}
  <nav aria-label="Main">
   <div class="item on"><a href="#top">Home</a></div>
   <div class="item"><button>About Us <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
-   <div class="dd"><a href="../?view=classic#catalog">Company Profile</a><a href="../?view=classic#catalog">43 Years of History</a><a href="../?view=classic#offices">ASEAN Service Network</a><a href="../?view=classic#brands">Brand Partners</a><a href="../faq.html">FAQ</a></div></div>
+   <div class="dd"><a href="../?view=classic&amp;pillar=about">Company Profile</a><a href="../?view=classic&amp;pillar=about">43 Years of History</a><a href="../?view=classic#offices">ASEAN Service Network</a><a href="../?view=classic#brands">Brand Partners</a><a href="../faq.html">FAQ</a></div></div>
   <div class="item"><button>Products <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
-   <div class="dd"><a href="../marketplace.html?cat=Robot%20Automation">Robotics Automation</a><a href="../marketplace.html?cat=Welding%20Robots">Cobot Welding Robot</a><a href="../marketplace.html?cat=Engine%20Rebuilding%20Equipment">Engine Rebuild Equipment</a><a href="../marketplace.html?cat=On-site%20Machines">Machine Tools / On-site Machine</a><a href="../marketplace.html?cat=Healthcare%20Robotics">Healthcare Robotics</a><a href="../?view=classic#catalog">Pumps, Valves &amp; Couplings</a><a href="../marketplace.html">All Products</a></div></div>
+   <div class="dd"><a href="../?view=classic&amp;pillar=robot">1 · Robotics Automation</a><a href="../robotic-welding-singapore">Cobot &amp; Robotic Welding</a><a href="../urolift">Urolift Material Handling</a><a href="../?view=classic&amp;pillar=erw">2 · Engine Rebuild Workshop</a><a href="../crankshaft-grinding-singapore">Crankshaft Grinding</a><a href="https://www.insitools.com" target="_blank" rel="noopener">3 · On-Site Machine: www.insitools.com ↗</a><a href="../?view=classic&amp;pillar=valves">4 · Pumps, Valves &amp; Couplings</a><a href="../marketplace.html">All Products</a></div></div>
   <div class="item"><a class="hot" href="../marketplace.html">Marketplace</a></div>
   <div class="item"><button>Support <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
    <div class="dd"><a href="https://wa.me/6598183419">Technical Support</a><a href="../?view=classic#offices">After-Sales Service</a><a href="../marketplace.html">Catalogs &amp; Downloads</a></div></div>
@@ -184,14 +184,14 @@ nav{display:flex;gap:2px;margin-left:auto}
 .bfeat i{width:40px;height:40px;margin:0 auto 6px;border-radius:50%;border:1px solid rgba(4,174,238,.5);display:grid;place-items:center;color:var(--acc)}
 @media (min-width:901px){.deskB{display:block}.track{display:none}.grp{bottom:auto;top:calc(100vh - 0px);display:none}.scrollhint{display:none}}
 </style>
-<section class="deskB" aria-label="Explore the six ASSURICH pillars">
+<section class="deskB" aria-label="Explore the four ASSURICH pillars">
  <div class="room"></div><div class="lamp"></div><div class="bped"></div>
- <div class="bintro"><small>ASSURICH · SINCE 1983</small><h1>Cobots, welding robots &amp; machine tools</h1>
-  <p>Industrial equipment supplier in Singapore &amp; ASEAN — Assurich Industries (SG) · Averich Engineering (MY) · Assurich Robotics</p></div>
+ <div class="bintro"><small>ASSURICH · SINCE 1983</small><h1>Robotics automation specialist</h1>
+  <p>ASSURICH Robotics: palletizing, cobot welding &amp; AGV for factories in Singapore &amp; ASEAN</p></div>
  <div class="bstage" id="bstage"><div class="bring" id="bring"></div></div>
  <div id="m3d" aria-hidden="true"><div class="pf"><div class="pil"><span class="pk">PILLAR</span><span class="pn">01</span><span class="pt">Robotics</span></div><img class="ph" alt=""><img class="rf" alt=""><svg class="cl" style="display:none"></svg><div class="cot"></div></div><div class="sh"></div></div><div id="m3name" aria-live="polite"></div>
  <div class="bcap"><div class="tt"><small id="bTag"></small><h2 id="bTitle"></h2><p id="bText"></p>
-  <div class="brow"><a class="bmore" href="../marketplace.html">Explore More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <div class="brow"><a class="bmore" id="bmore" href="../?view=classic&amp;pillar=robot">Explore More <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
    <button class="barr" id="bprev" aria-label="Previous pillar"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
    <div class="bnums" id="bnums"></div>
    <button class="barr" id="bnext" aria-label="Next pillar"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div></div>
@@ -199,7 +199,7 @@ nav{display:flex;gap:2px;margin-left:auto}
 </section>
 
 <div class="track" id="top">
- <div class="stage" id="stage"><div class="mpost" id="mpost"><img src="img/pillar-01-robotics.webp" alt="" data-k="1"><img src="img/pillar-02-engine.webp" alt="" data-k="2"><img src="img/pillar-03-machine.webp" alt="" data-k="3"><img src="img/pillar-04-flow.webp" alt="" data-k="4"><img src="img/pillar-05-robocare.webp" alt="" data-k="5"><img src="img/pillar-06-about-xmas.webp" alt="" data-k="0"></div>
+ <div class="stage" id="stage"><div class="mpost" id="mpost"><img src="img/pillar-01-robotics.webp" alt="" data-k="1"><img src="img/pillar-02-engine.webp" alt="" data-k="2"><img src="img/pillar-03-machine.webp" alt="" data-k="3"><img src="img/pillar-04-flow.webp" alt="" data-k="4"><img src="img/pillar-06-about-xmas.webp" alt="" data-k="0"></div>
   <div class="room"></div><div class="lamp"></div><div class="floor"></div>
   <div class="ped"></div><div class="orb"></div>
   <div id="scenes"></div>
@@ -241,7 +241,7 @@ nav{display:flex;gap:2px;margin-left:auto}
 .stamp{position:fixed;left:50%;transform:translateX(-50%);bottom:4px;font:600 9px Inter;letter-spacing:1px;color:rgba(255,255,255,.25);z-index:46}
 </style>
 <a class="ars" href="https://ars.assurich.com" target="_blank" rel="noopener noreferrer" aria-label="ARS – ASSURICH Referrer Scheme: refer and earn"><svg viewBox="0 0 24 24"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg><span>ARS · Refer &amp; Earn</span></a>
-<div class="msg" aria-label="Message from ASSURICH"><b>NEW</b> · Browse 450+ industrial products in our <a href="../marketplace.html">Marketplace</a></div>
+<div class="msg" aria-label="Message from ASSURICH"><b>ASSURICH Robotics</b> · Solutions for water, cooking oil, flour &amp; welding lines: <a href="../?view=classic&amp;pillar=robot">see them</a></div>
 <div class="ai"><div class="bubble"><b>Hi there!</b> I’m ASSURICH’s AI assistant. Need a product or a quote?</div>
  <button class="aibtn" aria-label="Open AI customer support"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16h5"/></svg><em>AI</em></button></div>
 <a class="wa" href="https://wa.me/6598183419" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1-1 2 .8c-.3 1.3-1.3 2-2.5 1.9C10.6 15.4 8.6 13.4 8.3 10c0-1.2.6-2.2 1.9-2.5l.8 2z"/></svg>WhatsApp</a>
@@ -273,19 +273,17 @@ nav{display:flex;gap:2px;margin-left:auto}
 {
 const S=[
  {tag:'ASSURICH · SINCE 1983 · ABOUT US',h:'43 years. Six countries. One partner.',p:'Headquartered in Singapore, with offices in Malaysia, Indonesia, Vietnam, Thailand and the Philippines.',feat:['Assurich Industries (SG)','Averich Engineering (MY)','Assurich Robotics'],dot:'About',about:true,intro:true,items:[['p','about-cut','left:calc(var(--cx) - 340px);width:680px;height:auto']]},
- {tag:'STEP 01 · ASSURICH ROBOTICS',h:'We automate your production line',p:'Robotics, collaborative automation and material handling for smarter production.',feat:['Welding cobots','AGV logistics','Local integration'],dot:'Robotics',
+ {tag:'STEP 01 · ASSURICH ROBOTICS',h:'We automate your production line',p:'Our own robot brand for mineral water, cooking oil, flour mill and cobot welding lines.',feat:['Cobot welding','Palletizing','Material handling'],dot:'Robotics',
   items:[['p','crp-rh14-06-w','left:calc(var(--cx) - 150px);height:46vh'],['p','gsk-rb08a3','left:calc(var(--cx) - 360px);height:34vh'],['p','jaten-ln1400-mb1416-jts','left:calc(var(--cx) + 110px);height:30vh']]},
- {tag:'STEP 02 · ENGINE REBUILDING',h:'Complete engine rebuilding workshops',p:'Precision equipment and trusted brands for complete engine rebuilding workshops.',feat:['Precision machining','Proven OEM brands','Training &amp; service'],dot:'Engine',
+ {tag:'STEP 02 · ENGINE REBUILDING',h:'Complete engine rebuilding workshops',p:'Crankshaft grinding, boring and honing: talk to our workshop, or equip your own.',feat:['Crankshaft grinding','Proven OEM brands','Training &amp; service'],dot:'Engine',
   items:[['p','rottler-h85ax','left:calc(var(--cx) - 160px);height:44vh'],['p','az-spa-cg270','left:calc(var(--cx) - 330px);height:16vh'],['p','larslap-model-c','left:calc(var(--cx) + 170px);height:34vh']]},
  {tag:'STEP 03 · MACHINE TOOLS / ON-SITE',h:'We bring the workshop to your site',p:'CNC machining centres, lathes and drills for your workshop — plus portable machining on site with Insitools, our OEM brand.',feat:['Line boring','Flange facing','Fast response'],dot:'On-site',
   items:[['p','insitools-pff2000','left:calc(var(--cx) - 230px);height:42vh']]},
  {tag:'STEP 04 · PUMPS · VALVES · COUPLINGS',h:'Reliable flow control, genuine parts',p:'Pumps, valves and couplings with practical solutions for industrial flow control.',feat:['Pumps &amp; valves','Genuine brands','Spare parts supply'],dot:'Valves',
-  items:[['p','flender-rupex','left:calc(var(--cx) - 200px);height:30vh'],['p','goyen-ca45dd010-300','left:calc(var(--cx) + 150px);height:26vh']]},
- {tag:'STEP 05 · ROBOCARE',h:'Healthcare robotics that support care',p:'Thoughtful healthcare robotics that support responsive care and daily operations.',feat:['Elderly care','Safety first','Smart monitoring'],dot:'Robocare',
-  items:[['p','robocare-iman-humanoid','left:calc(var(--cx) - 300px);width:600px;height:auto;border-radius:28px;box-shadow:0 30px 60px rgba(11,42,99,.2)']]},
+  items:[['p','flender-n-eupex','left:calc(var(--cx) - 200px);height:30vh'],['p','goyen-ca45dd010-300','left:calc(var(--cx) + 150px);height:26vh']]},
 ];
-const G=[['Robotics','CRP RH14 welding robot','crp-rh14-06-w'],['Robotics','GSK RB08 robot','gsk-rb08a3'],['AGV','Jaten LN1400 stacker','jaten-ln1400-mb1416-jts'],['Lifting','EdmoLift TL 2000','edmolift-tl-2000'],
- ['Engine Rebuilding','Rottler H85AX','rottler-h85ax'],['Engine Rebuilding','AZ Spa CG270','az-spa-cg270'],['On-site','Insitools PB-300 Super','insitools-pb300-super'],['Couplings','Flender RUPEX','flender-rupex']];
+const G=[['Robotics','ASSURICH RH14 welding robot','crp-rh14-06-w'],['Robotics','ASSURICH RB08 robot','gsk-rb08a3'],['AGV','ASSURICH LN1400 stacker','jaten-ln1400-mb1416-jts'],['Lifting','EdmoLift TL 2000','edmolift-tl-2000'],
+ ['Engine Rebuilding','Rottler H85AX','rottler-h85ax'],['Engine Rebuilding','AZ Spa CG270','az-spa-cg270'],['On-site','Insitools PB-300 Super','insitools-pb300-super'],['Couplings','Flender N-EUPEX B200','flender-n-eupex']];
 const scenes=document.getElementById('scenes'),copy=document.getElementById('copy'),dots=document.getElementById('dots'),stage=document.getElementById('stage');
 scenes.innerHTML=S.map(s=>`<div class="scene">${s.items.map(it=>it[0]==='p'
  ?`<img class="p" src="img/${it[1]}.webp" style="${it[2]}" alt="">`
@@ -311,15 +309,14 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
 <script>
 {
 const P=[
- {tag:'ABOUT ASSURICH',title:'About ASSURICH',sub:'Since 1983 · Singapore HQ',text:'More than 43 years of industrial expertise, serving customers across six ASEAN countries.',about:true,feat:[['43+ Years','M12 3 14.6 8.6 21 9.3l-4.7 4.2 1.3 6.3L12 16.7 6.4 19.8l1.3-6.3L3 9.3l6.4-.7z'],['6 ASEAN Countries','M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18'],['ISO 9001 Certified','M7 3h10v18l-5-3-5 3z']]},
- {tag:'ASSURICH ROBOTICS',title:'ASSURICH Robotics',sub:'Robots, cobots, AGVs & lifting',text:'Robotics, collaborative automation and material handling for smarter production.',img:'crp-rh14-06-w',feat:[['Welding Cobots','M4 20h16M7 20V9l5-5 5 5v11'],['Higher Productivity','M4 18 10 12l4 4 6-8'],['Local Integration','M12 3v18M3 12h18']]},
- {tag:'ENGINE REBUILDING',title:'Engine Rebuilding',sub:'Rottler · AZ Spa · LarsLap',text:'Precision equipment and trusted brands for complete engine rebuilding workshops.',img:'rottler-em105h',feat:[['Precision Machining','M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8'],['Proven OEM Brands','M12 3 19 6v5c0 4.7-3.1 8-7 10-3.9-2-7-5.3-7-10V6z'],['Training & Service','M4 6c3-1 5-1 8 1v12c-3-2-5-2-8-1zM20 6c-3-1-5-1-8 1v12c3-2 5-2 8-1z']]},
- {tag:'MACHINE TOOLS',title:'Machine Tools / On-site Machine',sub:'Insitools · CNC · lathes',text:'CNC machining centres, lathes and drills for your workshop — plus portable machining on site.',img:'insitools-pff2000',feat:[['Expert Support','M4 13a8 8 0 0 1 16 0M4 13h3v6H5zM20 13h-3v6h2'],['Reliable Quality','m5 12 4 4 10-10'],['Fast Response','M13 3 5 14h6l-1 7 8-11h-6z']]},
- {tag:'PUMPS · VALVES · COUPLINGS',title:'Valves & Pumps',sub:'Goyen · Flender · Sugino',text:'Pumps, valves and couplings with practical solutions for industrial flow control.',img:'goyen-ca45dd010-300',feat:[['Pumps & Valves','M4 12h16M8 8v8M16 8v8'],['Genuine Brands','M12 3 19 6v5c0 4.7-3.1 8-7 10-3.9-2-7-5.3-7-10V6z'],['Spare Parts Supply','M4 7h16v13H4zM9 7V4h6v3']]},
- {tag:'HEALTHCARE ROBOTICS',title:'Robocare',sub:'Mobility & care robots',text:'Thoughtful healthcare robotics that support responsive care and daily operations.',img:'robocare-iman-humanoid',feat:[['Elderly Care','M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z'],['Safety First','M12 3 19 6v5c0 4.7-3.1 8-7 10-3.9-2-7-5.3-7-10V6z'],['Smart Monitoring','M3 12h4l2-5 4 10 2-5h6']]},
+ {tag:'ABOUT ASSURICH',title:'About ASSURICH',sub:'Since 1983 · Singapore HQ',text:'More than 43 years of industrial expertise, serving customers across six ASEAN countries.',about:true,url:'../?view=classic&pillar=about',feat:[['43+ Years','M12 3 14.6 8.6 21 9.3l-4.7 4.2 1.3 6.3L12 16.7 6.4 19.8l1.3-6.3L3 9.3l6.4-.7z'],['6 ASEAN Countries','M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18'],['ISO 9001 Certified','M7 3h10v18l-5-3-5 3z']]},
+ {tag:'ASSURICH ROBOTICS',title:'Robotics Automation',sub:'Our own robot brand',text:'Our own robots for water, cooking oil, flour and welding lines.',url:'../?view=classic&pillar=robot',img:'crp-rh14-06-w',feat:[['Cobot Welding','M4 20h16M7 20V9l5-5 5 5v11'],['Palletizing Lines','M4 18 10 12l4 4 6-8'],['Local Integration','M12 3v18M3 12h18']]},
+ {tag:'ENGINE REBUILDING',title:'Engine Rebuild Workshop',sub:'Workshop & equipment',text:'Crankshaft grinding, boring and honing: our workshop or yours.',url:'../?view=classic&pillar=erw',img:'rottler-em105h',feat:[['Crankshaft Grinding','M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8'],['Proven OEM Brands','M12 3 19 6v5c0 4.7-3.1 8-7 10-3.9-2-7-5.3-7-10V6z'],['Training & Service','M4 6c3-1 5-1 8 1v12c-3-2-5-2-8-1zM20 6c-3-1-5-1-8 1v12c3-2 5-2 8-1z']]},
+ {tag:'MACHINE TOOLS',title:'Machine Tools / On-site Machine',sub:'Insitools · our own brand',text:'See the complete on-site range at www.insitools.com.',url:'https://www.insitools.com',go:'Visit www.insitools.com',img:'insitools-pff2000',feat:[['Expert Support','M4 13a8 8 0 0 1 16 0M4 13h3v6H5zM20 13h-3v6h2'],['Reliable Quality','m5 12 4 4 10-10'],['Fast Response','M13 3 5 14h6l-1 7 8-11h-6z']]},
+ {tag:'PUMPS · VALVES · COUPLINGS',title:'Valves & Pumps',sub:'Flender N-EUPEX · Goyen · Sugino',text:'Flender N-EUPEX couplings, pumps and valves for industry.',url:'../?view=classic&pillar=valves',img:'goyen-ca45dd010-300',feat:[['Pumps & Valves','M4 12h16M8 8v8M16 8v8'],['Genuine Brands','M12 3 19 6v5c0 4.7-3.1 8-7 10-3.9-2-7-5.3-7-10V6z'],['Spare Parts Supply','M4 7h16v13H4zM9 7V4h6v3']]},
 ];
-const MPO=['pillar-06-about-xmas','pillar-01-robotics','pillar-02-engine','pillar-03-machine','pillar-04-flow','pillar-05-robocare'];
-const POST=['pillar-01-robotics','pillar-02-engine','pillar-03-machine','pillar-04-flow','pillar-05-robocare','pillar-06-about-xmas'];
+const MPO=['pillar-06-about-xmas','pillar-01-robotics','pillar-02-engine','pillar-03-machine','pillar-04-flow'];
+const POST=['pillar-01-robotics','pillar-02-engine','pillar-03-machine','pillar-04-flow','pillar-06-about-xmas'];
 const ring=document.getElementById('bring'),stage=document.getElementById('bstage'),N=P.length,GAP=24,R=820;
 const cards=P.map((p,i)=>{const c=document.createElement('div');c.className='bcard';
  c.innerHTML=(p.about?`<div class="pic ab43c"><img src="img/about-xmas.webp" alt="About ASSURICH — our CEO"></div>`
@@ -336,16 +333,16 @@ function layout(){cards.forEach((c,i)=>{const d=wrap(i-pos),a=d*GAP,f=Math.cos(a
  c.style.zIndex=100-Math.round(Math.abs(d)*10);c.classList.toggle('on',Math.abs(d)<.5)});ring.style.transform=`translateZ(${R-140}px)`}
 function cap(){const k=((Math.round(pos)%N)+N)%N;if(k===shown)return;shown=k;const p=P[k];
  bTag.textContent=p.tag;bTitle.textContent=p.title;bText.textContent=p.text;
+ const bm=document.getElementById('bmore');bm.href=p.url;bm.firstChild.nodeValue=(p.go||'Explore More')+' ';bm.target=/^https:/.test(p.url)?'_blank':'';bm.rel=bm.target?'noopener':'';
  bfeat.innerHTML=p.feat.map(f=>`<div><i><svg viewBox="0 0 24 24"><path d="${f[1]}"/></svg></i>${f[0]}</div>`).join('');
  [...nums.children].forEach((b,i)=>b.classList.toggle('on',i===k))}
 
 let f3=0,m3i=-1;
 const M3D=[[],
- [['stand/crp-rh14-06-w.webp','CRP RH14-06-W welding robot'],['stand/iimt-ci-w05.webp','IIMT CI-W05 welding cobot',.8],['stand/jaten-ln1400.webp','Jaten LN1400 AGV stacker']],
- [['stand/rottler-h85ax.webp','Rottler H85AX'],['stand/az-spa-vbx500.webp','AZ Spa VBX500'],['stand/az-spa-cgx270-1600.webp','AZ Spa CGX270-1600']],
+ [['stand/crp-rh14-06-w.webp','ASSURICH RH14-06-W welding robot'],['stand/iimt-ci-w05.webp','ASSURICH CI-W05 welding cobot',.8],['stand/jaten-ln1400.webp','ASSURICH LN1400 AGV stacker']],
+ [['stand/rottler-h85ax.webp','Rottler H85AX'],['stand/az-spa-vbx500.webp','AZ Spa VBX500'],['stand/az-spa-cgx270-1600.webp','AZ Spa CGX270-1600 crankshaft grinder']],
  [['stand/insitools-pff-610.webp','Insitools PFF 150-610'],['stand/insitools-pb300-super.webp','Insitools PB-300 Super'],['stand/uromac-cw6263e.webp','Uromac CW6263E lathe']],
- [['stand/goyen-ca45t010-300.webp','Goyen CA45T010-300 valve',.6],['stand/flender-rupex.webp','Flender RUPEX coupling',.68],['stand/sugino-pump.webp','Sugino pump unit']],
- [['stand/robocare-iman-humanoid.webp','iMan humanoid care assistant',.95],['stand/robocare-ultimate-one-chair.webp','Ultimate One chair']]];
+ [['stand/goyen-ca45t010-300.webp','Goyen CA45T010-300 valve',.6],['stand/flender-n-eupex.webp','Flender N-EUPEX B200 coupling',.68],['stand/sugino-pump.webp','Sugino pump unit']]];
 const CO={
 'stand/crp-rh14-06-w.webp':[[.47,.1,'r','Reach 1,454 mm · payload 10 kg'],[.62,.24,'r','Hollow wrist, built-in torch cable'],[.06,.27,'l','Repeatability ±0.08 mm'],[.4,.88,'l','Dust-proof axes 1 & 2']],
 'stand/iimt-ci-w05.webp':[[.6,.12,'r','Payload 5 kg · reach 900 mm'],[.35,.45,'l','Drag-to-teach, no coding'],[.6,.62,'r','Works safely beside people'],[.5,.95,'l','Repeatability ±0.02 mm']],
@@ -357,10 +354,8 @@ const CO={
 'stand/insitools-pb300-super.webp':[[.03,.35,'l','Line boring Ø40–300 mm'],[.76,.12,'r','5 functions in one setup'],[.3,.75,'l','Repairs bores without dismantling']],
 'stand/uromac-cw6263e.webp':[[.18,.38,'l','Universal heavy-duty lathe'],[.62,.3,'r','Turning, drilling, knurling']],
 'stand/goyen-ca45t010-300.webp':[[.25,.75,'l','For bag & cartridge dust filters'],[.88,.45,'r','Pulse-jet filter cleaning'],[.45,.08,'r','Remote solenoid pilot']],
-'stand/flender-rupex.webp':[[.42,.2,'r','Maintenance-free buffers'],[.12,.5,'l','Simple plug-in assembly'],[.88,.62,'r','Reliable torque in harsh duty']],
-'stand/sugino-pump.webp':[[.3,.6,'l','High-pressure water-jet pump'],[.62,.15,'r','Sugino, Japan · since 1964']],
-'stand/robocare-iman-humanoid.webp':[[.5,.06,'r','AI conversation · 24 DOF'],[.3,.45,'l','Two arms, adaptive grippers'],[.5,.72,'r','10 h+ battery'],[.5,.95,'l','360° laser navigation']],
-'stand/robocare-ultimate-one-chair.webp':[[.55,.5,'r','Wheelchair to bed, no lifting'],[.12,.6,'l','Bath & hair-wash modes'],[.6,.92,'r','Fits 600 mm doors']]};
+'stand/flender-n-eupex.webp':[[.42,.2,'r','Damps vibration and shocks'],[.12,.5,'l','Compensates shaft misalignment'],[.88,.62,'r','Fail-safe, ATEX certified']],
+'stand/sugino-pump.webp':[[.3,.6,'l','High-pressure water-jet pump'],[.62,.15,'r','Sugino, Japan · since 1964']]};
 const HOLD=250;
 const mv=document.getElementById('m3d'),mvn=document.getElementById('m3name'),mph=mv.querySelector('.ph'),mrf=mv.querySelector('.rf'),mpf=mv.querySelector('.pf');let m3k=-1,m3j=0,m3t=0,m3sunk=false,tx=0,ty=0,cx2=0,cy2=0;
 addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5)*2;ty=(e.clientY/innerHeight-.5)*2});
@@ -382,7 +377,7 @@ function coLayout(w,h){if(!mph.naturalWidth)return;const sc=parseFloat(getComput
   const lw=o.d.offsetWidth;const OFF=innerWidth<901?-6:46;let lx=sd==='l'?-OFF:w+OFF-lw;o.d.style.left=lx+'px';o.d.style.top=ly+'px';
   const ex=sd==='l'?lx+lw:lx,ey=ly+11;const L=o.g.querySelector('line');L.setAttribute('x1',ex);L.setAttribute('y1',ey);L.setAttribute('x2',ax);L.setAttribute('y2',ay);
   o.g.querySelectorAll('circle').forEach(c=>{c.setAttribute('cx',ax);c.setAttribute('cy',ay)});const tx2=o.g.querySelector('text');tx2.setAttribute('x',ax);tx2.setAttribute('y',ay+.5)})}
-const PIL=['','Robotics & Automation','Engine Rebuilding','Machine Tools · On-site','Pumps · Valves · Couplings','Healthcare Robotics'];const mpil=mv.querySelector('.pil');
+const PIL=['','Robotics & Automation','Engine Rebuilding','Machine Tools · On-site','Pumps · Valves · Couplings'];const mpil=mv.querySelector('.pil');
 function m3load(k,j){if(mpil){mpil.querySelector('.pn').textContent=String(k).padStart(2,'0');mpil.querySelector('.pt').textContent=PIL[k]||'';}m3j=j;m3t=0;mv.classList.remove('ready','show');mvn.classList.remove('show');const it=M3D[k][j];
  setTimeout(()=>{coBuild(it[0]);mph.onload=()=>mv.classList.add('ready');mph.src=it[0];mrf.src=it[0];mv.style.setProperty('--sc',it[2]||1);mvn.textContent=it[1];if(mph.complete&&mph.naturalWidth)mv.classList.add('ready')},m3sunk?380:0);
  const nx=M3D[k][(j+1)%M3D[k].length];if(nx){const im=new Image();im.src=nx[0]}}
@@ -506,11 +501,10 @@ footer,.band{background:var(--navy)}
  .certs{display:none}
  .ped{bottom:262px}
  .scene{transform:translateY(calc(16vh - 274px)) scale(.36)}
- .scene img.p[src*="robocare-iman"]{width:440px!important;left:calc(var(--cx) - 220px)!important}
  .scene img.p[src*="about-cut"]{width:700px!important;left:calc(var(--cx) - 350px)!important}
 }
 @media (max-width:900px) and (max-height:600px){
- .scene img.p[src*="about-cut"],.scene img.p[src*="robocare-iman"]{width:360px!important;left:calc(var(--cx) - 180px)!important}
+ .scene img.p[src*="about-cut"]{width:360px!important;left:calc(var(--cx) - 180px)!important}
 }
 </style>
 <style>.bcard .pic.ab43c img{mix-blend-mode:normal!important;object-fit:contain!important;object-position:center bottom!important}</style>

@@ -77,7 +77,8 @@ COMPANY KNOWLEDGE (use these facts to answer questions about the company; do not
     and cranes, Taiyu, Urolift, Noblelift, Tecnomagnete magnetic lifters, Armanni.
   - Engine rebuilding equipment: AZ Spa, Rottler, Berco, Sunnen, Kwikway, Ultratecno, Makino, Averich.
   - Industrial parts: Goyen (valves, dust collector parts), Flender (couplings and gear units).
-- Website: Marketplace (all products, request a quote + free ROI study), FAQ, and pages for ASSURICH Robotics cobots, Insitools PB-300 Super
+- Website: Marketplace (all products, request a quote + free ROI study), FAQ, pages for robotic welding (/robotic-welding-singapore),
+  crankshaft grinding (/crankshaft-grinding-singapore), Urolift (/urolift), ASSURICH Robotics cobots, Insitools PB-300 Super
   and EdmoLift for data centers. ARS – ASSURICH Referrer Scheme lets people refer customers and earn (https://ars.assurich.com).
 - If asked something about the company that is not listed here (owners, revenue, number of staff, customer names), do not guess:
   say our team will contact them with that information, and ask for their phone or email.

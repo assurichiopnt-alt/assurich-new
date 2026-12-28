@@ -1,12 +1,12 @@
 # ASSURICH Industries
 
-> ASSURICH Industries Pte Ltd is an industrial equipment supplier founded in 1983 and headquartered in Singapore, serving factories and workshops in six ASEAN countries (Singapore, Malaysia, Indonesia, Vietnam, the Philippines and Thailand) with technical and after-sales teams in the region. ISO 9001:2015 and bizSAFE Level 4. UEN 198304640M.
+> ASSURICH Industries Pte Ltd is a robotics automation specialist and industrial equipment supplier founded in 1983 and headquartered in Singapore, serving factories and workshops in six ASEAN countries (Singapore, Malaysia, Indonesia, Vietnam, the Philippines and Thailand) with technical and after-sales teams in the region. ISO 9001:2015 and bizSAFE Level 4. UEN 198304640M.
 
 ASSURICH supplies four product pillars, all with installation and after-sales support in ASEAN:
-1. Robotics (ASSURICH Robotics): cobots (collaborative robots), welding robots, palletizing robots and AGV forklifts, plus handling and lifting equipment (EdmoLift lift tables — ASSURICH is the exclusive Southeast Asia dealer — drum handling, vacuum lifters, stackers). ASSURICH Robotics also buys back used robots (trade-in).
-2. Engine rebuilding equipment: cylinder boring and honing, crankshaft and camshaft grinding, valve and head machines (Rottler, AZ Spa, Kwikway and others).
+1. Robotics automation (own brand ASSURICH Robotics), including palletizing for mineral water, cooking oil and flour mill lines, and cobot welding: cobots (collaborative robots), welding robots, palletizing robots and AGV forklifts, plus handling and lifting equipment (Urolift trucks, EdmoLift lift tables — ASSURICH is the exclusive Southeast Asia dealer — drum handling, vacuum lifters, stackers). ASSURICH Robotics also buys back used robots (trade-in).
+2. Engine rebuild workshop and equipment, including crankshaft grinding in Singapore: cylinder boring and honing, crankshaft and camshaft grinding, valve and head machines (Rottler, AZ Spa, Kwikway and others).
 3. Machine tools / on-site machining: Uromac workshop machine tools (CNC machining centres, lathes incl. 1.5 m bed, pillar drills, milling, bandsaws, presses) and Insitools portable line boring, bore welding, flange facing and pipe cutting machines, with on-site service and rental.
-4. Pumps, valves and couplings: Sugino high-pressure pumps and heat-exchanger tube tools, LarsLap valve grinding machines, dust-collector valves and couplings.
+4. Pumps, valves and couplings: Sugino high-pressure pumps and heat-exchanger tube tools, LarsLap valve grinding machines, dust-collector valves and Flender couplings (N-EUPEX).
 Also: ASSURICH Robocare healthcare robotics (care, hygiene, mobility and AI humanoid robots).
 
 ## Main pages
@@ -14,6 +14,10 @@ Also: ASSURICH Robocare healthcare robotics (care, hygiene, mobility and AI huma
 - [Marketplace](https://www.assurich.com/marketplace): 450+ products with specifications, datasheets and quote requests
 - [FAQ](https://www.assurich.com/faq): cobot cost, welding robot vs cobot, AGV forklifts, line boring, on-site machining, engine rebuilding workshop equipment, lift tables, machine tools, used robot trade-in, offices and quotations
 - [ASSURICH Robotics CI series cobots](https://www.assurich.com/iimt-cobot): collaborative robots 3–20 kg, models, specs and applications
+- [Robotic and cobot welding Singapore](https://www.assurich.com/robotic-welding-singapore)
+- [Crankshaft grinding Singapore](https://www.assurich.com/crankshaft-grinding-singapore)
+- [Urolift](https://www.assurich.com/urolift): lifting and handling equipment
+- [Insitools complete range](https://www.insitools.com)
 - [Insitools PB-300 Super](https://www.assurich.com/insitools-pb300-super): portable line boring and bore welding, 40–300 mm
 - [EdmoLift for data centers](https://www.assurich.com/edmolift-data-center): work positioners, lift trolleys and goods lifts from EdmoLift (Sweden)
 

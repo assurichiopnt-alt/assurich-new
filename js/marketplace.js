@@ -34,7 +34,7 @@ const PROMOS = [
     title: "Make every weld count",
     subtitle: "Bring collaborative welding automation to your production line with support from our engineering team.",
     short: "Free demo & ROI study",
-    image: "images/brands/crp.png",
+    image: "images/brands/assurich-robotics.webp",
     accent: "#ff515b",
     productId: "crp-rh14-06-w"
   },
