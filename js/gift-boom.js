@@ -1,6 +1,7 @@
 /* ASSURICH · Gift-box explosion, played right after the intro video (Classic page)
    box drops in -> shakes -> BOOM -> greeting + fireworks -> confetti falls over the page
-   Auto on: 1 Dec – 20 Feb (Christmas look in Dec, Chinese New Year look 1 Jan – 20 Feb).  Preview any time: ?gift=1 (also replays the intro).  Off: ?gift=0
+   1 Jan – 20 Feb: no box. A Chinese scroll unrolls with the ASSURICH Robotics logo + HAPPY NEW YEAR, red/gold fireworks.
+   Auto on: 1 Dec – 20 Feb (Christmas gift box in Dec, Chinese New Year look 1 Jan – 20 Feb).  Preview any time: ?gift=1 (also replays the intro).  Off: ?gift=0
    API: GiftBoom.on (boolean), GiftBoom.play(onReveal, soundOn) */
 (function () {
   'use strict';
@@ -10,14 +11,17 @@
   var CNY = mo === 0 || (mo === 1 && da <= 20);                        /* 1 Jan - 20 Feb: Chinese New Year look */
   var SUB = CNY ? 'HAPPY NEW YEAR' : 'WISHING YOU';
   var TITLE = CNY ? String(YEAR) : 'HAPPINESS';
-  var SUB2 = CNY ? '新年快乐 · 万事如意 · Wishing you prosperity in ' + YEAR : 'Merry Christmas & Happy New Year ' + YEAR;
+  var SUB2 = CNY ? '新年快乐 · 万事如意' : 'Merry Christmas & Happy New Year ' + YEAR;
   var T_LAND = .75, T_SHAKE = 1.15, T_OPEN = 2.35, T_BOOM = 3, T_END = 7.7; /* seconds */
+  if (CNY) { T_SHAKE = .05; T_BOOM = .95; T_END = 6.6; }               /* no box to drop and shake: glow gathers, then the scroll opens */
 
   var qs = /[?&]gift=([01])/.exec(location.search);
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var on = !reduce && (qs ? qs[1] === '1' : (mo === 11 || mo === 0 || (mo === 1 && da <= 20)));
   window.GiftBoom = { on: on, play: play };
   if (!on) return;
+  var LOGO = (/^(.*\/)js\/[^\/]*$/.exec((document.currentScript || {}).src || '') || [0, ''])[1] + 'assets/brand/assurich-robotics.webp';
+  if (CNY) new Image().src = LOGO;                                     /* ready before the intro ends */
 
   var css = document.createElement('style');
   css.textContent = [
@@ -39,6 +43,25 @@
     '@keyframes gUp{from{opacity:0;transform:translateY(26px)}}',
     '#gift button{position:absolute;bottom:20px;z-index:4;font-size:12px;letter-spacing:.2em;color:#e3e7ee;border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:99px;background:rgba(0,0,0,.65);transition:opacity .4s;cursor:pointer}',
     '#gift .g-skip{right:20px}#gift .g-snd{left:20px}',
+    CNY ? [
+      '#gift .g-bg:after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;opacity:.3;background:url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="80" height="40" fill="#7a0309" stroke="#ffcf5a" stroke-width="1.6"><g id="a"><circle cx="40" cy="40" r="38"/><circle cx="40" cy="40" r="27"/><circle cx="40" cy="40" r="16"/><circle cx="40" cy="40" r="6"/></g><g><circle cx="0" cy="60" r="38"/><circle cx="0" cy="60" r="27"/><circle cx="0" cy="60" r="16"/><circle cx="80" cy="60" r="38"/><circle cx="80" cy="60" r="27"/><circle cx="80" cy="60" r="16"/></g></svg>') + '") 50% 100%/80px 40px;-webkit-mask:linear-gradient(transparent,#000);mask:linear-gradient(transparent,#000)}',
+      '#gift .g-txt{top:49%}',
+      '#gift .g-plate{--w:min(80vw,78vh,600px);position:relative;width:var(--w);height:calc(var(--w)*.53);margin:0 auto calc(var(--w)*.05);filter:drop-shadow(0 16px 34px rgba(0,0,0,.55))}',
+      '#gift .g-paper{position:absolute;inset:4% 0;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#fffdf5,#fff3d6 75%,#f6dfae);border:solid #c9982f;border-width:3px 0;clip-path:inset(0 50%)}',
+      '#gift .g-paper:before{content:"";position:absolute;inset:3.5% 5%;border:1.5px solid #d9a93f;outline:1px solid rgba(217,169,63,.5);outline-offset:3px}',
+      '#gift .g-paper img{position:relative;display:block;width:80%;height:auto}',
+      '#gift .g-rod{position:absolute;top:0;bottom:0;width:4.4%;left:47.8%;border-radius:5px;background:linear-gradient(90deg,#6b0207,#e3262b 42%,#8e0509)}',
+      '#gift .g-rod:before,#gift .g-rod:after{content:"";position:absolute;left:12%;right:12%;height:6%;background:linear-gradient(90deg,#a8741d,#ffe9a6 45%,#b57f22);border-radius:4px}',
+      '#gift .g-rod:before{top:-5%}#gift .g-rod:after{bottom:-5%}',
+      '#gift .in .g-paper{animation:gOpen 1.1s cubic-bezier(.3,.9,.3,1) .1s both}',
+      '#gift .in .g-rod{animation:gRodL 1.1s cubic-bezier(.3,.9,.3,1) .1s both}#gift .in .g-rod+.g-rod{animation-name:gRodR}',
+      '@keyframes gOpen{to{clip-path:inset(0 0)}}@keyframes gRodL{to{left:-2.2%}}@keyframes gRodR{to{left:97.8%}}',
+      '#gift .g-s{font-size:min(5.6vw,5vh,42px)}#gift .g-t{font-size:min(25vw,19vh,170px);line-height:1.05}',
+      '#gift .g-s2{font:900 min(6vw,4.4vh,36px)/1.3 "Noto Serif SC","Songti SC","SimSun","Microsoft YaHei",serif;letter-spacing:.14em;margin-top:4px}',
+      '#gift .g-lan{position:absolute;top:0;width:min(17vw,15vh,130px);z-index:1;transform-origin:50% 0;animation:gSway 3.4s ease-in-out infinite;transition:opacity .7s;filter:drop-shadow(0 0 18px rgba(255,90,40,.6))}',
+      '#gift .g-lan svg{display:block;width:100%;height:auto;stroke:none}#gift .g-lan.l{left:5%}#gift .g-lan.r{right:5%;animation-delay:-1.7s}#gift.out .g-lan{opacity:0}',
+      '@keyframes gSway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}'
+    ].join('') : '',
     '#gift.out{pointer-events:none}#gift.out .g-bg,#gift.out .g-txt,#gift.out button{opacity:0}'
   ].join('');
   document.head.appendChild(css);
@@ -58,7 +81,7 @@
   }
   var RED = [214, 22, 44], GOLD = [255, 196, 60];
   var CONF = CNY ? ['#ff2d2d', '#ffd21f', '#ffb01f', '#ffe08a', '#d7141a', '#fff1c2'] : ['#ff2d46', '#ffd21f', '#22e06b', '#2fa8ff', '#ff5fd2', '#ffffff', '#ffb01f'];
-  var FW = ['255,210,90', '90,190,255', '255,90,110', '120,255,170', '255,130,230', '255,255,255'];
+  var FW = CNY ? ['255,210,90', '255,80,60', '255,178,40', '255,236,170'] : ['255,210,90', '90,190,255', '255,90,110', '120,255,170', '255,130,230', '255,255,255'];
 
   /* ---------- box geometry: pieces that move as rigid bodies ---------- */
   function quad(a, b, c, d, col, trim) { return { p: [a, b, c, d], col: col, trim: trim }; }
@@ -126,11 +149,22 @@
     this.close = function () { if (ac) { var a = ac; ac = null; setTimeout(function () { a.close(); }, 100); } };
   }
 
+  /* ---------- Chinese New Year pieces ---------- */
+  function lantern(side, ch) {
+    return '<div class="g-lan ' + side + '" aria-hidden="true"><svg viewBox="0 0 100 200"><defs><radialGradient id="gl' + side + '" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#ff8a4a"/><stop offset=".45" stop-color="#e3161c"/><stop offset="1" stop-color="#8e0509"/></radialGradient></defs>' +
+      '<path d="M50 0V42M50 139V152" stroke="#f2c14e" stroke-width="2"/><ellipse cx="50" cy="91" rx="47" ry="43" fill="url(#gl' + side + ')"/>' +
+      '<path d="M50 48C26 58 26 124 50 134M50 48C74 58 74 124 50 134M50 48C8 62 8 120 50 134M50 48C92 62 92 120 50 134" fill="none" stroke="#ffcd6e" stroke-opacity=".55" stroke-width="1.5"/>' +
+      '<path d="M34 41h32v9H34zM34 131h32v9H34z" fill="#f2c14e"/><text x="50" y="102" text-anchor="middle" font-family="Noto Serif SC,Songti SC,SimSun,Microsoft YaHei,serif" font-weight="900" font-size="32" fill="#ffd36b">' + ch + '</text>' +
+      '<circle cx="50" cy="154" r="4" fill="#f2c14e"/><path d="M44 158L42 194M47 158L46 198M50 158V200M53 158L54 198M56 158L58 194" stroke="#e3161c" stroke-width="2.2" stroke-linecap="round"/></svg></div>';
+  }
+  var PLATE = '<div class="g-plate"><div class="g-paper"><img src="' + LOGO + '" alt="ASSURICH Robotics" width="630" height="292"></div><i class="g-rod"></i><i class="g-rod"></i></div>';
+
   /* ---------- the show ---------- */
   function play(onReveal, soundOn) {
     var el = document.createElement('div'); el.id = 'gift';
     el.innerHTML = '<div class="g-bg"></div><canvas aria-hidden="true"></canvas><div class="g-flash"></div>' +
-      '<div class="g-txt" role="status"><div class="g-s"></div><div class="g-t"></div><div class="g-s2"></div></div>' +
+      (CNY ? lantern('l', '福') + lantern('r', '春') : '') +
+      '<div class="g-txt" role="status">' + (CNY ? PLATE : '') + '<div class="g-s"></div><div class="g-t"></div><div class="g-s2"></div></div>' +
       '<button class="g-snd" type="button" aria-label="Toggle sound"></button><button class="g-skip" type="button">SKIP ›</button>';
     var q = function (s) { return el.querySelector(s); };
     q('.g-t').textContent = TITLE; q('.g-s').textContent = SUB; q('.g-s2').textContent = SUB2;
@@ -144,7 +178,7 @@
       var d = Math.min(devicePixelRatio || 1, 1.75);
       W = innerWidth; H = innerHeight; mob = W < 900;
       cv.width = W * d; cv.height = H * d; c.setTransform(d, 0, 0, d, 0, 0);
-      U = Math.min(W * .2, H * .165); cx = W / 2; cy = H * .7; /* cy = floor of the box */
+      U = Math.min(W * .2, H * .165); cx = W / 2; cy = H * (CNY ? .46 : .7); /* cy = floor of the box */
     }
     size(); addEventListener('resize', size);
 
@@ -252,7 +286,7 @@
       }
       firework(o[0], o[1], true); firework(o[0], o[1], true);
       rings.push({ x: o[0], y: o[1], t: 0, r: Math.max(W, H) * .8, a: 1 }, { x: o[0], y: o[1], t: -.12, r: Math.max(W, H) * .55, a: .7 });
-      pieces.forEach(function (p) { /* walls and lid fly apart */
+      if (!CNY) pieces.forEach(function (p) { /* walls and lid fly apart */
         if (p.wall) { var d = rot([0, 0, 1], [0, p.pre + body.r[1], 0]); /* undone below: body turn is baked into pre */
           p.pre += body.r[1]; p.v = [d[0] * 5.5, R(3, 5), d[2] * 4]; p.vr = [R(3, 7), R(-2, 2), R(-3, 3)]; }
         else { p.r[1] += body.r[1]; p.v = [R(.6, 1.4), 12.5, .5]; p.vr = [R(3, 5), 3, R(-2.5, -1.5)]; }
@@ -281,7 +315,10 @@
 
     function step(dt) {
       t += dt;
-      if (!blown) {
+      if (!blown && CNY) {
+        if (Math.random() < .8) { var ma = R(0, 6.283), md = R(1.8, 4.2) * U; motes.push({ a: ma, d: md, d0: md }); }
+        if (t >= T_BOOM) { blown = 1; boomAt = performance.now(); boom(); }
+      } else if (!blown) {
         var L = pieces[4], s = cl((t - T_SHAKE) / (T_BOOM - T_SHAKE), 0, 1), k = cl(t / T_LAND, 0, 1);
         body.y = t < T_LAND ? 5.5 * (1 - k * k) : Math.abs(Math.sin((t - T_LAND) * 10)) * .34 * Math.exp(-(t - T_LAND) * 7);
         var sq = t > T_LAND ? .2 * Math.exp(-(t - T_LAND) * 8) * Math.cos((t - T_LAND) * 20) : -.08 * k;
@@ -299,7 +336,7 @@
         } else { body.sx = 1 + sq * .6; body.sy = 1 - sq; }
         if (t >= T_BOOM) { blown = 1; boomAt = performance.now(); boom(); }
       } else {
-        pieces.forEach(function (p) { p.v[1] -= 11 * dt; for (var i = 0; i < 3; i++) { p.pos[i] += p.v[i] * dt; p.r[i] += p.vr[i] * dt; } });
+        if (!CNY) pieces.forEach(function (p) { p.v[1] -= 11 * dt; for (var i = 0; i < 3; i++) { p.pos[i] += p.v[i] * dt; p.r[i] += p.vr[i] * dt; } });
         if (!out && t > nextFW && t < T_END - .5) { nextFW = t + R(.22, .5); firework(R(.08, .92) * W, R(.08, .5) * H); snd.fx('pop'); }
       }
       motes = motes.filter(function (m) { m.d -= (U * 2 + (m.d0 - m.d) * 5) * dt; return m.d > U * .3 && !blown; });
@@ -319,7 +356,12 @@
       c.clearRect(0, 0, W, H); c.save();
       var q2 = blown ? Math.exp(-(t - T_BOOM) * 4.5) * 26 : 0; if (q2 > .3) c.translate(R(-q2, q2), R(-q2, q2)); /* camera shake */
       var fade = 1 - cl(outT / .8, 0, 1), s = cl((t - T_SHAKE) / (T_BOOM - T_SHAKE), 0, 1), o = proj([0, 1, 0]), i, p, a;
-      if (!blown) {
+      if (!blown && CNY) {
+        rays(cx, cy, U * (1 + s * 5), s * .8, t, false);
+        c.globalCompositeOperation = 'lighter'; drawGlow(cx, cy, U * (1 + s * 2.5), .2 + s * .8);
+        motes.forEach(function (m) { drawGlow(cx + Math.cos(m.a) * m.d, cy + Math.sin(m.a) * m.d, U * .09, cl((m.d0 - m.d) / U, 0, 1)); });
+        c.globalCompositeOperation = 'source-over';
+      } else if (!blown) {
         c.save(); c.translate(cx, cy + U * .08); c.scale(1, .42);
         var sh = c.createRadialGradient(0, 0, U * .9, 0, 0, U * 2.3); sh.addColorStop(0, 'rgba(0,0,10,' + .7 * cl(1 - body.y / 5, 0, 1) + ')'); sh.addColorStop(1, 'rgba(0,0,10,0)');
         c.fillStyle = sh; c.beginPath(); c.arc(0, 0, U * 2.3, 0, 7); c.fill(); c.restore();
@@ -333,7 +375,7 @@
         c.globalAlpha = fade;
         rays(W / 2, H * .44, Math.max(W, H) * .75, cl(b * 2, 0, 1) * .5 * fade, t, false);
         c.globalCompositeOperation = 'lighter'; drawGlow(o[0], o[1], Math.max(W, H) * (.35 + b * .5), 1 - b * 1.1); c.globalCompositeOperation = 'source-over';
-        if (b < 2.6) { c.globalAlpha = fade; drawBox(t, 1); }
+        if (b < 2.6 && !CNY) { c.globalAlpha = fade; drawBox(t, 1); }
       }
       c.globalCompositeOperation = 'lighter'; c.lineCap = 'round';
       rings.forEach(function (r) { if (r.t < 0) return; var k = r.t / .9, e = 1 - Math.pow(1 - k, 3);
