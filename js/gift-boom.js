@@ -1,20 +1,21 @@
 /* ASSURICH · Gift-box explosion, played right after the intro video (Classic page)
    box drops in -> shakes -> BOOM -> greeting + fireworks -> confetti falls over the page
-   Auto on: 1 Dec – 6 Jan.  Preview any time: ?gift=1 (also replays the intro).  Off: ?gift=0
+   Auto on: 1 Dec – 20 Feb (Christmas look in Dec, Chinese New Year look 1 Jan – 20 Feb).  Preview any time: ?gift=1 (also replays the intro).  Off: ?gift=0
    API: GiftBoom.on (boolean), GiftBoom.play(onReveal, soundOn) */
 (function () {
   'use strict';
   /* ---------- settings ---------- */
   var now = new Date(), mo = now.getMonth(), da = now.getDate();
   var YEAR = mo === 11 ? now.getFullYear() + 1 : now.getFullYear();
-  var SUB = 'WISHING YOU';
-  var TITLE = 'HAPPINESS';
-  var SUB2 = 'Merry Christmas & Happy New Year ' + YEAR;
+  var CNY = mo === 0 || (mo === 1 && da <= 20);                        /* 1 Jan - 20 Feb: Chinese New Year look */
+  var SUB = CNY ? 'HAPPY NEW YEAR' : 'WISHING YOU';
+  var TITLE = CNY ? String(YEAR) : 'HAPPINESS';
+  var SUB2 = CNY ? '新年快乐 · 万事如意 · Wishing you prosperity in ' + YEAR : 'Merry Christmas & Happy New Year ' + YEAR;
   var T_LAND = .75, T_SHAKE = 1.15, T_OPEN = 2.35, T_BOOM = 3, T_END = 7.7; /* seconds */
 
   var qs = /[?&]gift=([01])/.exec(location.search);
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var on = !reduce && (qs ? qs[1] === '1' : (mo === 11 || (mo === 0 && da <= 6)));
+  var on = !reduce && (qs ? qs[1] === '1' : (mo === 11 || mo === 0 || (mo === 1 && da <= 20)));
   window.GiftBoom = { on: on, play: play };
   if (!on) return;
 
@@ -22,6 +23,7 @@
   css.textContent = [
     '#gift{position:fixed;inset:0;z-index:9999;overflow:hidden;cursor:pointer}',
     '#gift .g-bg{position:absolute;inset:0;transition:opacity 1s ease;background:radial-gradient(120% 60% at 50% 88%,rgba(255,176,84,.34),rgba(38,72,150,.28) 42%,transparent 72%),linear-gradient(180deg,#040a1f,#0a1c4a 62%,#050d24)}',
+    CNY ? '#gift .g-bg{background:radial-gradient(120% 60% at 50% 88%,rgba(255,196,84,.42),rgba(190,20,20,.35) 42%,transparent 72%),linear-gradient(180deg,#2a0204,#7a0309 62%,#3a0205)}' : '',
     '#gift canvas{position:absolute;inset:0;width:100%;height:100%}',
     '#gift .g-flash{position:absolute;inset:0;background:#fff6dc;opacity:0;pointer-events:none}',
     '#gift .g-txt{position:absolute;z-index:2;left:0;right:0;top:42%;transform:translateY(-50%);text-align:center;padding:0 16px;pointer-events:none;opacity:0;transition:opacity .7s}',
@@ -55,7 +57,7 @@
     return [x, y, z];
   }
   var RED = [214, 22, 44], GOLD = [255, 196, 60];
-  var CONF = ['#ff2d46', '#ffd21f', '#22e06b', '#2fa8ff', '#ff5fd2', '#ffffff', '#ffb01f'];
+  var CONF = CNY ? ['#ff2d2d', '#ffd21f', '#ffb01f', '#ffe08a', '#d7141a', '#fff1c2'] : ['#ff2d46', '#ffd21f', '#22e06b', '#2fa8ff', '#ff5fd2', '#ffffff', '#ffb01f'];
   var FW = ['255,210,90', '90,190,255', '255,90,110', '120,255,170', '255,130,230', '255,255,255'];
 
   /* ---------- box geometry: pieces that move as rigid bodies ---------- */

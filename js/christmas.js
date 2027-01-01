@@ -2,14 +2,14 @@
    snow + twinkling stars + snow caps on boxes + festive announcement with bright blinking bulbs + header lights
    AVISION · christmas · Rev8
    Usage: <script src="js/christmas.js" defer></script>  (Classic and 3D Showroom)
-   Auto on: 1 Dec – 6 Jan.  Force: ?xmas=1 / ?xmas=0.  Visitors can switch snow off (remembered). */
+   Auto on: 1 – 31 Dec.  Force: ?xmas=1 / ?xmas=0.  Visitors can switch snow off (remembered). */
 (function () {
   'use strict';
   if (window.__xmas) return; window.__xmas = 1;
 
   var qs = /[?&]xmas=([01])/.exec(location.search);
   var now = new Date(), mo = now.getMonth(), da = now.getDate();
-  var inSeason = (mo === 11) || (mo === 0 && da <= 6);
+  var inSeason = mo === 11;                      // December only (New Year theme takes over on 1 Jan)
   if (qs ? qs[1] === '0' : !inSeason) return;
 
   var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
